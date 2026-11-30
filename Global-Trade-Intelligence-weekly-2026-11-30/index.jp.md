@@ -118,7 +118,7 @@ CBPの低額貨物規則案は10月8日に公表され（91 FR 64532）、2,500�
 
 ### A10 — ロサンゼルス・ロングビーチ：ストライキは回避されたが、批准は未了
 
-太平洋海事協会（PMA）とILWU Local 26は、11月21日土曜日、当日午前0時01分に期限を迎えるはずだった監視員契約の期限切れから数時間後に、新契約に関する暫定合意に達し、ロサンゼルス港とロングビーチ港で約250人のターミナル監視員によるストライキを回避した。合意はLocal 26組合員の批准を条件としており、現行契約は投票まで有効であり、11月30日時点で条件も投票日も公表されていない。監視員は両港のILWU労働者の約2％を占め、ロングビーチ貨物の約85％とロサンゼルス貨物の33％を扱う6つのターミナルにおけるゲートアクセスと警備巡回を管理しており、他の港湾労働者もピケットラインを尊重すると見込まれていた。PMAの当初の提示には、組合員1人当たり3,200ドルの一時金と、正社員監視員の平均年収を17万ドル超から19万8,000ドルへ引き上げることが含まれていたが、これらの条件が暫定合意に含まれているかはn/aである。紛争は1年以上続いており、前回の契約は2025年7月に期限切れとなっていた。[Inbound Logistics](https://www.inboundlogistics.com/articles/port-strike-averted-at-los-angeles-and-long-beach-pending-vote/)
+太平洋海事協会（PMA）とILWU Local 26は、11月21日土曜日、当日午前0時01分に期限を迎えるはずだった監視員契約の期限切れから数時間後に、新契約に関する暫定合意に達し、ロサンゼルス港とロングビーチ港で約250人のターミナル監視員によるストライキを回避した。合意はLocal 26組合員の批准を条件としており、現行契約は投票まで有効であり、11月30日時点で条件も投票日も公表されていない。監視員は両港のILWU労働者の約2％を占め、ロングビーチ貨物の約85％とロサンゼルス貨物の33％を扱う6つのターミナルにおけるゲートアクセスと警備巡回を管理しており、他の港湾労働者もピケットラインを尊重すると見込まれていた。PMAの当初の提示には、組合員1人当たり3,200ドルの一時金と、正社員監視員の平均年収を17万ドル超から19万8,000ドルへ引き上げることが含まれていたが、これらの条件が暫定合意に含まれているかどうかは不明である。紛争は1年以上続いており、前回の契約は2025年7月に期限切れとなっていた。[Inbound Logistics](https://www.inboundlogistics.com/articles/port-strike-averted-at-los-angeles-and-long-beach-pending-vote/)
 
 **分析：**感謝祭とブラックフライデーの数日前にストライキが発生すれば、ホリデー輸入シーズンの最盛期に米国で最も忙しい2つのコンテナゲートウェイが混乱しただろう。暫定合意により当面の脅威は除去されたが、ストライキ承認は引き続き有効であり、批准投票が否決されれば、労使は11月20日の状態に戻る。港湾施設はすでに逼迫しており、鉄道滞留時間は9日を超えている。
 
@@ -176,7 +176,7 @@ xychart-beta
 xychart-beta
     title "中国製ハイブリッド車のEU輸入（千台）"
     x-axis ["2024年", "2025年", "26年1-8月", "上限1年目"]
-    y-axis "thousand" 0 --> 500
+    y-axis "千" 0 --> 500
     bar [107, 302, 474.5, 350]
 ```
 
@@ -193,7 +193,7 @@ xychart-beta
 xychart-beta
     title "ホルムズ海峡タンカー攻撃件数（月別、2026年）"
     x-axis ["10月", "11月"]
-    y-axis "attacks" 0 --> 35
+    y-axis "件" 0 --> 35
     bar [30, 17]
 ```
 
@@ -268,8 +268,8 @@ xychart-beta
 | ドイツ | AD見直し—炭素・合金鋼切断板、最終結果 | Dillinger 0.00％。その他すべて20.99％ | 2026年11月27日に提出 | 最終（見直し） | [CASRAI](http://casrai.org/news/ita-antidumping-countervailing-duty-determinations-brass-aluminum-steel-2026-24174) |
 | インドネシア、マレーシア、シンガポール、タイ、ブラジル | BIS輸出規制—先進半導体、ライセンス要件（IFR） | ライセンスが必要（税率なし。輸出規制） | 2026年11月19日（連邦官報掲載。掲載と同時に発効） | 有効。意見提出期限は2027年1月19日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf) |
 | カントリーグループD:5／マカオ（データセンター経由） | BIS輸出規制—先進コンピューティングへのリモートアクセス、新たな§744.24最終用途規制 | D:5／マカオに本社を置く企業に合計1,200万TPP超を提供するデータセンターがある場合にライセンスが必要 | 2026年11月19日（掲載と同時に発効）。既存事業者はライセンス取得まで90日間 | 有効。意見提出期限は2027年1月19日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf) |
-| 全原産地 | CBP—外国輸入者、要件強化（IFR） | n/a（関税率ではなく申告資格） | 2027年1月5日 | 暫定最終規則。意見提出期限は2027年1月5日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf) |
-| 全原産地 | CBP—低額貨物（2,500ドル以下の非公式申告）、規則案 | n/a（保証金＋申告要件。関税率ではない） | 提案中。意見提出期限は2026年12月7日 | 提案 | [Barnes Richardson](https://www.barnesrichardson.com/lowvalue-shipments-framework-outlined-in-cbp-proposed-rule) |
+| 全原産地 | CBP—外国輸入者、要件強化（IFR） | 該当なし（関税率ではなく申告資格） | 2027年1月5日 | 暫定最終規則。意見提出期限は2027年1月5日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf) |
+| 全原産地 | CBP—低額貨物（2,500ドル以下の非公式申告）、規則案 | 該当なし（保証金＋申告要件。関税率ではない） | 提案中。意見提出期限は2026年12月7日 | 提案 | [Barnes Richardson](https://www.barnesrichardson.com/lowvalue-shipments-framework-outlined-in-cbp-proposed-rule) |
 | 中国 | 第301条製品適用除外（178件）—延長 | 適用除外製品は追加関税0％（それ以外は25％） | 2027年1月9日まで延長 | 有効 | [USTR](https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf) |
 | EU（全原産地） | 暫定セーフガード—ハイブリッド乗用車 | 数量割当：中国は年間35万台（暫定期間は19万1,780台）。割当内関税10％ | 2026年12月1日～2027年6月18日 | 暫定 | [Reuters via Goldsea](https://goldsea.com/article_details/eu-limits-hybrid-vehicle-imports-from-china) |
 | 日本 | AD—韓国・台湾産ビスフェノールA、韓国・中国産溶融亜鉛めっき鋼板 | ビスフェノールA 2.4～8.7％。亜鉛めっき鋼板29.2～55.3％ | 2026年12月3日～2031年12月2日 | 確定 | [DutyTrade](https://dutytrade.com/updates?measure=tariff) |
@@ -351,7 +351,7 @@ xychart-beta
 xychart-beta
     title "EU CBAM証書価格（ユーロ/t）"
     x-axis ["26年Q2", "26年Q3"]
-    y-axis "euro" 0 --> 90
+    y-axis "ユーロ" 0 --> 90
     bar [75.28, 82.32]
 ```
 
@@ -532,7 +532,7 @@ xychart-beta
 xychart-beta
     title "日本2026年10月貿易（兆円）"
     x-axis ["輸出", "輸入"]
-    y-axis "trillion yen" 0 --> 13
+    y-axis "兆円" 0 --> 13
     bar [11.77, 12.25]
 ```
 
@@ -557,7 +557,7 @@ IMFは2026年11月27日に、国際物品貿易、国際流動性、実効為替
 xychart-beta
     title "米国コンテナ輸入（千TEU）"
     x-axis ["22年5月", "26年10月"]
-    y-axis "thousand TEU" 0 --> 2800
+    y-axis "千TEU" 0 --> 2800
     bar [2622.5, 2674.8]
 ```
 
@@ -611,7 +611,7 @@ xychart-beta
 xychart-beta
     title "バルチック海運指数（日次終値）"
     x-axis ["11/20", "11/23", "11/24", "11/25", "11/26", "11/27"]
-    y-axis "points" 0 --> 3200
+    y-axis "ポイント" 0 --> 3200
     bar [2898, 3000, 3068, 3107, 3152, 3137]
 ```
 
@@ -657,7 +657,7 @@ MaerskとHapag-Lloydは、Gemini CooperationのAE1、AE2、AE3アジア・欧州
 xychart-beta
     title "ロサンゼルス港総TEU（千）"
     x-axis ["26年9月", "26年10月"]
-    y-axis "thousand TEU" 0 --> 1100
+    y-axis "千" 0 --> 1100
     bar [1042.7, 1026.9]
 ```
 

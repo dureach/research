@@ -178,7 +178,7 @@ Tại hội nghị thượng đỉnh hậu Brexit lần thứ hai tại Brussels
 xychart-beta
     title "Nhập khẩu xe hybrid của EU từ Trung Quốc, nghìn chiếc"
     x-axis ["2024", "2025", "T1-T8 26", "Trần năm 1"]
-    y-axis "thousand" 0 --> 500
+    y-axis "nghìn" 0 --> 500
     bar [107, 302, 474.5, 350]
 ```
 
@@ -195,7 +195,7 @@ Các vụ tấn công vật lý và chiến dịch trừng phạt giờ đây đ
 xychart-beta
     title "Vụ tấn công tàu chở dầu tại Hormuz theo tháng, 2026"
     x-axis ["Tháng 10", "Tháng 11"]
-    y-axis "attacks" 0 --> 35
+    y-axis "số vụ" 0 --> 35
     bar [30, 17]
 ```
 
@@ -271,8 +271,8 @@ Lưu ý: số liệu tính đến ngày 5 tháng 11 năm 2026, theo tuyên bố 
 | Đức | Rà soát AD — tấm thép carbon/hợp kim cắt theo chiều dài, kết quả cuối cùng | Dillinger 0.00%; tất cả các nước khác 20.99% | Nộp ngày 27 tháng 11 năm 2026 | Cuối cùng (rà soát) | [CASRAI](http://casrai.org/news/ita-antidumping-countervailing-duty-determinations-brass-aluminum-steel-2026-24174) |
 | Indonesia, Malaysia, Singapore, Thái Lan, Brazil | Kiểm soát xuất khẩu của BIS — chất bán dẫn tiên tiến, yêu cầu giấy phép (IFR) | Yêu cầu giấy phép (không phải mức thuế; kiểm soát xuất khẩu) | Ngày 19 tháng 11 năm 2026 (công bố trên Công báo Liên bang; có hiệu lực khi công bố) | Có hiệu lực; hạn chót nhận ý kiến ngày 19 tháng 1 năm 2027 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf) |
 | Nhóm quốc gia D:5 / Macau (qua trung tâm dữ liệu) | Kiểm soát xuất khẩu của BIS — truy cập từ xa vào máy tính tiên tiến, biện pháp kiểm soát sử dụng cuối mới § 744.24 | Yêu cầu giấy phép khi trung tâm dữ liệu cung cấp tổng TPP trên 12 triệu cho các công ty có trụ sở tại D:5/Macau | Ngày 19 tháng 11 năm 2026 (có hiệu lực khi công bố); các nhà cung cấp hiện hữu có 90 ngày để xin giấy phép | Có hiệu lực; hạn chót nhận ý kiến ngày 19 tháng 1 năm 2027 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf) |
-| Mọi xuất xứ | CBP — nhà nhập khẩu nước ngoài làm người nhập khẩu chính thức, yêu cầu cao hơn (IFR) | n/a (đủ điều kiện nhập khẩu, không phải mức thuế) | Ngày 5 tháng 1 năm 2027 | Quy định tạm thời cuối cùng; hạn chót nhận ý kiến ngày 5 tháng 1 năm 2027 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf) |
-| Mọi xuất xứ | CBP — lô hàng giá trị thấp (nhập khẩu không chính thức ≤2.500 USD), quy định đề xuất | n/a (yêu cầu bảo lãnh + khai báo, không phải mức thuế) | Đề xuất; hạn chót nhận ý kiến ngày 7 tháng 12 năm 2026 | Đề xuất | [Barnes Richardson](https://www.barnesrichardson.com/lowvalue-shipments-framework-outlined-in-cbp-proposed-rule) |
+| Mọi xuất xứ | CBP — nhà nhập khẩu nước ngoài làm người nhập khẩu chính thức, yêu cầu cao hơn (IFR) | không áp dụng (đủ điều kiện nhập khẩu, không phải mức thuế) | Ngày 5 tháng 1 năm 2027 | Quy định tạm thời cuối cùng; hạn chót nhận ý kiến ngày 5 tháng 1 năm 2027 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf) |
+| Mọi xuất xứ | CBP — lô hàng giá trị thấp (nhập khẩu không chính thức ≤2.500 USD), quy định đề xuất | không áp dụng (yêu cầu bảo lãnh + khai báo, không phải mức thuế) | Đề xuất; hạn chót nhận ý kiến ngày 7 tháng 12 năm 2026 | Đề xuất | [Barnes Richardson](https://www.barnesrichardson.com/lowvalue-shipments-framework-outlined-in-cbp-proposed-rule) |
 | Trung Quốc | Miễn trừ sản phẩm Mục 301 (178) — gia hạn | 0% thuế bổ sung đối với sản phẩm được miễn trừ (nếu không là 25%) | Gia hạn đến ngày 9 tháng 1 năm 2027 | Có hiệu lực | [USTR](https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf) |
 | EU (mọi xuất xứ) | Biện pháp bảo hộ tạm thời — xe chở khách hybrid | Hạn ngạch: Trung Quốc 350.000/năm (191.780 trong thời gian tạm thời); thuế trong hạn ngạch 10% | Ngày 1 tháng 12 năm 2026–18 tháng 6 năm 2027 | Tạm thời | [Reuters via Goldsea](https://goldsea.com/article_details/eu-limits-hybrid-vehicle-imports-from-china) |
 | Nhật Bản | AD — bisphenol A từ Hàn Quốc và Đài Loan; thép mạ kẽm nhúng nóng từ Hàn Quốc và Trung Quốc | Bisphenol A 2.4–8.7%; thép mạ kẽm 29.2–55.3% | Ngày 3 tháng 12 năm 2026–2 tháng 12 năm 2031 | Dứt khoát | [DutyTrade](https://dutytrade.com/updates?measure=tariff) |
@@ -539,7 +539,7 @@ Xuất khẩu tháng 10 năm 2026 của Nhật Bản tăng 20.5% so với cùng 
 xychart-beta
     title "Thương mại Nhật Bản tháng 10 năm 2026, nghìn tỷ yên"
     x-axis ["Xuất khẩu", "Nhập khẩu"]
-    y-axis "trillion yen" 0 --> 13
+    y-axis "nghìn tỷ yên" 0 --> 13
     bar [11.77, 12.25]
 ```
 
@@ -564,7 +564,7 @@ IMF công bố các cập nhật ngày 27 tháng 11 năm 2026 cho các bộ dữ
 xychart-beta
     title "Nhập khẩu container của Hoa Kỳ, nghìn TEU"
     x-axis ["T5 2022", "T10 2026"]
-    y-axis "thousand TEU" 0 --> 2800
+    y-axis "nghìn TEU" 0 --> 2800
     bar [2622.5, 2674.8]
 ```
 
@@ -619,7 +619,7 @@ Chỉ số Baltic Dry đóng cửa ở mức 3.137 điểm ngày 27 tháng 11, g
 xychart-beta
     title "Chỉ số Baltic Dry, mức đóng cửa hàng ngày"
     x-axis ["20 thg 11", "23 thg 11", "24 thg 11", "25 thg 11", "26 thg 11", "27 thg 11"]
-    y-axis "points" 0 --> 3200
+    y-axis "điểm" 0 --> 3200
     bar [2898, 3000, 3068, 3107, 3152, 3137]
 ```
 
@@ -665,7 +665,7 @@ Tổng nhập khẩu có hàng tại các cảng Los Angeles và Long Beach đ�
 xychart-beta
     title "Tổng TEU của Cảng Los Angeles, nghìn TEU"
     x-axis ["T9 2026", "T10 2026"]
-    y-axis "thousand TEU" 0 --> 1100
+    y-axis "nghìn TEU" 0 --> 1100
     bar [1042.7, 1026.9]
 ```
 

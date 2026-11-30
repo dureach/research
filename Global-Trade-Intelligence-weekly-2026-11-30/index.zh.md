@@ -178,7 +178,7 @@ xychart-beta
 xychart-beta
     title "欧盟自中国进口混合动力汽车，千辆"
     x-axis ["2024", "2025", "2026年1-8月", "首年上限"]
-    y-axis "thousand" 0 --> 500
+    y-axis "千" 0 --> 500
     bar [107, 302, 474.5, 350]
 ```
 
@@ -196,7 +196,7 @@ xychart-beta
 xychart-beta
     title "霍尔木兹海峡油轮袭击事件，按月，2026年"
     x-axis ["10月", "11月"]
-    y-axis "attacks" 0 --> 35
+    y-axis "起" 0 --> 35
     bar [30, 17]
 ```
 
@@ -272,8 +272,8 @@ xychart-beta
 | 德国 | 反倾销复审——碳钢/合金钢定尺钢板，终裁结果 | Dillinger公司0.00%；其他企业20.99% | 2026年11月27日提交 | 终裁（复审） | [CASRAI](http://casrai.org/news/ita-antidumping-countervailing-duty-determinations-brass-aluminum-steel-2026-24174) |
 | 印度尼西亚、马来西亚、新加坡、泰国、巴西 | 工业与安全局出口管制——先进半导体，许可证要求（临时最终规则） | 须获得许可证（无税率；出口管制） | 2026年11月19日（《联邦公报》公布；公布即生效） | 已生效；意见征询截止日期为2027年1月19日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf) |
 | D:5国家组/澳门（经数据中心） | 工业与安全局出口管制——远程访问先进算力，新增第744.24条最终用途管制 | 数据中心向总部位于D:5国家组/澳门的公司提供超过1,200万总处理性能（TPP）算力时须获得许可证 | 2026年11月19日（公布即生效）；现有服务提供商有90天时间获得许可证 | 已生效；意见征询截止日期为2027年1月19日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf) |
-| 所有原产地 | 海关与边境保护局——外国进口商登记，提高要求（临时最终规则） | n/a（报关资格，非关税税率） | 2027年1月5日 | 临时最终规则；意见征询截止日期为2027年1月5日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf) |
-| 所有原产地 | 海关与边境保护局——低价值货物（价值≤2,500美元的非正式报关），拟议规则 | n/a（保证金+申报要求，非关税税率） | 已提议；意见征询截止日期为2026年12月7日 | 已提议 | [Barnes Richardson](https://www.barnesrichardson.com/lowvalue-shipments-framework-outlined-in-cbp-proposed-rule) |
+| 所有原产地 | 海关与边境保护局——外国进口商登记，提高要求（临时最终规则） | 不适用（报关资格，非关税税率） | 2027年1月5日 | 临时最终规则；意见征询截止日期为2027年1月5日 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf) |
+| 所有原产地 | 海关与边境保护局——低价值货物（价值≤2,500美元的非正式报关），拟议规则 | 不适用（保证金+申报要求，非关税税率） | 已提议；意见征询截止日期为2026年12月7日 | 已提议 | [Barnes Richardson](https://www.barnesrichardson.com/lowvalue-shipments-framework-outlined-in-cbp-proposed-rule) |
 | 中国 | 301条款产品豁免（178项）——延期 | 豁免产品附加关税为0%（否则为25%） | 延期至2027年1月9日 | 已生效 | [USTR](https://ustr.gov/sites/default/files/files/Issue_Areas/Enforcement/Section%20301/USTR%20Sec%20301%20Ships%20FRN%20Further%20Suspension.pdf) |
 | 欧盟（所有原产地） | 临时保障措施——混合动力乘用车 | 配额：中国每年35万辆（临时期191,780辆）；配额内关税10% | 2026年12月1日–2027年6月18日 | 临时措施 | [Reuters via Goldsea](https://goldsea.com/article_details/eu-limits-hybrid-vehicle-imports-from-china) |
 | 日本 | 反倾销——韩国和台湾产双酚A；韩国和中国产热镀锌钢 | 双酚A 2.4–8.7%；镀锌钢29.2–55.3% | 2026年12月3日–2031年12月2日 | 终裁 | [DutyTrade](https://dutytrade.com/updates?measure=tariff) |
@@ -357,7 +357,7 @@ xychart-beta
 xychart-beta
     title "欧盟CBAM证书价格，欧元/吨"
     x-axis ["2026年二季度", "2026年三季度"]
-    y-axis "euro" 0 --> 90
+    y-axis "欧元" 0 --> 90
     bar [75.28, 82.32]
 ```
 
@@ -541,7 +541,7 @@ xychart-beta
 xychart-beta
     title "日本2026年10月贸易，万亿日元"
     x-axis ["出口", "进口"]
-    y-axis "trillion yen" 0 --> 13
+    y-axis "万亿日元" 0 --> 13
     bar [11.77, 12.25]
 ```
 
@@ -566,7 +566,7 @@ xychart-beta
 xychart-beta
     title "美国集装箱进口，千标准箱"
     x-axis ["2022年5月", "2026年10月"]
-    y-axis "thousand TEU" 0 --> 2800
+    y-axis "千标准箱" 0 --> 2800
     bar [2622.5, 2674.8]
 ```
 
@@ -620,8 +620,8 @@ xychart-beta
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#7c3aed'}}}}%%
 xychart-beta
     title "波罗的海干散货指数，每日收盘"
-    x-axis ["Nov 20", "Nov 23", "Nov 24", "Nov 25", "Nov 26", "Nov 27"]
-    y-axis "points" 0 --> 3200
+    x-axis ["11月20日", "11月23日", "11月24日", "11月25日", "11月26日", "11月27日"]
+    y-axis "点" 0 --> 3200
     bar [2898, 3000, 3068, 3107, 3152, 3137]
 ```
 
@@ -667,7 +667,7 @@ xychart-beta
 xychart-beta
     title "洛杉矶港总吞吐量，千标准箱"
     x-axis ["2026年9月", "2026年10月"]
-    y-axis "thousand TEU" 0 --> 1100
+    y-axis "千标准箱" 0 --> 1100
     bar [1042.7, 1026.9]
 ```
 
