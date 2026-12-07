@@ -81,7 +81,7 @@ MarineLinkが12月4日に引用した船舶追跡データによると、12月3�
 xychart-beta
     title "ホルムズ海峡の通航隻数（1日当たり）"
     x-axis ["通常", "12月3日"]
-    y-axis "ships" 0 --> 150
+    y-axis "隻" 0 --> 150
     bar [140, 7]
 ```
 
@@ -350,7 +350,7 @@ CBP（サンディエゴ）とメキシコの国家税関庁（Agencia Nacional 
 xychart-beta
     title "EUハイブリッド車セーフガード割当（台）"
     x-axis ["中国", "日本", "トルコ", "英国"]
-    y-axis "units" 0 --> 200000
+    y-axis "台" 0 --> 200000
     bar [191780, 170889, 126320, 105402]
 ```
 
@@ -506,7 +506,7 @@ xychart-beta
 xychart-beta
     title "米国の先行財貿易赤字（10億ドル）"
     x-axis ["2026年9月", "2026年10月"]
-    y-axis "$bn" 0 --> 160
+    y-axis "10億ドル" 0 --> 160
     bar [135.1, 149.5]
 ```
 
@@ -533,7 +533,7 @@ xychart-beta
 xychart-beta
     title "中国二国間財貿易黒字（2026年1〜10月、10億ドル）"
     x-axis ["EU", "米国"]
-    y-axis "$bn" 0 --> 350
+    y-axis "10億ドル" 0 --> 350
     bar [310.7, 266.5]
 ```
 
@@ -550,7 +550,7 @@ xychart-beta
 xychart-beta
     title "2026年の世界貿易（兆ドル）"
     x-axis ["財", "サービス"]
-    y-axis "$trn" 0 --> 35
+    y-axis "兆ドル" 0 --> 35
     bar [31, 10]
 ```
 
@@ -571,7 +571,7 @@ xychart-beta
 xychart-beta
     title "デカルト2027会計年度第3四半期（100万ドル）"
     x-axis ["売上高", "サービス", "EBITDA", "純利益"]
-    y-axis "$m" 0 --> 250
+    y-axis "100万ドル" 0 --> 250
     bar [218.3, 201.7, 99.9, 50.1]
 ```
 
@@ -635,7 +635,7 @@ xychart-beta
 xychart-beta
     title "バルチック・ドライ指数（日次終値）"
     x-axis ["12月1日", "12月3日", "12月4日"]
-    y-axis "points" 0 --> 3500
+    y-axis "ポイント" 0 --> 3500
     bar [3049, 3229, 3298]
 ```
 
