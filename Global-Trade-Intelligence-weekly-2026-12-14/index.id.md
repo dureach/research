@@ -1,7 +1,7 @@
 ---
 title: Laporan Intelijen Perdagangan Global — Pekan 7–14 Desember 2026
 meta_title: ''
-description: Serangan tanker di Hormuz berlanjut ketika Amerika Serikat menambahkan Meksiko ke dalam temuan kapasitas berlebih Section 301, Uni Eropa mengusulkan DiversifyEU dan bersiap menandatangani perjanjian UE-India, serta tarif kontainer Asia-Eropa naik sementara tarif transpasifik melemah.
+description: Serangan tanker di Hormuz berlanjut ketika Amerika Serikat menambahkan Meksiko ke dalam temuan kapasitas berlebih Pasal 301, Uni Eropa mengusulkan DiversifyEU dan bersiap menandatangani perjanjian UE-India, serta tarif kontainer Asia-Eropa naik sementara tarif transpasifik melemah.
 draft: false
 ---
 
@@ -17,13 +17,13 @@ Briefing mingguan. Jendela cakupan: 7-14 Desember 2026. Disusun dari sekitar 45 
 2. [Peringatan](#2-alerts)
 3. [Berita utama — pembahasan mendalam](#3-top-stories--deep-dives)
 4. [Pelacak tarif](#4-tariff-tracker)
-5. [Pembahasan mendalam kebijakan AS](#5-us-policy-deep-dive)
+5. [Pendalaman kebijakan AS](#5-us-policy-deep-dive)
 6. [Kebijakan dunia menurut kawasan](#6-world-policy-by-region)
 7. [Tindakan penegakan](#7-enforcement-actions)
 8. [Rilis data](#8-data-releases)
 9. [Pasar angkutan barang](#9-freight-market)
-10. [Garis waktu kebijakan](#10-policy-timelines)
-11. [Tenggat & acara mendatang (90 hari ke depan)](#11-upcoming-deadlines--events-next-90-days)
+10. [Linimasa kebijakan](#10-policy-timelines)
+11. [Tenggat dan acara mendatang (90 hari ke depan)](#11-upcoming-deadlines--events-next-90-days)
 12. [Sumber & metodologi](#12-sources--methodology)
 
 ---
@@ -33,7 +33,7 @@ Briefing mingguan. Jendela cakupan: 7-14 Desember 2026. Disusun dari sekitar 45 
 
 Serangan tanker di dalam dan di sekitar Selat Hormuz berlanjut sepanjang pekan, Amerika Serikat memperluas kasus kapasitas berlebih strukturalnya ke Meksiko tanpa mengusulkan tarif, dan India menutup fase perundingan dua perjanjian perdagangan besar dalam tiga hari. Sebuah tanker gas alam cair Qatar dihantam di timur laut Khasab, Oman, pada 7 Desember, beberapa jam setelah sebuah supertanker minyak mentah juga dihantam; *Captain Leon* berbendera Kepulauan Marshall dihantam saat meninggalkan selat pada 11 Desember; dan tanker lain yang berlayar keluar dihantam di timur laut Limah, Oman, pada dini hari 14 Desember. Jumlah insiden kawasan Teluk terkonfirmasi menurut Organisasi Maritim Internasional mencapai 157 pada 11 Desember, dengan 27 pelaut tewas sejak 28 Februari, sebelum dua serangan terkonfirmasi terbaru ditambahkan. Korps Garda Revolusi Islam Iran mengklaim pada 13 Desember bahwa lima tanker telah menghantam ranjau laut; Komando Pusat Amerika Serikat menyatakan tidak ada kapal yang menghantam ranjau laut saat melintasi jalur lalu lintas yang diakui secara internasional. Kedua keterangan itu bertentangan dan identitas serta kondisi kapal-kapal dalam klaim 13 Desember tidak ditetapkan secara independen. [gCaptain](https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/); [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/); [gCaptain](https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/)
 
-Di Washington, Kantor Perwakilan Dagang Amerika Serikat menetapkan pada 11 Desember bahwa tindakan, kebijakan, dan praktik Meksiko terkait kapasitas berlebih struktural dan produksi di sektor manufaktur tidak wajar, membebani atau membatasi perdagangan Amerika Serikat, dan dapat ditindak berdasarkan Section 301, sambil menyatakan bahwa tindakan respons akan diusulkan pada tanggal mendatang. Tidak ada tarif, lampiran tarif, atau tanggal berlaku yang diterbitkan untuk Meksiko. Meksiko menjadi ekonomi kelima belas dari enam belas ekonomi yang diselidiki yang menerima penetapan afirmatif; Norwegia tetap belum menerimanya dalam rilis yang ditinjau. Empat belas ekonomi yang menerima usulan tarif pada 3 Desember menghadapi tenggat 5 Januari 2027 untuk komentar tertulis dan permintaan dengar pendapat. [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and)
+Di Washington, Kantor Perwakilan Dagang Amerika Serikat menetapkan pada 11 Desember bahwa tindakan, kebijakan, dan praktik Meksiko terkait kapasitas berlebih struktural dan produksi di sektor manufaktur tidak wajar, membebani atau membatasi perdagangan Amerika Serikat, dan dapat ditindak berdasarkan Pasal 301, sambil menyatakan bahwa tindakan respons akan diusulkan pada tanggal mendatang. Tidak ada tarif, lampiran tarif, atau tanggal berlaku yang diterbitkan untuk Meksiko. Meksiko menjadi ekonomi kelima belas dari enam belas ekonomi yang diselidiki yang menerima penetapan afirmatif; Norwegia tetap belum menerimanya dalam rilis yang ditinjau. Empat belas ekonomi yang menerima usulan tarif pada 3 Desember menghadapi tenggat 5 Januari 2027 untuk komentar tertulis dan permintaan dengar pendapat. [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and)
 
 Eropa bergerak melalui dua jalur. Komisi Eropa mempresentasikan paket keamanan ekonomi DiversifyEU dan ReadyEU pada 9 Desember, mengusulkan instrumen diversifikasi untuk ketergantungan di mana satu negara ketiga atau lebih menyumbang setidaknya 50% nilai impor Uni Eropa atas suatu barang, instrumen respons cepat terhadap pemaksaan perdagangan, dan pertahanan perdagangan yang lebih cepat. Dewan Uni Eropa memberi otorisasi penandatanganan dan penerapan sementara perjanjian perdagangan bebas Uni Eropa–India pada hari yang sama, dengan penandatanganan dijadwalkan di Brussels pada 16 Desember. Kanada dan India mengumumkan selesainya perundingan Perjanjian Kemitraan Ekonomi Komprehensif di Ottawa pada 12 Desember. Kedua perjanjian belum berlaku pada akhir jendela cakupan. [ING Think](https://think.ing.com/downloads/pdf/article/europe-wants-to-reach-the-next-level-of-strategic-autonomy); [laporan otorisasi Dewan UE](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms)
 
@@ -43,7 +43,7 @@ Eropa bergerak melalui dua jalur. Komisi Eropa mempresentasikan paket keamanan e
 - **Defisit Amerika Serikat melebar tajam pada Oktober.** Defisit barang dan jasa naik 15.0% menjadi $120.3 miliar, karena impor mencapai $451.6 miliar dan ekspor $331.4 miliar. Defisit barang sebesar $150.3 miliar dan surplus jasa $30.0 miliar. [Bureau of Economic Analysis](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026); [Census Bureau](https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf)
 - **Kontrol ekspor bergerak ke arah berlawanan.** Bureau of Industry and Security menyiapkan persyaratan lisensi di seluruh dunia untuk barang kuantum dan semikonduktor tertentu, diajukan 11 Desember dan dijadwalkan diterbitkan di Federal Register serta berlaku pada 15 Desember. Aturan final terpisah melonggarkan status Suriah berdasarkan Export Administration Regulations yang berlaku mulai 8 Desember. [dokumen Federal Register 2026-25027](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 - **Implementasi kepabeanan dilonggarkan, bukan ditunda.** Customs and Border Protection mengumumkan pada 11 Desember bahwa importir asing yang tercatat pada awalnya dapat menggunakan broker berlisensi yang disertifikasi atau divalidasi Customs Trade Partnership Against Terrorism, dan Automated Commercial Environment akan mengeluarkan peringatan alih-alih menolak entri hingga 5 Mei 2027. Tanggal berlaku 5 Januari 2027 tetap tidak berubah. [CBP CSMS 70652318](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e)
-- **Tarif kontainer berbeda menurut rute.** World Container Index komposit Drewry naik 1% menjadi $4,358 per kontainer 40ft pada 10 Desember. Shanghai–Rotterdam naik 6% menjadi $4,244 dan Shanghai–Genoa naik 4% menjadi $5,793, sedangkan Shanghai–Los Angeles turun 3% menjadi $6,523. Kapasitas mingguan timur-barat yang dijadwalkan untuk Desember adalah 1.31 juta unit setara dua puluh kaki, naik 30.2% dari tahun ke tahun. [Drewry](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/); [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/)
+- **Tarif kontainer berbeda menurut rute.** World Container Index komposit Drewry naik 1% menjadi $4,358 per kontainer 40 kaki pada 10 Desember. Shanghai–Rotterdam naik 6% menjadi $4,244 dan Shanghai–Genoa naik 4% menjadi $5,793, sedangkan Shanghai–Los Angeles turun 3% menjadi $6,523. Kapasitas mingguan timur-barat yang dijadwalkan untuk Desember adalah 1.31 juta unit setara dua puluh kaki, naik 30.2% dari tahun ke tahun. [Drewry](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/); [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/)
 - **Pelayaran Laut Hitam kembali dihantam.** Kapal roll-on/roll-off yang dikendalikan Turki *Mira* dan kapal kontainer *Aurelia* dihantam drone pada akhir pekan 12–13 Desember dan kembali ke pesisir Turki dengan tenaga sendiri. Duta besar Uni Eropa menyepakati paket sanksi kedua puluh dua pada 11 Desember dan para menteri luar negeri mencapai kesepakatan politik pada 14 Desember, dengan adopsi formal diperkirakan kemudian pada pekan itu. [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/); [Dewan Uni Eropa](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
 - **KTT G20 dibuka dengan gencatan yang belum terselesaikan.** Para pemimpin bertemu di Miami pada 14–15 Desember. Presiden Donald Trump mengatakan pada 10 Desember bahwa Amerika Serikat akan memperpanjang gencatan perdagangan dengan Tiongkok, yang berakhir 10 Januari 2027, tetapi tidak ada tanggal akhir atau ketentuan baru yang diterbitkan dan Beijing belum mengonfirmasi perpanjangan secara publik dalam pemberitaan hingga 13 Desember. Makan malam Trump–Xi dijadwalkan pada 15 Desember, dengan Gedung Putih menyatakan tidak ada pengumuman khusus yang diharapkan. [Reuters](https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/)
 
@@ -61,7 +61,7 @@ Eropa bergerak melalui dua jalur. Komisi Eropa mempresentasikan paket keamanan e
 | A1 | Tanker LNG Qatar dihantam di timur laut Khasab 7 Des; *Captain Leon* dihantam 11 Des; tanker keluar dihantam di timur laut Limah 14 Des | 7–14 Des 2026 | Insiden terkonfirmasi IMO mencapai 157 pada 11 Des, sebelum dua serangan terkonfirmasi terbaru | [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/) |
 | A2 | IRGC mengklaim lima tanker menghantam ranjau 13 Des; CENTCOM menyatakan tidak ada kapal yang menghantam ranjau di jalur lalu lintas yang diakui | 13 Des 2026 | Keterangan bertentangan; identitas dan kondisi kapal tidak ditetapkan secara independen | [gCaptain](https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/) |
 | A3 | Iran menyatakan kapal yang singgah di pelabuhan Israel pada atau setelah 1 Jan 2027 akan dilarang dari Hormuz selama 24 bulan | 1 Jan 2027 | Riwayat singgah di pelabuhan menjadi syarat transit | [pembaruan JINSA](https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.11.26.pdf) |
-| A4 | USTR menemukan praktik kapasitas berlebih Meksiko dapat ditindak berdasarkan Section 301; belum ada tarif yang diusulkan | 11 Des 2026 | Penetapan afirmatif kelima belas; tindakan respons akan menyusul | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
+| A4 | USTR menemukan praktik kapasitas berlebih Meksiko dapat ditindak berdasarkan Pasal 301; belum ada tarif yang diusulkan | 11 Des 2026 | Penetapan afirmatif kelima belas; tindakan respons akan menyusul | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
 | A5 | Aturan lisensi kuantum dan semikonduktor BIS di seluruh dunia diajukan 11 Des, dijadwalkan berlaku 15 Des | 15 Des 2026 | Persyaratan lisensi berlaku di seluruh dunia, termasuk bagi sekutu, dengan pengecualian terbatas |  |
 | A6 | Suriah dikeluarkan dari Kelompok Negara E dan D:5 dan ditambahkan ke Kelompok Negara B | 8 Des 2026 | Barang EAR99 umumnya tidak memerlukan lisensi kecuali pengguna akhir atau penggunaan akhir terbatas berlaku | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm) |
 | A7 | CBP melonggarkan implementasi awal importir asing yang tercatat; awal 5 Jan tidak berubah | 5 Jan 2027 | Peringatan ACE hingga 5 Mei 2027; kepatuhan penuh broker pada 6 Mei | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
@@ -70,7 +70,7 @@ Eropa bergerak melalui dua jalur. Komisi Eropa mempresentasikan paket keamanan e
 | A10 | Kanada dan India menyelesaikan perundingan CEPA di Ottawa 12 Des | 12 Des 2026 | Peninjauan hukum dan penandatanganan masih tersisa; pemberlakuan ditargetkan pertengahan 2027 | [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms) |
 | A11 | *Mira* dan *Aurelia* yang dikendalikan Turki dihantam di Laut Hitam 12–13 Des | 12–13 Des 2026 | Tekanan baru untuk koridor aman dan peninjauan perlindungan risiko perang | [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/) |
 | A12 | Menteri luar negeri UE mencapai kesepakatan politik atas paket sanksi Rusia kedua puluh dua | 14 Des 2026 | Adopsi formal dan penerbitan di Jurnal Resmi masih diperlukan untuk efek hukum | [Dewan Uni Eropa](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/) |
-| A13 | Draft maksimum Neopanamax Terusan Panama dijadwalkan turun dari 50ft menjadi 49ft | 27 Des 2026 | Transit harian tetap 34; batas muatan diperketat | [Otoritas Terusan Panama](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
+| A13 | Sarat air maksimum Neopanamax Terusan Panama dijadwalkan turun dari 50 kaki menjadi 49 kaki | 27 Des 2026 | Transit harian tetap 34; batas muatan diperketat | [Otoritas Terusan Panama](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
 | A14 | Pemimpin G20 bertemu di Miami 14–15 Des; gencatan Amerika Serikat–Tiongkok berakhir 10 Jan | 10 Jan 2027 | Perpanjangan dinyatakan Presiden Trump; ketentuan belum diterbitkan | [Reuters](https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/) |
 
 ### A1 — Serangan Hormuz berlanjut hingga 14 Desember
@@ -131,7 +131,7 @@ India melonggarkan aturan pencarteran bagi kilang negara Indian Oil Corporation,
 
 Pelabuhan utama Amerika Serikat menangani 2.41 juta kontainer impor bermuatan pada Oktober, diukur dalam unit setara dua puluh kaki. Total itu naik 16.3% dari tahun ke tahun dan 1.6% dari September, melampaui rekor sebelumnya yang dicetak pada Mei 2022. November diproyeksikan 2.23 juta, naik 10%, dan Desember 2.32 juta, naik 15.5% dan menjadi Desember tersibuk yang tercatat. Prakiraan Desember menggantikan proyeksi 9 November sebesar 2.03 juta; November direvisi dari 2.05 juta menjadi 2.23 juta. Impor setahun penuh 2026 diprakirakan 26.6 juta, naik 4.4% dari 25.4 juta pada 2025, dibandingkan kenaikan 2% yang diprakirakan sebulan sebelumnya. Januari 2027 diprakirakan 2.27 juta, naik 7.6%, dan Februari 2.04 juta, naik 7.3%. Belanja liburan diprakirakan melampaui $1 triliun untuk pertama kalinya, naik 4.2%. [FreightWaves](https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record); [Splash247](https://splash247.com/this-is-the-peak-season-that-just-wont-stop-us-box-imports-smash-records/); [Port Technology](https://www.porttechnology.org/news/global-trade/us-imports-teus-october/)
 
-Pendorong yang disebut adalah permintaan konsumen, pemuatan awal menjelang usulan tarif Section 301 atas empat belas ekonomi, dan Tahun Baru Imlek yang awal pada 6 Februari 2027. Volume kontainer global juga mencapai rekor 17.89 juta unit setara dua puluh kaki pada Oktober, sekitar 6% di atas titik tertinggi sebelumnya pada Agustus 2025, menurut angka Container Trade Statistics yang dilaporkan pada 12 Desember. [ContainerSignal](https://www.containersignal.com/posts/2026-12-12-cs-daily/)
+Pendorong yang disebut adalah permintaan konsumen, pemuatan awal menjelang usulan tarif Pasal 301 atas empat belas ekonomi, dan Tahun Baru Imlek yang awal pada 6 Februari 2027. Volume kontainer global juga mencapai rekor 17.89 juta unit setara dua puluh kaki pada Oktober, sekitar 6% di atas titik tertinggi sebelumnya pada Agustus 2025, menurut angka Container Trade Statistics yang dilaporkan pada 12 Desember. [ContainerSignal](https://www.containersignal.com/posts/2026-12-12-cs-daily/)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2563eb'}}}}%%
@@ -150,13 +150,13 @@ Volume kereta api mencerminkan tekanan yang sama. Association of American Railro
 
 **Analisis:** Pemuatan awal adalah respons waktu, bukan bukti bahwa permintaan akhir telah naik dengan proporsi yang sama. Hal itu menarik entri kepabeanan, penerimaan gudang, dan permintaan kereta api ke Desember dan Januari, dan dapat menyisakan celah yang sepadan setelah tenggat komentar Januari, penutupan pabrik Tahun Baru Imlek, atau tanggal berlaku tarif apa pun yang menyusul dengar pendapat.
 
-### 3.3 Meksiko menjadi penetapan Section 301 kelima belas
+### 3.3 Meksiko menjadi penetapan Pasal 301 kelima belas
 
 Investigasi mengenai kelebihan kapasitas dan produksi struktural dimulai atas inisiatif sendiri pada 11 Maret 2026 terhadap enam belas ekonomi. Penetapan afirmatif dan usulan tarif untuk empat belas ekonomi diumumkan pada 25 November dan diterbitkan dalam Federal Register pada 3 Desember. Meksiko dan Norwegia tidak memperoleh penetapan pada tahap itu. Meksiko menerima penetapannya pada 11 Desember; Norwegia tetap menjadi satu-satunya ekonomi tanpa penetapan dalam rilis yang ditinjau hingga 12 Desember. [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and)
 
 Tujuh praktik disebutkan dalam ringkasan pemberitahuan itu: kebijakan yang menekan upah dan stagnasi upah; perlindungan hak-hak buruh utama yang tidak memadai; kegagalan menangani tingginya informalitas ketenagakerjaan; rencana industri yang memperluas kelebihan kapasitas; program penangguhan dan pengurangan bea atas input yang digunakan untuk memproduksi barang ekspor, termasuk IMMEX, PROSEC, dan Regla Octava menurut pemberitaan; insentif pajak yang berfokus pada ekspor, termasuk rabat pajak pertambahan nilai dan Plan México menurut pemberitaan; serta kegagalan menangani impor dan investasi asing langsung dari ekonomi nonpasar. Sektor yang disebutkan dalam pemberitaan meliputi otomotif, teknologi informasi dan komunikasi, barang kelistrikan, logam, mesin, dan produk kesehatan, dengan sejumlah perbedaan antarsumber pemberitaan.
 
-**Angka kunci:** Pemberitaan mengenai analisis United States Trade Representative menyebutkan surplus barang Meksiko dengan Amerika Serikat meningkat dari $63.3 billion pada 2016 menjadi $197 billion pada 2025, dengan $105.4 billion pada 2021. Impor barang antara Meksiko dari Tiongkok dilaporkan meningkat sebesar $32 billion, atau 85%, dari 2017 hingga 2025. Meksiko memasok 17.4% impor barang Amerika Serikat dari Januari hingga Oktober, menurut angka Census yang dikutip dalam pemberitaan. Investigasi itu menerima lebih dari 1,070 komentar publik dan hampir 140 saksi dalam dengar pendapat. [Manufacturing Dispatch](https://manufacturingdispatch.com/news/ustr-section-301-mexico-excess-capacity-unreasonable-actionable/)
+**Angka kunci:** Pemberitaan mengenai analisis United States Trade Representative menyebutkan surplus barang Meksiko dengan Amerika Serikat meningkat dari $63.3 miliar pada 2016 menjadi $197 miliar pada 2025, dengan $105.4 miliar pada 2021. Impor barang antara Meksiko dari Tiongkok dilaporkan meningkat sebesar $32 miliar, atau 85%, dari 2017 hingga 2025. Meksiko memasok 17.4% impor barang Amerika Serikat dari Januari hingga Oktober, menurut angka Census yang dikutip dalam pemberitaan. Investigasi itu menerima lebih dari 1,070 komentar publik dan hampir 140 saksi dalam dengar pendapat. [Manufacturing Dispatch](https://manufacturingdispatch.com/news/ustr-section-301-mexico-excess-capacity-unreasonable-actionable/)
 
 **Analisis:** Ketiadaan tarif yang diusulkan mempertahankan ruang negosiasi, termasuk dalam konteks peninjauan United States–Mexico–Canada Agreement, tetapi juga membuat importir tidak memiliki tarif sebagai dasar penetapan harga kontrak. Penetapan itu menetapkan temuan hukumnya; eksposur komersial akan ditentukan oleh usulan tindakan responsif berikutnya, cakupan produknya, dan perlakuannya terhadap preferensi yang sudah ada.
 
@@ -185,7 +185,7 @@ Para pejabat tidak menyebut nama negara mana pun. Pemberitaan Associated Press d
 
 ### 3.5 India menutup dua jalur negosiasi
 
-Perdagangan bilateral Uni Eropa–India bernilai sekitar €180 billion per tahun. India akan meliberalisasi sepenuhnya 93% nilai impor saat ini dari Uni Eropa dan meliberalisasi sebagian 3.6% lainnya, sehingga cakupannya 96.6%. Uni Eropa akan meliberalisasi sepenuhnya 91.4% impor dari India, meningkat hingga hampir 99% dengan liberalisasi sebagian. Penghematan tarif eksportir Uni Eropa dilaporkan sekitar €4 billion per tahun. Bea India atas mobil akan turun dari 110% menjadi 10% dalam kuota tahunan 250,000 kendaraan, dan bea anggur dari 150% menjadi 20–30%, menurut angka Komisi dalam pemberitaan sekunder. Negosiasi terpisah mengenai perlindungan investasi dan indikasi geografis berlanjut. [EU Council authorisation report](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Dainik Jagran](https://english.dainikjagranmpcg.com/national/india-eu-trade-deal-approved-cheaper-european-cars-bigger-export-opportunities/article-50753)
+Perdagangan bilateral Uni Eropa–India bernilai sekitar €180 miliar per tahun. India akan meliberalisasi sepenuhnya 93% nilai impor saat ini dari Uni Eropa dan meliberalisasi sebagian 3.6% lainnya, sehingga cakupannya 96.6%. Uni Eropa akan meliberalisasi sepenuhnya 91.4% impor dari India, meningkat hingga hampir 99% dengan liberalisasi sebagian. Penghematan tarif eksportir Uni Eropa dilaporkan sekitar €4 miliar per tahun. Bea India atas mobil akan turun dari 110% menjadi 10% dalam kuota tahunan 250,000 kendaraan, dan bea anggur dari 150% menjadi 20–30%, menurut angka Komisi dalam pemberitaan sekunder. Negosiasi terpisah mengenai perlindungan investasi dan indikasi geografis berlanjut. [laporan otorisasi Dewan UE](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Dainik Jagran](https://english.dainikjagranmpcg.com/national/india-eu-trade-deal-approved-cheaper-european-cars-bigger-export-opportunities/article-50753)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2a9d8f'}}}}%%
@@ -198,7 +198,7 @@ xychart-beta
 
 Catatan: angka tepatnya adalah India meliberalisasi sepenuhnya 93% nilai impor saat ini dan 96.6% termasuk liberalisasi sebagian; Uni Eropa meliberalisasi sepenuhnya 91.4% dan hampir 99% termasuk liberalisasi sebagian. Grafik menggunakan 99 untuk angka hampir 99% yang dilaporkan.
 
-Kanada dan India mengumumkan bahwa perjanjian mereka akan menghapus atau mengurangi hambatan tarif dan nontarif atas lebih dari 95% perdagangan bilateral. Kanada akan menghapus bea atas 97.77% lini tarif yang mencakup 99.64% nilai ekspor India, dengan 97.16% lini bebas bea saat mulai berlaku. India akan memberikan akses preferensial atas sekitar 84% lini tarif yang mencakup sekitar 96.6% nilai perdagangan bilateral, dengan sekitar 77% lini menjadi bebas bea selama lima, tujuh, dan sepuluh tahun. Kanada merumuskan target perdagangan sebesar C$70 billion pada 2030; India merumuskannya sebesar $50 billion pada 2030. Garis dasar dalam pemberitaan berbeda menurut definisi dan tidak digabungkan di sini. [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms)
+Kanada dan India mengumumkan bahwa perjanjian mereka akan menghapus atau mengurangi hambatan tarif dan nontarif atas lebih dari 95% perdagangan bilateral. Kanada akan menghapus bea atas 97.77% lini tarif yang mencakup 99.64% nilai ekspor India, dengan 97.16% lini bebas bea saat mulai berlaku. India akan memberikan akses preferensial atas sekitar 84% lini tarif yang mencakup sekitar 96.6% nilai perdagangan bilateral, dengan sekitar 77% lini menjadi bebas bea selama lima, tujuh, dan sepuluh tahun. Kanada merumuskan target perdagangan sebesar C$70 miliar pada 2030; India merumuskannya sebesar $50 miliar pada 2030. Garis dasar dalam pemberitaan berbeda menurut definisi dan tidak digabungkan di sini. [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#d97706'}}}}%%
@@ -219,7 +219,7 @@ Pengecualian tetap substansial. Pengecualian India yang dilaporkan meliputi prod
 
 KTT Pemimpin G20 kedua puluh satu berlangsung di Trump National Doral Miami pada 14–15 Desember, di bawah presidensi Amerika Serikat, dengan Britania akan mengambil alih presidensi pada 2027. G20 terdiri atas sembilan belas ekonomi ditambah Uni Eropa dan Uni Afrika, yang menyumbang 85% produk domestik bruto global, 75% perdagangan internasional, dan dua pertiga populasi dunia dalam angka yang dikutip Reuters. Pilar agendanya adalah pertumbuhan dan deregulasi, kelimpahan energi, serta inovasi dan kecerdasan buatan. [Reuters](https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/)
 
-Penandatanganan dengan Vietnam dijadwalkan pada 14 Desember. Perwakilan Perdagangan Jamieson Greer menyatakan pada 13 Desember bahwa Vietnam akan memangkas tarif atas semua barang industri Amerika Serikat menjadi nol dan menghapus bea atas hampir semua barang pertanian. Ia tidak menyebutkan tarif Amerika Serikat atas barang Vietnam, tanggal mulai, atau jadwal, dan belum ada teks yang dirilis hingga Minggu. Posisi pemerintahan sebelumnya adalah batas 20% dengan perjanjian dan hingga 35% tanpa perjanjian berdasarkan usulan Section 301. [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/)
+Penandatanganan dengan Vietnam dijadwalkan pada 14 Desember. Perwakilan Perdagangan Jamieson Greer menyatakan pada 13 Desember bahwa Vietnam akan memangkas tarif atas semua barang industri Amerika Serikat menjadi nol dan menghapus bea atas hampir semua barang pertanian. Ia tidak menyebutkan tarif Amerika Serikat atas barang Vietnam, tanggal mulai, atau jadwal, dan belum ada teks yang dirilis hingga Minggu. Posisi pemerintahan sebelumnya adalah batas 20% dengan perjanjian dan hingga 35% tanpa perjanjian berdasarkan usulan Pasal 301. [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/)
 
 Pemberitaan pratinjau juga menggambarkan kemungkinan pertemuan dan pengumuman sela yang melibatkan India, Türkiye, negara-negara Asia Tengah, dan transit Kaukasus Selatan. Beberapa pratinjau itu berasal dari pratinjau berotoritas rendah dan diperlakukan dalam laporan ini sebagai diplomasi terjadwal atau yang diperkirakan, bukan sebagai perjanjian yang telah selesai. KTT sedang berlangsung pada akhir jendela cakupan.
 
@@ -229,7 +229,7 @@ Pemberitaan pratinjau juga menggambarkan kemungkinan pertemuan dan pengumuman se
 
 Insiden *Mira* dan *Aurelia* mengikuti serangan sepekan sebelumnya terhadap kapal roll-on/roll-off Turki *Lider Ilyas*, yang lima belas awaknya diselamatkan oleh *Mira*. Asosiasi Pemilik Kapal Turki menyatakan bahwa 147 dari 187 insiden kapal yang didokumentasikan sejak Februari 2022 terjadi tahun ini; kapal kargo umum dan kapal pengangkut curah menyumbang 92 dan kapal tanker 55. Dari 157 insiden terklasifikasi, 49 terkait dengan Turki. Asosiasi itu menyerukan peninjauan pengaturan risiko perang dan perlindungan serta ganti rugi. Inisiatif moratorium yang dipimpin Bulgaria bersama Romania, Turki, Mesir, dan India dilaporkan. [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/)
 
-Kementerian pertahanan Rusia mengklaim serangan terhadap kapal roll-on/roll-off di Chornomorsk pada 12 Desember dan terhadap tiga kapal kargo kering di atau sekitar Odesa pada 13 Desember, yang semuanya diduga membawa pasokan militer. Kapal-kapal itu tidak disebutkan namanya dan klaim tersebut tidak dikonfirmasi oleh Ukraina dalam informasi yang ditinjau. Ukraina menyerang kompleks gas-kondensat Novatek di Ust-Luga pada 11 Desember; ekspor minyak mentah dan produk pelabuhan itu rata-rata 842,000 barel per hari tahun ini. International Energy Agency melaporkan produksi minyak mentah Rusia turun sekitar 9% dari bulan ke bulan pada November menjadi 8.06 million barel per hari. [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/)
+Kementerian pertahanan Rusia mengklaim serangan terhadap kapal roll-on/roll-off di Chornomorsk pada 12 Desember dan terhadap tiga kapal kargo kering di atau sekitar Odesa pada 13 Desember, yang semuanya diduga membawa pasokan militer. Kapal-kapal itu tidak disebutkan namanya dan klaim tersebut tidak dikonfirmasi oleh Ukraina dalam informasi yang ditinjau. Ukraina menyerang kompleks gas-kondensat Novatek di Ust-Luga pada 11 Desember; ekspor minyak mentah dan produk pelabuhan itu rata-rata 842,000 barel per hari tahun ini. International Energy Agency melaporkan produksi minyak mentah Rusia turun sekitar 9% dari bulan ke bulan pada November menjadi 8.06 juta barel per hari. [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/)
 
 ### 3.8 Kembalinya Suez dan penumpukan di Eropa Utara
 
@@ -246,38 +246,38 @@ Rata-rata waktu tunggu kapal pada pekan 2–8 Desember adalah sekitar 2.1 hari d
 <span id="4-tariff-tracker"></span>
 ## 4. Pelacak tarif
 
-Tarif dinyatakan sebagai diusulkan, berlaku, atau terjadwal. Tarif yang diusulkan bukan bea yang harus dibayar. Apabila suatu langkah bersih dari bea most-favoured-nation atau bea Section 301 yang sudah ada, dasar itu dinyatakan karena tarif utama tidak dapat dibandingkan secara langsung antarekonomi.
+Tarif dinyatakan sebagai diusulkan, berlaku, atau terjadwal. Tarif yang diusulkan bukan bea yang harus dibayar. Apabila suatu langkah bersih dari bea negara yang paling diuntungkan atau bea Pasal 301 yang sudah ada, dasar itu dinyatakan karena tarif utama tidak dapat dibandingkan secara langsung antarekonomi.
 
 | Negara / blok | Langkah | Tarif | Tanggal berlaku | Status | Sumber |
 |---|---|---:|---|---|---|
-| Uni Eropa | Section 301 kelebihan kapasitas | Hingga 15%, bersih dari MFN dan Section 301 yang sudah ada | n/a | Diusulkan 3 Des; komentar ditunggu hingga 5 Jan 2027 | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
-| Jepang | Section 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
-| Korea Selatan | Section 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
-| Swiss | Section 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
-| Taiwan | Section 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
-| Bangladesh | Section 301 kelebihan kapasitas | Hingga 18%, bersih dari Section 301 yang sudah ada | n/a | Diusulkan |  |
-| Kamboja | Section 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
-| Indonesia | Section 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
-| Malaysia | Section 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
-| Thailand | Section 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
-| Singapura | Section 301 kelebihan kapasitas | Hingga 20%; 10% dengan perjanjian | n/a | Diusulkan |  |
-| India | Section 301 kelebihan kapasitas | Hingga 25%; 17% dengan perjanjian | n/a | Diusulkan |  |
-| Vietnam | Section 301 kelebihan kapasitas | Hingga 35%; 20% dengan perjanjian | n/a | Diusulkan; penandatanganan terjadwal 14 Des, tarif Amerika Serikat tidak disebutkan 13 Des | [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/) |
-| Tiongkok | Section 301 kelebihan kapasitas | Hingga 20% secara umum; 10% Annex A; Annex B dikecualikan; alternatif hingga 40% | n/a | Diusulkan | [Morgan Lewis](https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures) |
-| Meksiko | Section 301 kelebihan kapasitas | n/a | n/a | Penetapan yang dapat ditindaklanjuti 11 Des; tindakan responsif akan diusulkan | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
-| Norwegia | Section 301 kelebihan kapasitas | n/a | n/a | Tidak ada penetapan dalam rilis yang ditinjau |  |
-| Brasil | Modifikasi Section 301, pesawat jadi | 10% | n/a | Diusulkan; komentar ditunggu hingga 30 Des; dengar pendapat 14 Jan | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
+| Uni Eropa | Pasal 301 kelebihan kapasitas | Hingga 15%, bersih dari MFN dan Pasal 301 yang sudah ada | n/a | Diusulkan 3 Des; komentar ditunggu hingga 5 Jan 2027 | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
+| Jepang | Pasal 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
+| Korea Selatan | Pasal 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
+| Swiss | Pasal 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
+| Taiwan | Pasal 301 kelebihan kapasitas | Hingga 15%, dasar bersih | n/a | Diusulkan; komentar ditunggu hingga 5 Jan |  |
+| Bangladesh | Pasal 301 kelebihan kapasitas | Hingga 18%, bersih dari Pasal 301 yang sudah ada | n/a | Diusulkan |  |
+| Kamboja | Pasal 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
+| Indonesia | Pasal 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
+| Malaysia | Pasal 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
+| Thailand | Pasal 301 kelebihan kapasitas | Hingga 18%, dasar bersih | n/a | Diusulkan |  |
+| Singapura | Pasal 301 kelebihan kapasitas | Hingga 20%; 10% dengan perjanjian | n/a | Diusulkan |  |
+| India | Pasal 301 kelebihan kapasitas | Hingga 25%; 17% dengan perjanjian | n/a | Diusulkan |  |
+| Vietnam | Pasal 301 kelebihan kapasitas | Hingga 35%; 20% dengan perjanjian | n/a | Diusulkan; penandatanganan terjadwal 14 Des, tarif Amerika Serikat tidak disebutkan 13 Des | [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/) |
+| Tiongkok | Pasal 301 kelebihan kapasitas | Hingga 20% secara umum; 10% Annex A; Annex B dikecualikan; alternatif hingga 40% | n/a | Diusulkan | [Morgan Lewis](https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures) |
+| Meksiko | Pasal 301 kelebihan kapasitas | n/a | n/a | Penetapan yang dapat ditindaklanjuti 11 Des; tindakan responsif akan diusulkan | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
+| Norwegia | Pasal 301 kelebihan kapasitas | n/a | n/a | Tidak ada penetapan dalam rilis yang ditinjau |  |
+| Brasil | Modifikasi Pasal 301, pesawat jadi | 10% | n/a | Diusulkan; komentar ditunggu hingga 30 Des; dengar pendapat 14 Jan | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
 | Semua asal | Modifikasi gula terkait Brasil | Tambahan $0.44/kg tebu mentah; $0.60/kg bit mentah atau gula rafinasi | n/a | Diusulkan atas dasar nondiskriminatif | [USTR](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Brazil%20301%20Modification%20FRN.pdf) |
-| Tiongkok dan lainnya | Section 232 polisilikon dan turunannya | Tambahan 15% secara umum; 10% Britania Raya; batas total 15% untuk mitra terdaftar | 4 Des 2026 | Berlaku; harga impor minimum juga berlaku | [White House annex](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
+| Tiongkok dan lainnya | Pasal 232 polisilikon dan turunannya | Tambahan 15% secara umum; 10% Britania Raya; batas total 15% untuk mitra terdaftar | 4 Des 2026 | Berlaku; harga impor minimum juga berlaku | [lampiran Gedung Putih](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
 | Polisilikon | Harga impor minimum | $21/kg | 4 Des 2026 | Berlaku |  |
 | Ingot dan wafer | Harga impor minimum | $100/kg | 4 Des 2026 | Berlaku |  |
 | Sel surya | Harga impor minimum | $0.22/W | 4 Des 2026 | Berlaku |  |
 | Modul surya | Harga impor minimum | $0.38/W | 4 Des 2026 | Berlaku |  |
-| Drone di atas 25kg dan barang tertentu | Section 232 | 100% | 3 Sep 2026 | Berlaku; aplikasi onshoring mulai 15 Des | [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/) |
-| Drone hingga 25kg | Section 232 | 25% | 3 Sep 2026 | Berlaku |  |
-| Komponen drone lain, Annex III | Section 232 | 25% | 9 Feb 2027 | Terjadwal |  |
-| Baterai dan komponen | Investigasi Section 232 | n/a | n/a | Investigasi dimulai 3 Nov; pemberitahuan komentar terjadwal 16 Des |  |
-| Tiongkok | Pengecualian Section 301, 178 produk | Pengecualian dipertahankan | Hingga 9 Jan 2027, 11:59 p.m. ET | Berlaku; berakhir terjadwal |  |
+| Drone di atas 25kg dan barang tertentu | Pasal 232 | 100% | 3 Sep 2026 | Berlaku; aplikasi pemindahan produksi ke dalam negeri mulai 15 Des | [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/) |
+| Drone hingga 25kg | Pasal 232 | 25% | 3 Sep 2026 | Berlaku |  |
+| Komponen drone lain, Annex III | Pasal 232 | 25% | 9 Feb 2027 | Terjadwal |  |
+| Baterai dan komponen | Investigasi Pasal 232 | n/a | n/a | Investigasi dimulai 3 Nov; pemberitahuan komentar terjadwal 16 Des |  |
+| Tiongkok | Pengecualian Pasal 301, 178 produk | Pengecualian dipertahankan | Hingga 9 Jan 2027, 11:59 p.m. ET | Berlaku; berakhir terjadwal |  |
 | Kapal terkait Tiongkok | Biaya pelabuhan | Ditangguhkan | Hingga 9 Jan 2027, 11:59 p.m. ET | Penangguhan berlaku |  |
 | Tiongkok | Bea tambahan atas barang Amerika Serikat | 10% berlaku; 24% ditangguhkan | Penangguhan hingga 10 Jan 2027 | Berakhirnya gencatan terjadwal |  |
 | Impor Uni Eropa dari Tiongkok | Bea imbalan definitif, ban | 23.89–24.01% CVD; digabungkan dengan AD 23.94–52.00% | 5 Des 2026 | Berlaku | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602650) |
@@ -296,7 +296,7 @@ Tarif dinyatakan sebagai diusulkan, berlaku, atau terjadwal. Tarif yang diusulka
 | Baja canai panas Jepang ke Amerika Serikat | Peninjauan awal AD | Entitas Nippon Steel 26.87%; Tokyo Steel 3.10% | Awal 11 Des 2026 | Awal |  |
 | Rak baja Tiongkok ke Amerika Serikat | Peninjauan awal CVD | Nanjing Dongsheng 50.52%; Shenzhen Top China 134.47% | Awal 10 Des 2026 | Awal |  |
 | Lembaran aluminium India ke Amerika Serikat | Peninjauan akhir CVD | Manaksia Aluminium 7.62% | 10 Des 2026 | Akhir |  |
-| Paku baja dari Korea, Malaysia, Oman, Taiwan, Vietnam | Perintah AD dilanjutkan | Tarif deposit yang ada berlanjut | Berlaku 3 Des 2026 | Kelanjutan sunset diterbitkan 11 Des | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25147.htm) |
+| Paku baja dari Korea, Malaysia, Oman, Taiwan, Vietnam | Perintah AD dilanjutkan | Tarif deposit yang ada berlanjut | Berlaku 3 Des 2026 | Kelanjutan peninjauan akhir masa berlaku diterbitkan 11 Des | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25147.htm) |
 | Tromol rem CGI Tiongkok ke Amerika Serikat | Penetapan sirkumvensi | Deposit AD 150.25% dan CVD 11.94% dilaporkan | Berlaku 10 Des 2026; pemasukan mulai 27 Jan 2026 | Afirmatif akhir; tarif memerlukan verifikasi Federal Register | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25114.htm) |
 | Penerima manfaat AGOA | Perlakuan bebas bea dan ketentuan pakaian | Bebas bea sebagaimana diproklamasikan | Hingga 31 Des 2026 | Berakhir terjadwal | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
 | Haiti | Perlakuan bebas bea | Bebas bea sebagaimana diproklamasikan | Hingga 31 Des 2026 | Berakhir terjadwal | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
@@ -306,7 +306,7 @@ Tarif dinyatakan sebagai diusulkan, berlaku, atau terjadwal. Tarif yang diusulka
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#1e3a5f'}}}}%%
 xychart-beta
-    title "Tarif utama Section 301 yang diusulkan"
+    title "Tarif utama Pasal 301 yang diusulkan"
     x-axis ["UE dll", "Asia Tenggara", "Singapura", "India", "Vietnam", "Tiongkok"]
     y-axis "persen" 0 --> 40
     bar [15, 18, 20, 25, 35, 20]
@@ -325,7 +325,7 @@ xychart-beta
 
 Catatan: tarif gabungan bea imbalan dan antidumping secara tepat adalah pabrik Hankook di Tiongkok 23.94%, yang bekerja sama dalam kedua investigasi 28.72%, Shandong Linglong 30.88%, produsen yang bekerja sama hanya dalam antidumping 31.10%, Shandong Yongsheng 48.02%, dan semua produsen Tiongkok lainnya 52.00%. Sumber: Commission Implementing Regulation (EU) 2026/2650.
 
-**Analisis:** Sistem tarif kini memuat tiga lapisan berbeda yang sering dicampuradukkan dalam diskusi komersial. Lapisan pertama adalah bea yang harus dibayar, termasuk harga minimum polisilikon, bea ban Eropa, dan kuota hibrida. Lapisan kedua adalah bea yang diusulkan dengan proses komentar, terutama empat belas ekonomi Section 301 dan Brasil. Lapisan ketiga adalah temuan hukum atau investigasi tanpa tarif, termasuk Meksiko, baterai, dan baja berlapis. Bahasa kontrak seharusnya mengidentifikasi lapisan mana yang berlaku, karena penyesuaian harga, pengalihan asal, dan waktu pemasukan memiliki nilai yang berbeda dalam setiap kasus.
+**Analisis:** Sistem tarif kini memuat tiga lapisan berbeda yang sering dicampuradukkan dalam diskusi komersial. Lapisan pertama adalah bea yang harus dibayar, termasuk harga minimum polisilikon, bea ban Eropa, dan kuota hibrida. Lapisan kedua adalah bea yang diusulkan dengan proses komentar, terutama empat belas ekonomi Pasal 301 dan Brasil. Lapisan ketiga adalah temuan hukum atau investigasi tanpa tarif, termasuk Meksiko, baterai, dan baja berlapis. Bahasa kontrak seharusnya mengidentifikasi lapisan mana yang berlaku, karena penyesuaian harga, pengalihan asal, dan waktu pemasukan memiliki nilai yang berbeda dalam setiap kasus.
 
 ---
 
@@ -361,7 +361,7 @@ Brasil diperkirakan akan memperbarui permintaannya untuk panel Organisasi Perdag
 
 Bureau of Industry and Security menerbitkan pemberitahuan klarifikasi pada 7 Desember untuk tindakan polisilikon, yang menciptakan pos Bab 99 9903.45.40 hingga 9903.45.51 dan pos baru bagi perusahaan yang mengimpor barang tertentu dalam kondisi pemindahan produksi ke dalam negeri. Harmonized Tariff Schedule 2026 Revision 24 diterbitkan pada 7 Desember. Informasi yang ditinjau memberikan rentang pos yang berakhir pada .53, bukan .51; rentang tersebut harus diverifikasi dalam Harmonized Tariff Schedule terkini sebelum pengajuan entri. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24712.htm); [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/)
 
-Harga impor minimum adalah $21 per kilogram untuk polisilikon, $100 per kilogram untuk ingot dan wafer, $0,22 per watt untuk sel, dan $0,38 per watt untuk modul. Sertifikasi importir diwajibkan saat entri. Bea berdasarkan Pasal 301, langkah kerja paksa, perintah bea anti-dumping dan bea imbalan, tindakan Pasal 232 lainnya, dan bea most-favoured-nation diperhitungkan dalam perhitungan harga minimum dalam informasi yang ditinjau. Pemasukan ke zona perdagangan bebas tunduk pada status asing istimewa mulai 4 Desember.
+Harga impor minimum adalah $21 per kilogram untuk polisilikon, $100 per kilogram untuk ingot dan wafer, $0,22 per watt untuk sel, dan $0,38 per watt untuk modul. Sertifikasi importir diwajibkan saat entri. Bea berdasarkan Pasal 301, langkah kerja paksa, perintah bea anti-dumping dan bea imbalan, tindakan Pasal 232 lainnya, dan bea negara yang paling diuntungkan diperhitungkan dalam perhitungan harga minimum dalam informasi yang ditinjau. Pemasukan ke zona perdagangan bebas tunduk pada status asing istimewa mulai 4 Desember.
 
 Permohonan pemindahan produksi drone ke dalam negeri dibuka 15 Desember berdasarkan pemberitahuan Bureau of Industry and Security yang diajukan 11 Desember. Rencana yang disetujui akan memungkinkan impor drone, komponen, dan peralatan produksi tanpa bea Pasal 232 selama pembangunan, dalam volume yang dikaitkan dengan output tahunan yang secara wajar diantisipasi. Pembangunan harus dimulai sebelum 20 Januari 2029. Pemberitahuan tersebut dilaporkan tidak menetapkan batas waktu untuk keputusan Menteri. [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/)
 
@@ -377,9 +377,9 @@ Komentar mengenai usulan entri bernilai rendah, yang mencakup entri informal ele
 
 ### 5.5 Pengendalian ekspor: kuantum, Suriah, serta teknologi informasi dan komunikasi
 
-Aturan kuantum dan semikonduktor akan menambah empat Export Control Classification Numbers dan merevisi empat entri yang sudah ada. ECCN 3A004 baru mencakup refrigerasi helium loop tertutup dengan daya pendinginan sekurang-kurangnya 1.500 watt pada 4,5 kelvin. ECCN 3D008 mencakup perangkat lunak desain berbantuan komputer elektronik untuk sirkuit terpadu complementary metal-oxide-semiconductor yang dirancang untuk beroperasi pada atau di bawah 4,5 kelvin. ECCN 3D007 dan 3E005 mencakup perangkat lunak dan teknologi penyaluran daya sisi belakang. ECCN 6A004.a.5.a mencakup cermin dengan lapisan dielektrik dan total kehilangan optik di bawah 30 bagian per juta. Klausul penyelamatan dan transisi tiga puluh hari untuk pengiriman yang sedang dalam perjalanan berdasarkan pesanan aktual dilaporkan.
+Aturan kuantum dan semikonduktor akan menambah empat Nomor Klasifikasi Pengendalian Ekspor dan merevisi empat entri yang sudah ada. ECCN 3A004 baru mencakup refrigerasi helium sirkuit tertutup dengan daya pendinginan sekurang-kurangnya 1.500 watt pada 4,5 kelvin. ECCN 3D008 mencakup perangkat lunak desain berbantuan komputer elektronik untuk sirkuit terpadu semikonduktor oksida-logam komplementer yang dirancang untuk beroperasi pada atau di bawah 4,5 kelvin. ECCN 3D007 dan 3E005 mencakup perangkat lunak dan teknologi penyaluran daya sisi belakang. ECCN 6A004.a.5.a mencakup cermin dengan lapisan dielektrik dan total kehilangan optik di bawah 30 bagian per juta. Klausul penyelamatan dan transisi tiga puluh hari untuk pengiriman yang sedang dalam perjalanan berdasarkan pesanan aktual dilaporkan.
 
-Aturan Suriah menghapus 15 Code of Federal Regulations 746.9 dan 742.9, menghapus referensi Suriah dari ECCN 1C350, 1C355, dan 1C395, serta menurunkan ambang de minimis dari 10% menjadi 25% dalam informasi yang ditinjau. Persyaratan lisensi komputasi canggih tetap berlaku. Bureau of Industry and Security memperkirakan 520 lisensi lebih sedikit, 258 jam beban lebih sedikit per tahun, dan biaya lebih rendah sebesar $9.804. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
+Aturan Suriah menghapus 15 Code of Federal Regulations 746.9 dan 742.9, menghapus referensi Suriah dari ECCN 1C350, 1C355, dan 1C395, serta menaikkan ambang de minimis dari 10% menjadi 25% dalam informasi yang ditinjau. Persyaratan lisensi komputasi canggih tetap berlaku. Bureau of Industry and Security memperkirakan 520 lisensi lebih sedikit, 258 jam beban lebih sedikit per tahun, dan biaya lebih rendah sebesar $9.804. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 
 Rangkuman 13 Desember melaporkan penetapan final Office of Information and Communications Technology and Services pada Bureau of Industry and Security tertanggal 1 Desember yang melarang transaksi tertentu yang melibatkan RETN US LLC dan afiliasinya, yang digambarkan sebagai larangan kedua sejenisnya. [Peacock Tariff Consulting](https://www.peacocktariffconsulting.com/four-national-security-moves-in-two-weeks-icts-drone-onshoring-the-battery-232-probe-and-the-cfius-hook-in-the-ear/)
 
@@ -429,19 +429,19 @@ Pengamanan sementara mobil hibrida tetap berlaku hingga 18 Juni 2027. Kuota nega
 
 #### Peraturan deforestasi dan neraca perdagangan
 
-Peraturan Deforestasi Uni Eropa berlaku mulai 30 Desember 2026 untuk operator dan pedagang besar dan menengah, dan mulai 30 Juni 2027 untuk operator mikro dan kecil. Peraturan itu mencakup sapi, kakao, kopi, kelapa sawit, karet, kedelai, dan kayu. Produk harus bebas deforestasi, diproduksi secara sah, dan tercakup dalam pernyataan uji tuntas atau deklarasi yang disederhanakan. Denda hingga 4% dari omzet Uni Eropa dilaporkan. Tidak ditemukan perubahan tertanggal 7–14 Desember. [Global-e summary](https://docs.global-e.com/eu-deforestation-regulation-eudr)
+Peraturan Deforestasi Uni Eropa berlaku mulai 30 Desember 2026 untuk operator dan pedagang besar dan menengah, dan mulai 30 Juni 2027 untuk operator mikro dan kecil. Peraturan itu mencakup sapi, kakao, kopi, kelapa sawit, karet, kedelai, dan kayu. Produk harus bebas deforestasi, diproduksi secara sah, dan tercakup dalam pernyataan uji tuntas atau deklarasi yang disederhanakan. Denda hingga 4% dari omzet Uni Eropa dilaporkan. Tidak ditemukan perubahan tertanggal 7–14 Desember. [Ringkasan Global-e](https://docs.global-e.com/eu-deforestation-regulation-eudr)
 
 Referensi triwulanan terbaru Eurostat dalam jendela tersebut menunjukkan impor barang Uni Eropa dari negara non-Uni Eropa sebesar €730,0 miliar dan ekspor sebesar €694,0 miliar pada triwulan ketiga, dengan defisit €36,0 miliar. Tiongkok memasok €163,0 miliar, atau 22,3% impor; Amerika Serikat memasok €100,9 miliar, atau 13,8%. Ekspor Uni Eropa ke Amerika Serikat sebesar €137,0 miliar, atau 19,7%. [Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261126-1)
 
 #### Sanksi Rusia
 
-Para duta besar Uni Eropa menyepakati paket sanksi kedua puluh dua pada 11 Desember. Para menteri luar negeri mencapai kesepakatan politik pada 14 Desember, dengan adopsi formal diperkirakan pada akhir pekan dan keberlakuan hukum setelah penerbitan dalam Official Journal. Informasi yang ditinjau menggambarkan larangan transaksi yang mencakup sekitar enam puluh bank dan lembaga keuangan Rusia tambahan, langkah mengenai platform kripto dan pembayaran, tujuh puluh satu kapal armada bayangan tambahan, perpanjangan tiga puluh enam bulan untuk sanksi sektoral dan ekonomi, pengaktifan larangan visa bagi kombatan dan mantan kombatan Rusia, serta pembatasan layanan energi. Jumlah kapal final adalah n/a hingga teks Official Journal diterbitkan. Pernyataan Dewan mengonfirmasi kesepakatan politik dan menyatakan bahwa lebih dari 2.000 individu dan entitas telah dikenai sanksi sejak awal tahun. [Council of the European Union](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
+Para duta besar Uni Eropa menyepakati paket sanksi kedua puluh dua pada 11 Desember. Para menteri luar negeri mencapai kesepakatan politik pada 14 Desember, dengan adopsi formal diperkirakan pada akhir pekan dan keberlakuan hukum setelah penerbitan dalam Official Journal. Informasi yang ditinjau menggambarkan larangan transaksi yang mencakup sekitar enam puluh bank dan lembaga keuangan Rusia tambahan, langkah mengenai platform kripto dan pembayaran, tujuh puluh satu kapal armada bayangan tambahan, perpanjangan tiga puluh enam bulan untuk sanksi sektoral dan ekonomi, pengaktifan larangan visa bagi kombatan dan mantan kombatan Rusia, serta pembatasan layanan energi. Jumlah kapal final adalah n/a hingga teks Official Journal diterbitkan. Pernyataan Dewan mengonfirmasi kesepakatan politik dan menyatakan bahwa lebih dari 2.000 individu dan entitas telah dikenai sanksi sejak awal tahun. [Dewan Uni Eropa](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
 
 ### 6.2 Inggris
 
 Customs (Tariff and Miscellaneous Amendments) (No. 8) Regulations 2026 dibuat pada 7 Desember dan diajukan ke Parlemen pada 8 Desember. Versi tarif 1.35, tertanggal 1 Desember, ditambahkan ke dokumen referensi GOV.UK pada 8 Desember, dengan keberlakuan mulai 1 Januari 2027. Isi yang dilaporkan meliputi dokumen penggunaan yang diizinkan, penangguhan bea, kuota tarif, dan pengaturan preferensial yang diperbarui; penghapusan Indonesia dari Developing Countries Trading Scheme setelah reklasifikasinya sebagai negara berpendapatan menengah atas; pengurangan penggunaan yang diizinkan untuk baja khusus bagi pembangunan fregat angkatan laut; penyelarasan kode tarif dengan jadwal Uni Eropa berdasarkan Windsor Framework; dan perpanjangan penangguhan terpilih yang mengecualikan asal Rusia dan Belarus. [GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020)
 
-Bea most-favoured-nation turun dari 2,5% menjadi 2% untuk kode 4114101000 dan 4114109000, dan dari 7% menjadi 6% untuk kode terdaftar yang diawali 7019, mulai 1 Januari. Preferensi Developing Countries Trading Scheme turun dari 3,5% menjadi 2,5% untuk kode terdaftar; daftar kode lengkap adalah n/a dalam informasi yang ditinjau. [UK Trade Tariff](https://trade-tariff.service.gov.uk/news/stories/updates-to-mfn-duty-rates-and-developing-countries-trading-scheme-dcts-tariff-preferences--9-december-2026?country=FR)
+Bea negara yang paling diuntungkan turun dari 2,5% menjadi 2% untuk kode 4114101000 dan 4114109000, dan dari 7% menjadi 6% untuk kode terdaftar yang diawali 7019, mulai 1 Januari. Preferensi Developing Countries Trading Scheme turun dari 3,5% menjadi 2,5% untuk kode terdaftar; daftar kode lengkap adalah n/a dalam informasi yang ditinjau. [UK Trade Tariff](https://trade-tariff.service.gov.uk/news/stories/updates-to-mfn-duty-rates-and-developing-countries-trading-scheme-dcts-tariff-preferences--9-december-2026?country=FR)
 
 Investigasi Trade Remedies Authority mengenai baja berlapis dari India, Taiwan, Türkiye, dan Vietnam mewajibkan registrasi impor mulai 4 Desember berdasarkan empat puluh sembilan kode komoditas. Tidak ada bea yang dikenakan. Jika pemulihan definitif menyusul, bea dapat dibayarkan untuk periode hingga sembilan puluh hari sebelum pemulihan sementara. Registrasi pihak berkepentingan ditutup 17 Desember. [GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam)
 
@@ -510,7 +510,7 @@ Tidak ditemukan publikasi tertanggal 7–14 Desember dari International Trade In
 | 14 Des | Barang tubular ladang minyak, Meksiko | Peninjauan akhir AD yang diubah | Deposit TAMSA dikoreksi menjadi 1.37% |  |
 | 14 Des | Baja canai panas, Korea | Peninjauan awal CVD | Hyundai 0.66%; POSCO 1.10%; semua pihak lain 3.89% |  |
 | 14 Des | Balon plastik, Tiongkok | Investigasi AD dan CVD dimulai | n/a |  |
-| 11 Des | Paku baja, lima asal | Perintah AD dilanjutkan setelah peninjauan sunset | Deposit yang berlaku berlanjut | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25147.htm) |
+| 11 Des | Paku baja, lima asal | Perintah AD dilanjutkan setelah peninjauan akhir masa berlaku | Deposit yang berlaku berlanjut | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25147.htm) |
 | 11 Des | Baja canai panas, Jepang | Peninjauan awal AD | Entitas Nippon Steel 26.87%; Tokyo Steel 3.10% |  |
 | 10 Des | Kendaraan transportasi pribadi berkecepatan rendah, Tiongkok | Penyelidikan barang tercakup dimulai | n/a | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25127.htm) |
 | 10 Des | Rak baja, Tiongkok | Peninjauan awal CVD | 50.52% dan 134.47% untuk produsen yang disebutkan |  |
@@ -523,18 +523,18 @@ Perintah bea imbalan atas penutup bak truk menerapkan deposit mulai 7 Desember. 
 
 Penetapan drum rem besi grafit padat memperlakukan drum Tiongkok yang diuraikan sebagai barang yang dikembangkan kemudian yang mengelak perintah yang berlaku, atas dasar cakupan nasional. Customs and Border Protection akan menangguhkan likuidasi dan mewajibkan deposit tunai atas entri yang belum dilikuidasi yang dimasukkan atau ditarik untuk konsumsi pada atau setelah 27 Januari 2026, tanggal dimulainya penyelidikan. Tarif deposit antidumping 150.25% dan bea imbalan 11.94% dilaporkan dalam informasi yang ditinjau dan harus diverifikasi terhadap pemberitahuan Federal Register sebelum digunakan sebagai tarif utama. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25114.htm)
 
-Produk tin mill dari Tiongkok bukan tindakan baru Commerce dalam periode ini: margin akhir antidumping 136.52% dan bea imbalan 199.11% diumumkan pada 1 Desember dan diterbitkan pada 4 Desember. Peristiwa dalam periode ini adalah tenggat 11 Desember untuk brief pascasidang International Trade Commission, dengan pemungutan suara mengenai cedera diperkirakan pada Januari.
+Produk pelat timah dari Tiongkok bukan tindakan baru Departemen Perdagangan dalam periode ini: margin akhir antidumping 136.52% dan bea imbalan 199.11% diumumkan pada 1 Desember dan diterbitkan pada 4 Desember. Peristiwa dalam periode ini adalah tenggat 11 Desember untuk ringkasan pascasidang International Trade Commission, dengan pemungutan suara mengenai cedera diperkirakan pada Januari.
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#d97706'}}}}%%
 xychart-beta
     title "Tarif penegakan terpilih, persen"
-    x-axis ["Bak maks", "Rak maks", "Rem AD", "Tin AD", "Tin CVD"]
+    x-axis ["Bak maks", "Rak maks", "Rem AD", "Timah AD", "Timah CVD"]
     y-axis "persen" 0 --> 220
     bar [142.11, 134.47, 150.25, 136.52, 199.11]
 ```
 
-Catatan: tarif tepatnya adalah bea imbalan maksimum penutup bak truk 142.11%, tarif awal bea imbalan maksimum rak baja 134.47%, deposit antidumping drum rem dilaporkan 150.25%, dan margin akhir tin mill sebesar antidumping 136.52% dan bea imbalan 199.11% per 4 Desember. Tindakan-tindakan tersebut berada pada tahap prosedural yang berbeda.
+Catatan: tarif tepatnya adalah bea imbalan maksimum penutup bak truk 142.11%, tarif awal bea imbalan maksimum rak baja 134.47%, deposit antidumping drum rem dilaporkan 150.25%, dan margin akhir pelat timah sebesar antidumping 136.52% dan bea imbalan 199.11% per 4 Desember. Tindakan-tindakan tersebut berada pada tahap prosedural yang berbeda.
 
 ### 7.2 Investigasi pengelakan
 
@@ -548,7 +548,7 @@ Customs and Border Protection menyatakan bahwa pihaknya mengidentifikasi pengela
 
 Tidak ditemukan Withhold Release Order baru yang dikeluarkan pada 7–14 Desember. Dasbor Customs and Border Protection terakhir diubah pada 4 November dalam catatan pencarian informasi yang ditinjau. Pelacak ICPA, yang ditinjau pada 14 Desember, melaporkan enam puluh Withhold Release Order aktif dan sembilan Findings, dengan delapan perintah dikeluarkan pada tahun fiskal 2026. Daftar Entitas Uyghur Forced Labor Prevention Act berjumlah 190 entitas setelah pembaruan 29 Oktober, tanpa penambahan pada November dalam informasi yang ditinjau. [CBP](https://www.cbp.gov/trade/forced-labor/withhold-release-orders-and-findings); [ICPA](https://www.icpainc.org/forced-labor-tracker/)
 
-**Analisis:** Tidak adanya perintah baru dalam satu minggu tidak mengurangi eksposur berdasarkan perintah yang berlaku atau Daftar Entitas. Penyaringan tetap merupakan kewajiban pada tingkat pengiriman, terutama apabila pemasok, lokasi produksi, atau asal masukan berubah selama frontloading.
+**Analisis:** Tidak adanya perintah baru dalam satu minggu tidak mengurangi eksposur berdasarkan perintah yang berlaku atau Daftar Entitas. Penyaringan tetap merupakan kewajiban pada tingkat pengiriman, terutama apabila pemasok, lokasi produksi, atau asal masukan berubah selama pemuatan awal.
 
 ### 7.4 Regulasi maritim
 
@@ -591,7 +591,7 @@ Catatan: defisit barang Oktober yang tepat adalah Vietnam $33.7 miliar, Meksiko 
 
 ### 8.2 Perdagangan Tiongkok, November 2026
 
-Total perdagangan barang Tiongkok adalah $741.9 miliar pada November, naik 34.9% dari tahun ke tahun. Ekspor sebesar $429.73 miliar, naik 30.2%, dan impor $312.19 miliar, naik 41.8%, pertumbuhan impor tercepat sejak Mei 2021 dalam pelaporan Reuters. Satu media mencetak pertumbuhan impor sebesar 41.6%; laporan ini menggunakan 41.8% sebagai angka bea cukai dan Reuters serta mencatat varian tersebut. Surplus bulanan adalah $117.54 miliar, bulan ketujuh berturut-turut di atas $100 miliar. [State Council](https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html); [CNN](https://www.cnn.com/2026/12/07/economy/china-record-trade-surplus-intl-hnk?cid=external-feeds_iluminar_meta)
+Total perdagangan barang Tiongkok adalah $741.9 miliar pada November, naik 34.9% dari tahun ke tahun. Ekspor sebesar $429.73 miliar, naik 30.2%, dan impor $312.19 miliar, naik 41.8%, pertumbuhan impor tercepat sejak Mei 2021 dalam pelaporan Reuters. Satu media mencetak pertumbuhan impor sebesar 41.6%; laporan ini menggunakan 41.8% sebagai angka bea cukai dan Reuters serta mencatat varian tersebut. Surplus bulanan adalah $117.54 miliar, bulan ketujuh berturut-turut di atas $100 miliar. [Dewan Negara](https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html); [CNN](https://www.cnn.com/2026/12/07/economy/china-record-trade-surplus-intl-hnk?cid=external-feeds_iluminar_meta)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#7c3aed'}}}}%%
@@ -635,7 +635,7 @@ Descartes merilis Global Shipping Report Desembernya pada 10 Desember. Impor kon
 
 Impor asal Tiongkok turun 18.5% dari bulan ke bulan menjadi 804,843 unit, terendah sejak April 2026, mengakhiri empat kenaikan bulanan berturut-turut dan menyumbang 68.3% dari total penurunan Amerika Serikat dari bulan ke bulan. Impor dari sepuluh negara asal teratas turun 12.2%; penurunan Tiongkok sebesar 182,962 unit mewakili 76.6% dari penurunan bersih kelompok tersebut. Sembilan dari sepuluh pelabuhan Pantai Barat, Timur, dan Teluk teratas mencatat volume dari bulan ke bulan yang lebih rendah, dan tujuh menunjukkan perbaikan keterlambatan transit pelabuhan. Jackson Wood, wakil presiden peraturan perdagangan, menyatakan bahwa pertumbuhan sejak awal tahun bergerak dari 0.8% pada September menjadi 2.3% pada Oktober dan 2.9% hingga November, serta menyarankan importir yang merencanakan awal 2027 untuk memantau keamanan maritim, perubahan rute pengangkut, eksposur pengadaan, dan perlakuan tarif. [Descartes](https://www.descartes.com/resources/knowledge-center/descartes-releases-december-global-shipping-report-us-container-imports-post-second-highest-november)
 
-Descartes juga mengumumkan penerimaan Toronto Stock Exchange atas tawaran penerbit dalam kegiatan normal untuk membeli kembali hingga 8,529,825 saham biasa, sekitar 10% dari saham beredar publik, dari 11 Desember 2026 hingga 10 Desember 2027. Tawaran sebelumnya berakhir pada 10 Desember; 665,700 saham telah dibeli kembali seharga $46.1 juta dalam tiga kuartal pertama. [Descartes filing summary](https://flashfinanceusa.com/stock/DSGX/8-k-filings/)
+Descartes juga mengumumkan penerimaan Toronto Stock Exchange atas tawaran penerbit dalam kegiatan normal untuk membeli kembali hingga 8,529,825 saham biasa, sekitar 10% dari saham beredar publik, dari 11 Desember 2026 hingga 10 Desember 2027. Tawaran sebelumnya berakhir pada 10 Desember; 665,700 saham telah dibeli kembali seharga $46.1 juta dalam tiga kuartal pertama. [ringkasan pengajuan Descartes](https://flashfinanceusa.com/stock/DSGX/8-k-filings/)
 
 TradeInt menerbitkan dua item data perdagangan negara pada 11 Desember. Tiongkok memasok $39.73 miliar, atau 27.57%, dari impor Arab Saudi yang dilacak pada 2025, menempati peringkat pertama di antara pemasok. Tiongkok daratan memimpin impor Pakistan pada Januari hingga Juli 2026 sebesar $14.1 miliar, atau 34.1%. [TradeInt](https://tradeint.com/insights/saudi-arabia-imports-by-country/); [TradeInt Insights](https://tradeint.com/insights/)
 
@@ -701,9 +701,9 @@ xychart-beta
 
 Catatan: pembacaan pasti Shanghai Containerized Freight Index adalah 3,503.78 pada 20 November, 3,569.54 pada 27 November, 3,606.44 pada 4 Desember, dan 3,715.63 pada 11 Desember.
 
-Indeks Freight Right pada 8 Desember menempatkan China dan Asia Timur ke Pantai Barat Amerika Serikat pada $6,574 per satuan setara empat puluh kaki, turun 5.56% dalam sepekan, dan ke Pantai Timur pada $9,480, naik 1.38%. Aktivitas pemesanan digambarkan mendekati normal, tanpa penumpukan muatan di muka yang signifikan dalam indeks tersebut, dengan peringatan bahwa lonjakan akhir tahun masih mungkin terjadi. [Container News](https://container-news.com/freight-right-warns-of-potential-year-end-surge-in-china-us-freight-rates/)
+Indeks Freight Right pada 8 Desember menempatkan Tiongkok dan Asia Timur ke Pantai Barat Amerika Serikat pada $6,574 per satuan setara empat puluh kaki, turun 5.56% dalam sepekan, dan ke Pantai Timur pada $9,480, naik 1.38%. Aktivitas pemesanan digambarkan mendekati normal, tanpa penumpukan muatan di muka yang signifikan dalam indeks tersebut, dengan peringatan bahwa lonjakan akhir tahun masih mungkin terjadi. [Container News](https://container-news.com/freight-right-warns-of-potential-year-end-surge-in-china-us-freight-rates/)
 
-Biaya tambahan pertengahan Desember telah dijadwalkan. Biaya tambahan musim puncak Maersk mulai 14 Desember adalah $1,500 per satuan setara empat puluh kaki dari Timur Jauh ke Eropa Utara dan $2,000 ke Mediterania. CMA CGM menjadwalkan $800 per satuan setara dua puluh kaki dari Asia ke Eropa Utara mulai 14 Desember. Tarif freight-all-kinds MSC dilaporkan mulai 15 atau 16 Desember, dengan sumber yang berbeda mengenai tanggalnya, sebesar $5,600–$5,800 ke Eropa Utara dan $7,500 ke Mediterania. Peter Sand dari Xeneta menyatakan pada 11 Desember bahwa tarif Mediterania dapat mengancam $7,000, level tertinggi baru pada 2026. [The Loadstar](https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/)
+Biaya tambahan pertengahan Desember telah dijadwalkan. Biaya tambahan musim puncak Maersk mulai 14 Desember adalah $1,500 per satuan setara empat puluh kaki dari Timur Jauh ke Eropa Utara dan $2,000 ke Mediterania. CMA CGM menjadwalkan $800 per satuan setara dua puluh kaki dari Asia ke Eropa Utara mulai 14 Desember. Tarif tarif semua jenis barang MSC dilaporkan mulai 15 atau 16 Desember, dengan sumber yang berbeda mengenai tanggalnya, sebesar $5,600–$5,800 ke Eropa Utara dan $7,500 ke Mediterania. Peter Sand dari Xeneta menyatakan pada 11 Desember bahwa tarif Mediterania dapat mengancam $7,000, level tertinggi baru pada 2026. [The Loadstar](https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/)
 
 ### 9.2 Kapasitas: peningkatan timur-barat yang serentak
 
@@ -734,11 +734,11 @@ Drewry menyatakan kapasitas yang ditawarkan naik 9.6% sepanjang tahun hingga Nov
 
 ### 9.3 Curah kering
 
-Baltic Dry Index turun 26 poin, atau 0.8%, menjadi 3,247 pada 11 Desember, level terendah sejak 3 Desember, dan turun 1.5% dalam sepekan dari 3,298. Capesize turun menjadi 5,072, Panamax menjadi 2,473, Supramax naik menjadi 1,950, level tertinggi sejak 29 Juli 2022, dan Handysize berada pada 1,163. Rata-rata pendapatan harian Capesize sekitar $42,500. [Baltic Exchange weekly report](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026); [Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
+Baltic Dry Index turun 26 poin, atau 0.8%, menjadi 3,247 pada 11 Desember, level terendah sejak 3 Desember, dan turun 1.5% dalam sepekan dari 3,298. Capesize turun menjadi 5,072, Panamax menjadi 2,473, Supramax naik menjadi 1,950, level tertinggi sejak 29 Juli 2022, dan Handysize berada pada 1,163. Rata-rata pendapatan harian Capesize sekitar $42,500. [laporan mingguan Baltic Exchange](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026); [Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
 
 ### 9.4 Kapal tanker dan gas
 
-Penilaian Baltic Pekan 50 menunjukkan tarif kapal pengangkut minyak mentah sangat besar kehilangan pijakan lebih lanjut, sementara Suezmax dan beberapa rute kapal tanker produk menguat. Rute kapal pengangkut minyak mentah sangat besar dari Teluk Timur Tengah ke China, TD3C, dinilai pada Worldscale 975, dengan pendapatan setara sewa waktu pulang-pergi $1,035,219 per hari. Teluk Oman ke China adalah Worldscale 288.63 dan $282,059 per hari; Afrika Barat ke China adalah Worldscale 252.43 dan $228,624 per hari. Suezmax Nigeria ke Kontinen Britania Raya adalah Worldscale 419.44 dan sekitar $222,900 per hari; CPC Laut Hitam ke Augusta adalah Worldscale 472.22 dan lebih dari $352,300 per hari. Level indeks komposit kapal tanker bersih dan kotor Baltic untuk Pekan 50 adalah n/a dalam informasi yang ditinjau. [Baltic Exchange](https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-50.html)
+Penilaian Baltic Pekan 50 menunjukkan tarif kapal pengangkut minyak mentah sangat besar kehilangan pijakan lebih lanjut, sementara Suezmax dan beberapa rute kapal tanker produk menguat. Rute kapal pengangkut minyak mentah sangat besar dari Teluk Timur Tengah ke Tiongkok, TD3C, dinilai pada Worldscale 975, dengan pendapatan setara sewa waktu pulang-pergi $1,035,219 per hari. Teluk Oman ke Tiongkok adalah Worldscale 288.63 dan $282,059 per hari; Afrika Barat ke Tiongkok adalah Worldscale 252.43 dan $228,624 per hari. Suezmax Nigeria ke Kontinen Britania Raya adalah Worldscale 419.44 dan sekitar $222,900 per hari; CPC Laut Hitam ke Augusta adalah Worldscale 472.22 dan lebih dari $352,300 per hari. Level indeks komposit kapal tanker bersih dan kotor Baltic untuk Pekan 50 adalah n/a dalam informasi yang ditinjau. [Baltic Exchange](https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-50.html)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#e76f51'}}}}%%
@@ -755,18 +755,18 @@ Angka Clarksons untuk 11 Desember, yang tidak dapat dibandingkan secara langsung
 
 ### 9.5 Kargo udara
 
-Tolok ukur udara Freightos untuk 8 Desember menempatkan China dan Timur Jauh ke Amerika Utara pada $10.33 per kilogram, turun 4% dalam sepekan, setelah $10.75 pada pekan sebelumnya, level tertinggi sejak Mei 2022. China ke Eropa Utara turun 15% menjadi $4.59 per kilogram, sementara Eropa Utara ke Amerika Utara naik 3% menjadi $3.88. Tolok ukur global turun 1% dalam sepekan dan naik 35% secara tahunan. [Freightos](https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/)
+Tolok ukur udara Freightos untuk 8 Desember menempatkan Tiongkok dan Timur Jauh ke Amerika Utara pada $10.33 per kilogram, turun 4% dalam sepekan, setelah $10.75 pada pekan sebelumnya, level tertinggi sejak Mei 2022. Tiongkok ke Eropa Utara turun 15% menjadi $4.59 per kilogram, sementara Eropa Utara ke Amerika Utara naik 3% menjadi $3.88. Tolok ukur global turun 1% dalam sepekan dan naik 35% secara tahunan. [Freightos](https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2563eb'}}}}%%
 xychart-beta
     title "Tarif kargo udara, $/kg"
-    x-axis ["China-Am.Utara", "China-Eropa", "Eropa-Am.Utara"]
+    x-axis ["Tiongkok-Am.Utara", "Tiongkok-Eropa", "Eropa-Am.Utara"]
     y-axis "dolar per kilogram" 0 --> 12
     bar [10.33, 4.59, 3.88]
 ```
 
-Catatan: rata-rata mingguan Freightos yang pasti pada 8 Desember adalah China dan Timur Jauh ke Amerika Utara $10.33 per kilogram, China ke Eropa Utara $4.59, dan Eropa Utara ke Amerika Utara $3.88.
+Catatan: rata-rata mingguan Freightos yang pasti pada 8 Desember adalah Tiongkok dan Timur Jauh ke Amerika Utara $10.33 per kilogram, Tiongkok ke Eropa Utara $4.59, dan Eropa Utara ke Amerika Utara $3.88.
 
 Data WorldACD pekan 49, untuk 30 November hingga 6 Desember dan dilaporkan sekitar 12 Desember, menempatkan tarif pasar penuh global pada $3.48 per kilogram, dibandingkan $3.53 pada pekan sebelumnya. Tarif spot naik 1% menjadi $4.22, naik 37% secara tahunan, sementara tarif kontrak turun 2% dan tonase naik 1% dalam sepekan. Tarif spot Asia Pasifik ke Amerika Serikat adalah $8.21 per kilogram, naik 30% secara tahunan, didukung permintaan peralatan kecerdasan buatan. Tarif spot Asia ke Eropa turun 1% menjadi $5.42, penurunan pertama sejak Agustus, dengan tonase turun 19% secara tahunan. [Forwarder News](https://www.forwardernews.com/news/2026-12-12-air-cargo-rates-slip-us-spot-falls)
 
@@ -806,18 +806,18 @@ Tidak ditemukan pemogokan pelabuhan Amerika Serikat terverifikasi tertanggal 7�
 ```mermaid
 timeline
     title Kalender tarif dan kepabeanan Amerika Serikat
-    2026-12-11 : Penetapan Section 301 Meksiko
+    2026-12-11 : Penetapan Pasal 301 Meksiko
                : Aturan kuantum BIS diajukan
                : Fleksibilitas importir asing CBP
     2026-12-15 : Aturan kuantum BIS dijadwalkan berlaku
-               : Pendaftaran onshoring drone dibuka
-    2026-12-30 : Komentar Section 301 Brasil jatuh tempo
-    2027-01-05 : Komentar Section 301 jatuh tempo
+               : Pendaftaran pemindahan produksi drone ke dalam negeri dibuka
+    2026-12-30 : Komentar Pasal 301 Brasil jatuh tempo
+    2027-01-05 : Komentar Pasal 301 jatuh tempo
                : Aturan importir asing berlaku
     2027-01-09 : Pengecualian Tiongkok dan penangguhan biaya pelabuhan berakhir
     2027-01-10 : Gencatan Amerika Serikat-Tiongkok berakhir
-    2027-01-14 : Sidang Section 301 Brasil
-    2027-01-25 : Sidang Section 301 dimulai
+    2027-01-14 : Sidang Pasal 301 Brasil
+    2027-01-25 : Sidang Pasal 301 dimulai
 ```
 
 ```mermaid
@@ -843,7 +843,7 @@ timeline
     2026-12-14 : Kapal tanker terkena serangan timur laut Limah
                : Komite Keselamatan Maritim IMO dibuka
     2026-12-20 : Gemini AE3 dijadwalkan dari Shanghai
-    2026-12-27 : Draft Panama turun menjadi 49 kaki
+    2026-12-27 : Sarat air Panama turun menjadi 49 kaki
     2027-01-01 : Pembatasan kunjungan pelabuhan Hormuz diumumkan mulai
     2027-01-14 : Gemini AE1 dijadwalkan dari Shanghai
 ```
@@ -859,15 +859,15 @@ timeline
 |---|---|---|---|
 | 15 Des 2026 | Makan malam Trump–Xi, G20 Miami | Ketentuan perpanjangan gencatan menjadi fokus; tidak ada pengumuman besar yang diperkirakan | [Reuters](https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/) |
 | 15 Des 2026 | Aturan kuantum dan semikonduktor BIS | Publikasi dan pemberlakuan Federal Register yang dijadwalkan |  |
-| 15 Des 2026 | Pendaftaran onshoring drone dibuka | Rencana yang disetujui dapat menerima keringanan Section 232 selama konstruksi | [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/) |
+| 15 Des 2026 | Pendaftaran pemindahan produksi drone ke dalam negeri dibuka | Rencana yang disetujui dapat menerima keringanan Pasal 232 selama konstruksi | [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/) |
 | 16 Des 2026 | Penandatanganan FTA UE–India, Brussels | Persetujuan parlemen dan prosedur India masih diperlukan | [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/european-commission-chief-von-der-leyen-confirms-india-eu-fta-signing-with-pm-modi-next-week/printarticle/136672817.cms) |
-| 16 Des 2026 | Pemberitahuan komentar Section 232 baterai | Publikasi dijadwalkan; komentar jatuh tempo dua puluh satu hari kemudian |  |
+| 16 Des 2026 | Pemberitahuan komentar Pasal 232 baterai | Publikasi dijadwalkan; komentar jatuh tempo dua puluh satu hari kemudian |  |
 | 16 Des 2026 | Rilis perdagangan Oktober Eurostat | Perdagangan internasional barang kawasan euro | [Eurostat](https://ec.europa.eu/eurostat/news/euro-indicators) |
 | 17 Des 2026 | Pendaftaran AD0098 baja berlapis Inggris ditutup | Tenggat pendaftaran pihak berkepentingan | [GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam) |
 | 17 Des 2026 | Badan Penyelesaian Sengketa WTO | Permintaan panel kedua Brasil diperkirakan | [Paral](https://paral.news/a/en/2026-12-13/brazil-wto-panel-sugar-embraer-tariffs-dec2026.html) |
 | 21–22 Des 2026 | Mogok pelaut Yunani | Mogok nasional empat puluh delapan jam diputuskan | [Splash247](https://splash247.com/greek-seafarers-call-nationwide-pre-christmas-strike/) |
-| 27 Des 2026 | Pengurangan draft Terusan Panama | Draft maksimum Neopanamax 49 kaki | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
-| 30 Des 2026 | Komentar tertulis Section 301 Brasil jatuh tempo | Sidang 14 Januari | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
+| 27 Des 2026 | Pengurangan sarat air Terusan Panama | Sarat air maksimum Neopanamax 49 kaki | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
+| 30 Des 2026 | Komentar tertulis Pasal 301 Brasil jatuh tempo | Sidang 14 Januari | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
 | 30 Des 2026 | Regulasi deforestasi UE berlaku | Operator dan pedagang besar dan menengah | [Ringkasan Global-e](https://docs.global-e.com/eu-deforestation-regulation-eudr) |
 | 31 Des 2026 | Berakhirnya bebas bea AGOA dan Haiti | Sebagaimana diproklamasikan | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
 | 31 Des 2026 | Hari terakhir rabat PPN baterai Tiongkok | Rabat 6% dilaporkan berakhir |  |
@@ -875,25 +875,25 @@ timeline
 | 1 Jan 2027 | Mekanisme penyesuaian batas karbon Inggris dimulai | Aluminium, semen, pupuk, hidrogen, besi dan baja | [Avask](https://avask.com/blog/cbam/) |
 | 1 Jan 2027 | CBAM UE diperluas ke Islandia dan Norwegia | Satu kawasan CBAM dilaporkan | [Environment + Energy Leader](https://www.environmentenergyleader.com/articles/45600-carbon-border-adjustment-mechanism-cbam-explained) |
 | 1 Jan 2027 | Pembatasan kunjungan pelabuhan Hormuz diumumkan | Kapal yang singgah di pelabuhan Israel dilarang selama 24 bulan | [JINSA](https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.11.26.pdf) |
-| 5 Jan 2027 | Komentar Section 301 dan permintaan sidang jatuh tempo | Empat belas ekonomi | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
-| 5 Jan 2027 | Aturan importer-of-record asing berlaku | Deklarasi diwajibkan; peringatan ACE dimulai | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
+| 5 Jan 2027 | Komentar Pasal 301 dan permintaan sidang jatuh tempo | Empat belas ekonomi | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
+| 5 Jan 2027 | Aturan importir tercatat asing berlaku | Deklarasi diwajibkan; peringatan ACE dimulai | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
 | 7 Jan 2027 | Rilis perdagangan November Amerika Serikat | Census Bureau dan Bureau of Economic Analysis | [Bureau of Economic Analysis](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026) |
-| 9 Jan 2027 | Pengecualian Section 301 Tiongkok berakhir | 178 pengecualian hingga pukul 23.59 ET |  |
+| 9 Jan 2027 | Pengecualian Pasal 301 Tiongkok berakhir | 178 pengecualian hingga pukul 23.59 ET |  |
 | 9 Jan 2027 | Penangguhan biaya pelabuhan kapal terkait Tiongkok berakhir | Hingga pukul 23.59 ET |  |
 | 10 Jan 2027 | Gencatan Amerika Serikat–Tiongkok berakhir | Ketentuan perpanjangan belum diterbitkan | [Reuters](https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/) |
 | 10 Jan 2027 | Penangguhan pengendalian ekspor Tiongkok berakhir | Paket Oktober 2025 dan penangguhan bea 24% | [Materials Dispatch](https://www.materialsdispatch.com/en/countries/china) |
 | 11–13 Jan 2027 | Pertemuan reformasi WTO dimulai | Jadwal yang diusulkan | [World Trade Organization](https://www.wto.org/english/tratop_e/reform_e/reform_e.htm) |
-| 14 Jan 2027 | Sidang Section 301 Brasil | Dapat berlanjut 15 Januari | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
+| 14 Jan 2027 | Sidang Pasal 301 Brasil | Dapat berlanjut 15 Januari | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
 | 15 Jan 2027 | Komentar pengungkapan rantai pasok jatuh tempo | Pemberitahuan awal, tidak ada persyaratan yang diberlakukan | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24149.htm) |
-| 25 Jan 2027 | Sidang Section 301 dimulai | Empat belas ekonomi | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
+| 25 Jan 2027 | Sidang Pasal 301 dimulai | Empat belas ekonomi | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
 | 25 Jan 2027 | Pertemuan perundingan pertanian WTO | Direncanakan | [World Trade Organization](https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm) |
 | 27 Jan 2027 | Penangguhan galium, germanium, dan antimon Tiongkok berakhir | Langkah khusus Amerika Serikat | [Materials Dispatch](https://www.materialsdispatch.com/en/countries/china) |
 | 1 Feb 2027 | Penjualan sertifikat CBAM UE dibuka | Platform pusat bersama | [Avask](https://avask.com/blog/cbam/) |
 | 1 Feb 2027 | Keringanan Kanada berakhir untuk barang tertentu | Kawat aluminium, ekstrusi, dan karton | [Finance Canada](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) |
 | 9 Feb 2027 | Bea Annex III drone | 25% untuk komponen lain |  |
 | 11–12 Feb 2027 | Forum Global WCO tentang Asal Barang | Pendaftaran dibuka | [World Customs Organization](https://www.wcoomd.org/en/media/newsroom/2026.aspx) |
-| 5 Mei 2027 | Peringatan ACE berakhir | Penegakan bertahap importer-of-record asing | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
-| 6 Mei 2027 | Tenggat kepatuhan penuh broker | Aturan importer-of-record asing | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
+| 5 Mei 2027 | Peringatan ACE berakhir | Penegakan bertahap importir tercatat asing | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
+| 6 Mei 2027 | Tenggat kepatuhan penuh broker | Aturan importir tercatat asing | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
 
 ---
 

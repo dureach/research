@@ -15,15 +15,15 @@ draft: false
 
 1. [执行摘要](#1-executive-summary)
 2. [警报](#2-alerts)
-3. [要闻——深度解析](#3-top-stories--deep-dives)
+3. [重点报道——深度解析](#3-top-stories--deep-dives)
 4. [关税追踪](#4-tariff-tracker)
 5. [美国政策深度解析](#5-us-policy-deep-dive)
 6. [各地区世界政策](#6-world-policy-by-region)
 7. [执法行动](#7-enforcement-actions)
 8. [数据发布](#8-data-releases)
 9. [货运市场](#9-freight-market)
-10. [政策时间表](#10-policy-timelines)
-11. [未来90天截止日期与活动](#11-upcoming-deadlines--events-next-90-days)
+10. [政策时间线](#10-policy-timelines)
+11. [即将到来的期限与事件（未来90天）](#11-upcoming-deadlines--events-next-90-days)
 12. [来源与方法](#12-sources--methodology)
 
 ---
@@ -35,13 +35,13 @@ draft: false
 
 在华盛顿，美国贸易代表办公室于12月11日认定，墨西哥在制造业结构性产能过剩和生产方面的行为、政策和做法不合理，对美国商业造成负担或限制，可依据301条款采取行动，同时表示应对措施将于日后提出。墨西哥一案尚未公布税率、关税附件或生效日期。墨西哥成为受调查的16个经济体中第15个收到肯定认定的经济体；在审查信息中，挪威仍未收到认定。12月3日收到拟议关税的14个经济体面临2027年1月5日的书面意见和听证请求截止日期。[USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and)
 
-欧洲在两条战线上推进。欧洲委员会于12月9日提出DiversifyEU和ReadyEU经济安全一揽子方案，提议针对一个或多个第三国占欧盟某商品进口额至少50%的依赖情形设立多元化工具，针对贸易胁迫设立快速反应工具，并加快贸易防御。同日，欧盟理事会授权签署欧盟—印度自由贸易协定并临时适用，签署定于12月16日在布鲁塞尔举行。加拿大和印度于12月12日在渥太华宣布完成《全面经济伙伴关系协定》谈判。覆盖时段结束时，两项协定均尚未生效。[ING Think](https://think.ing.com/downloads/pdf/article/europe-wants-to-reach-the-next-level-of-strategic-autonomy); [EU Council authorisation report](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms)
+欧洲在两条战线上推进。欧洲委员会于12月9日提出DiversifyEU和ReadyEU经济安全一揽子方案，提议针对一个或多个第三国占欧盟某商品进口额至少50%的依赖情形设立多元化工具，针对贸易胁迫设立快速反应工具，并加快贸易防御。同日，欧盟理事会授权签署欧盟—印度自由贸易协定并临时适用，签署定于12月16日在布鲁塞尔举行。加拿大和印度于12月12日在渥太华宣布完成《全面经济伙伴关系协定》谈判。覆盖时段结束时，两项协定均尚未生效。[ING Think](https://think.ing.com/downloads/pdf/article/europe-wants-to-reach-the-next-level-of-strategic-autonomy); [欧盟理事会授权报道](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms)
 
 - **霍尔木兹：袭击持续，航运未见恢复。** 布伦特原油于12月8日收于每桶101.36美元。联合海事信息中心报告称，12月6日至9日每天约有35次美国协助的通行，海峡以东锚地约有161艘商船静止停泊。据报道，船对船转运正从富查伊拉转向阿曼的苏哈尔和希纳斯。据四名熟悉会议情况的人士称，美国于12月10日敦促航运公司和石油贸易商增加霍尔木兹海峡航运，但未提供额外军事支持。[gCaptain](https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/); [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/)
 - **美国进口创纪录。** 美国主要港口10月处理了创纪录的241万标准箱重载进口，同比增长16.3%。根据全国零售联合会和Hackett Associates于12月9日发布的《全球港口追踪》，12月预计为232万标准箱，增长15.5%，将成为有记录以来最繁忙的12月。2026年全年进口预计为2660万标准箱，增长4.4%。[FreightWaves](https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record); [Port Technology](https://www.porttechnology.org/news/global-trade/us-imports-teus-october/)
 - **中国顺差在11个月内逼近全年纪录。** 中国1月至11月货物顺差达到约1.16万亿美元，接近据报2025年全年1.19万亿美元的纪录。11月出口同比增长30.2%至4297.3亿美元，进口增长41.8%至3121.9亿美元，当月顺差为1175.4亿美元。[CNN](https://www.cnn.com/2026/12/07/economy/china-record-trade-surplus-intl-hnk?cid=external-feeds_iluminar_meta); [State Council](https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html)
 - **美国逆差10月大幅扩大。** 货物和服务逆差增长15.0%至1203亿美元，进口达4516亿美元，出口达3314亿美元。货物逆差为1503亿美元，服务顺差为300亿美元。[Bureau of Economic Analysis](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026); [Census Bureau](https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf)
-- **出口管制方向相反。** 工业与安全局准备对指定的量子和半导体物品实行全球许可证要求，该规则于12月11日提交，定于12月15日在《联邦公报》公布并生效。另一项最终规则自12月8日起放宽了叙利亚在《出口管理条例》下的地位。[Federal Register document 2026-25027](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
+- **出口管制方向相反。** 工业与安全局准备对指定的量子和半导体物品实行全球许可证要求，该规则于12月11日提交，定于12月15日在《联邦公报》公布并生效。另一项最终规则自12月8日起放宽了叙利亚在《出口管理条例》下的地位。[《联邦公报》文件2026-25027](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 - **海关实施有所放宽，但未推迟。** 海关与边境保护局于12月11日宣布，外国记录进口商初期可使用经海关贸易伙伴反恐计划认证或验证的持牌报关行，自动商业环境系统在2027年5月5日前将发出警告而非拒绝报关。2027年1月5日的生效日期保持不变。[CBP CSMS 70652318](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e)
 - **集装箱运价因航线而分化。** Drewry综合世界集装箱指数于12月10日上涨1%至每40英尺集装箱4,358美元。上海—鹿特丹上涨6%至4,244美元，上海—热那亚上涨4%至5,793美元，上海—洛杉矶则下跌3%至6,523美元。12月东西向每周计划运力为131万标准箱，同比增长30.2%。[Drewry](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/); [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/)
 - **黑海航运再次遇袭。** 土耳其控制的滚装船*Mira*号和集装箱船*Aurelia*号在12月12日至13日周末遭到无人机袭击，并依靠自身动力返回土耳其海岸。欧盟大使于12月11日同意第22轮制裁方案，外交部长于12月14日达成政治协议，正式通过预计在本周晚些时候。[Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/); [Council of the European Union](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
@@ -106,7 +106,7 @@ xychart-beta
 
 ### A4 — 对墨西哥的认定，未附关税
 
-美国贸易代表贾米森·格里尔于12月11日认定，墨西哥在结构性产能过剩和生产方面的做法不合理且可采取行动。声明提及劳动保护不足、以出口为导向的税收优惠、非市场经济投入和投资，同时指出与墨西哥在贸易和经济安全方面的会谈仍在继续。应对措施将于日后提出。[USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and); [USTR Federal Register notice](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf)
+美国贸易代表贾米森·格里尔于12月11日认定，墨西哥在结构性产能过剩和生产方面的做法不合理且可采取行动。声明提及劳动保护不足、以出口为导向的税收优惠、非市场经济投入和投资，同时指出与墨西哥在贸易和经济安全方面的会谈仍在继续。应对措施将于日后提出。[USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and); [USTR《联邦公报》通知](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf)
 
 ---
 
@@ -185,7 +185,7 @@ ReadyEU将允许委员会在合作伙伴将贸易武器化、切断重要供应�
 
 ### 3.5 印度结束两条谈判轨道
 
-欧盟—印度双边贸易约为每年1,800亿欧元。印度将完全自由化目前自欧盟进口价值的93%，并部分自由化另外3.6%，覆盖率达96.6%。欧盟将完全自由化自印度进口的91.4%，加上部分自由化后升至近99%。据报道，欧盟出口商的关税节省约为每年40亿欧元。据其他报道中的委员会数字，印度对汽车的关税将在每年250,000辆的配额内从110%降至10%，葡萄酒关税从150%降至20–30%。单独的投资保护和地理标志谈判仍在继续。[EU Council authorisation report](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Dainik Jagran](https://english.dainikjagranmpcg.com/national/india-eu-trade-deal-approved-cheaper-european-cars-bigger-export-opportunities/article-50753)
+欧盟—印度双边贸易约为每年1,800亿欧元。印度将完全自由化目前自欧盟进口价值的93%，并部分自由化另外3.6%，覆盖率达96.6%。欧盟将完全自由化自印度进口的91.4%，加上部分自由化后升至近99%。据报道，欧盟出口商的关税节省约为每年40亿欧元。据其他报道中的委员会数字，印度对汽车的关税将在每年250,000辆的配额内从110%降至10%，葡萄酒关税从150%降至20–30%。单独的投资保护和地理标志谈判仍在继续。[欧盟理事会授权报道](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Dainik Jagran](https://english.dainikjagranmpcg.com/national/india-eu-trade-deal-approved-cheaper-european-cars-bigger-export-opportunities/article-50753)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2a9d8f'}}}}%%
@@ -250,11 +250,11 @@ xychart-beta
 
 | 国家 / 集团 | 措施 | 税率 | 生效日期 | 状态 | 来源 |
 |---|---|---:|---|---|---|
-| 欧洲联盟 | 第301条产能过剩 | 最高15%，扣除最惠国关税及既有第301条关税后的净额 | n/a | Dec 3拟议；意见须于Jan 5, 2027前提交 | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
-| 日本 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于Jan 5前提交 |  |
-| 韩国 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于Jan 5前提交 |  |
-| 瑞士 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于Jan 5前提交 |  |
-| 台湾 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于Jan 5前提交 |  |
+| 欧洲联盟 | 第301条产能过剩 | 最高15%，扣除最惠国关税及既有第301条关税后的净额 | n/a | 12月3日拟议；意见须于2027年1月5日前提交 | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
+| 日本 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于1月5日前提交 |  |
+| 韩国 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于1月5日前提交 |  |
+| 瑞士 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于1月5日前提交 |  |
+| 台湾 | 第301条产能过剩 | 最高15%，净额基础 | n/a | 已拟议；意见须于1月5日前提交 |  |
 | 孟加拉国 | 第301条产能过剩 | 最高18%，扣除既有第301条关税后的净额 | n/a | 已拟议 |  |
 | 柬埔寨 | 第301条产能过剩 | 最高18%，净额基础 | n/a | 已拟议 |  |
 | 印度尼西亚 | 第301条产能过剩 | 最高18%，净额基础 | n/a | 已拟议 |  |
@@ -262,46 +262,46 @@ xychart-beta
 | 泰国 | 第301条产能过剩 | 最高18%，净额基础 | n/a | 已拟议 |  |
 | 新加坡 | 第301条产能过剩 | 最高20%；达成协议则为10% | n/a | 已拟议 |  |
 | 印度 | 第301条产能过剩 | 最高25%；达成协议则为17% | n/a | 已拟议 |  |
-| 越南 | 第301条产能过剩 | 最高35%；达成协议则为20% | n/a | 已拟议；签署定于Dec 14，Dec 13未公布美国税率 | [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/) |
+| 越南 | 第301条产能过剩 | 最高35%；达成协议则为20% | n/a | 已拟议；签署定于12月14日，12月13日未公布美国税率 | [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/) |
 | 中国 | 第301条产能过剩 | 一般最高20%；附件A为10%；附件B豁免；替代方案最高40% | n/a | 已拟议 | [Morgan Lewis](https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures) |
-| 墨西哥 | 第301条产能过剩 | n/a | n/a | Dec 11作出可采取行动的认定；应对行动待提出 | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
+| 墨西哥 | 第301条产能过剩 | n/a | n/a | 12月11日作出可采取行动的认定；应对行动待提出 | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
 | 挪威 | 第301条产能过剩 | n/a | n/a | 审查信息所涉新闻稿中未见认定 |  |
-| 巴西 | 第301条修改，整机飞机 | 10% | n/a | 已拟议；意见须于Dec 30前提交；听证会Jan 14 | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
+| 巴西 | 第301条修改，整机飞机 | 10% | n/a | 已拟议；意见须于12月30日前提交；听证会1月14日 | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
 | 所有原产地 | 与巴西相关的糖类修改 | 原蔗糖额外$0.44/kg；原甜菜糖或精制糖$0.60/kg | n/a | 以非歧视性基础拟议 | [USTR](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Brazil%20301%20Modification%20FRN.pdf) |
-| 中国及其他 | 第232条多晶硅及衍生产品 | 一般额外15%；英国10%；所列伙伴全包上限15% | Dec 4, 2026 | 已生效；最低进口价格亦适用 | [White House annex](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
-| 多晶硅 | 最低进口价格 | $21/kg | Dec 4, 2026 | 已生效 |  |
-| 硅锭和硅片 | 最低进口价格 | $100/kg | Dec 4, 2026 | 已生效 |  |
-| 太阳能电池 | 最低进口价格 | $0.22/W | Dec 4, 2026 | 已生效 |  |
-| 太阳能组件 | 最低进口价格 | $0.38/W | Dec 4, 2026 | 已生效 |  |
-| 25kg以上无人机及指定产品 | 第232条 | 100% | Sep 3, 2026 | 已生效；回岸生产申请自Dec 15起受理 | [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/) |
-| 25kg及以下无人机 | 第232条 | 25% | Sep 3, 2026 | 已生效 |  |
-| 其他无人机零部件，附件III | 第232条 | 25% | Feb 9, 2027 | 已排期 |  |
-| 电池及零部件 | 第232条调查 | n/a | n/a | 调查于Nov 3启动；征求意见通知定于Dec 16发布 |  |
-| 中国 | 第301条豁免，178种产品 | 维持豁免 | 至Jan 9, 2027, 11:59 p.m. ET | 已生效；到期已排期 |  |
-| 与中国关联的船舶 | 港口费 | 已暂停 | 至Jan 9, 2027, 11:59 p.m. ET | 暂停已生效 |  |
-| 中国 | 对美国商品的额外关税 | 10%已生效；24%已暂停 | 暂停至Jan 10, 2027 | 休战到期已排期 |  |
-| 欧洲联盟自中国进口 | 最终反补贴税，轮胎 | 反补贴税23.89–24.01%；与反倾销税合并为23.94–52.00% | Dec 5, 2026 | 已生效 | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602650) |
-| 欧洲联盟自中国进口 | 反补贴税，轻质热敏纸 | 28.8–70.5% | Dec 2026 | 征收五年；法规编号n/a | [Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products) |
-| 欧洲联盟混合动力汽车 | 临时保障措施配额 | 配额内关税10%；配额用尽后禁止进口 | Dec 1, 2026–Jun 18, 2027 | 已生效 | [Global Trade Alert](https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers) |
-| 欧盟境内的中国制造混合动力汽车 | 保障措施配额 | 三个时期合计191,780辆 | Dec 1, 2026–Jun 18, 2027 | 已生效 |  |
-| 欧盟自中国和秘鲁进口BOPA薄膜 | 反倾销调查AD770 | n/a | Dec 11, 2026启动 | 调查中；未征收关税 | [Global Trade Alert](https://globaltradealert.org/state-act/102429-eu-initiation-of-anti-dumping-investigation-on-imports-of-biaxially-oriented-polyamide-film-from-china-and-peru) |
-| 英国自印度、台湾、土耳其、越南进口涂层钢 | 反倾销调查AD0098 | n/a | 自Dec 4, 2026起登记 | 调查中；可能追溯征税 | [GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam) |
-| 加拿大进口所列美国商品 | 反制关税附加税 | 按产品为15%、25%或50% | 自Sep 8, 2026起 | 已生效；本周期内未变 | [Finance Canada](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) |
-| 加拿大钢铁产品 | 附加税减免 | 按行业、产品或进口商减免 | 修订令Dec 7, 2026生效 | 已生效 | [GHY](https://www.ghy.com/trade-compliance/steel-goods-surtax-remission-order-amended/) |
-| 中国皮卡货厢盖进入美国 | 反补贴税令C-570-224 | 11.60–142.11%；其他所有企业43.43% | 自Dec 7, 2026起缴存保证金 | 税令于Dec 14发布 |  |
-| 中国太阳能电池和组件进入美国 | 反补贴税复审C-570-980 | BYD集团6.96%；VSUN集团0.53%；未被抽选企业5.87% | 自Dec 14, 2026起的进口 | 复审最终结果 |  |
-| 韩国油井管进入美国 | 反补贴税初步复审 | SeAH Steel 0.25%，微量 | Dec 14, 2026初步裁定 | 初步阶段 |  |
-| 墨西哥油井管进入美国 | 反倾销修订后最终复审 | TAMSA现金保证金1.37% | Dec 14, 2026 | 由1.87%更正 |  |
-| 韩国热轧钢进入美国 | 反补贴税初步复审 | Hyundai 0.66%；POSCO 1.10%；其他所有企业3.89% | Dec 14, 2026初步裁定 | 初步阶段 |  |
-| 日本热轧钢进入美国 | 反倾销初步复审 | Nippon Steel实体26.87%；Tokyo Steel 3.10% | Dec 11, 2026初步裁定 | 初步阶段 |  |
-| 中国钢制货架进入美国 | 反补贴税初步复审 | Nanjing Dongsheng 50.52%；Shenzhen Top China 134.47% | Dec 10, 2026初步裁定 | 初步阶段 |  |
-| 印度铝板进入美国 | 反补贴税最终复审 | Manaksia Aluminium 7.62% | Dec 10, 2026 | 最终裁定 |  |
-| 韩国、马来西亚、阿曼、台湾、越南钢钉 | 反倾销令延续 | 既有保证金税率继续适用 | Dec 3, 2026适用 | 日落复审延续于Dec 11公布 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25147.htm) |
-| 中国球墨铸铁制动鼓进入美国 | 规避认定 | 据报反倾销保证金150.25%、反补贴保证金11.94% | Dec 10, 2026适用；自Jan 27, 2026起的进口 | 最终肯定性认定；税率须以Federal Register核实 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25114.htm) |
-| AGOA受益方 | 免税待遇及服装条款 | 按公告免税 | 至Dec 31, 2026 | 到期已排期 | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
-| 海地 | 免税待遇 | 按公告免税 | 至Dec 31, 2026 | 到期已排期 | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
-| 英国关税 | 最惠国及DCTS修订，1.35版 | 部分下调，包括所列编码由2.5%降至2%、由7%降至6% | Jan 1, 2027 | Dec 7制定；Dec 8提交议会 | [GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020) |
-| 中国电池出口 | 增值税出口退税 | 由6%至取消 | Jan 1, 2027 | 已排期；签约前须核实公告 |  |
+| 中国及其他 | 第232条多晶硅及衍生产品 | 一般额外15%；英国10%；所列伙伴全包上限15% | 2026年12月4日 | 已生效；最低进口价格亦适用 | [White House annex](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
+| 多晶硅 | 最低进口价格 | $21/kg | 2026年12月4日 | 已生效 |  |
+| 硅锭和硅片 | 最低进口价格 | $100/kg | 2026年12月4日 | 已生效 |  |
+| 太阳能电池 | 最低进口价格 | $0.22/W | 2026年12月4日 | 已生效 |  |
+| 太阳能组件 | 最低进口价格 | $0.38/W | 2026年12月4日 | 已生效 |  |
+| 25kg以上无人机及指定产品 | 第232条 | 100% | 2026年9月3日 | 已生效；回岸生产申请自12月15日起受理 | [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/) |
+| 25kg及以下无人机 | 第232条 | 25% | 2026年9月3日 | 已生效 |  |
+| 其他无人机零部件，附件III | 第232条 | 25% | 2027年2月9日 | 已排期 |  |
+| 电池及零部件 | 第232条调查 | n/a | n/a | 调查于11月3日启动；征求意见通知定于12月16日发布 |  |
+| 中国 | 第301条豁免，178种产品 | 维持豁免 | 至2027年1月9日东部时间晚上11:59 | 已生效；到期已排期 |  |
+| 与中国关联的船舶 | 港口费 | 已暂停 | 至2027年1月9日东部时间晚上11:59 | 暂停已生效 |  |
+| 中国 | 对美国商品的额外关税 | 10%已生效；24%已暂停 | 暂停至2027年1月10日 | 休战到期已排期 |  |
+| 欧洲联盟自中国进口 | 最终反补贴税，轮胎 | 反补贴税23.89–24.01%；与反倾销税合并为23.94–52.00% | 2026年12月5日 | 已生效 | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602650) |
+| 欧洲联盟自中国进口 | 反补贴税，轻质热敏纸 | 28.8–70.5% | 2026年12月 | 征收五年；法规编号未公布 | [Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products) |
+| 欧洲联盟混合动力汽车 | 临时保障措施配额 | 配额内关税10%；配额用尽后禁止进口 | 2026年12月1日–2027年6月18日 | 已生效 | [Global Trade Alert](https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers) |
+| 欧盟境内的中国制造混合动力汽车 | 保障措施配额 | 三个时期合计191,780辆 | 2026年12月1日–2027年6月18日 | 已生效 |  |
+| 欧盟自中国和秘鲁进口BOPA薄膜 | 反倾销调查AD770 | n/a | 2026年12月11日启动 | 调查中；未征收关税 | [Global Trade Alert](https://globaltradealert.org/state-act/102429-eu-initiation-of-anti-dumping-investigation-on-imports-of-biaxially-oriented-polyamide-film-from-china-and-peru) |
+| 英国自印度、台湾、土耳其、越南进口涂层钢 | 反倾销调查AD0098 | n/a | 自2026年12月4日起登记 | 调查中；可能追溯征税 | [GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam) |
+| 加拿大进口所列美国商品 | 反制关税附加税 | 按产品为15%、25%或50% | 自2026年9月8日起 | 已生效；本周期内未变 | [Finance Canada](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) |
+| 加拿大钢铁产品 | 附加税减免 | 按行业、产品或进口商减免 | 修订令2026年12月7日生效 | 已生效 | [GHY](https://www.ghy.com/trade-compliance/steel-goods-surtax-remission-order-amended/) |
+| 中国皮卡货厢盖进入美国 | 反补贴税令C-570-224 | 11.60–142.11%；其他所有企业43.43% | 自2026年12月7日起缴存保证金 | 税令于12月14日发布 |  |
+| 中国太阳能电池和组件进入美国 | 反补贴税复审C-570-980 | BYD集团6.96%；VSUN集团0.53%；未被抽选企业5.87% | 自2026年12月14日起的进口 | 复审最终结果 |  |
+| 韩国油井管进入美国 | 反补贴税初步复审 | SeAH Steel 0.25%，微量 | 2026年12月14日初步裁定 | 初步阶段 |  |
+| 墨西哥油井管进入美国 | 反倾销修订后最终复审 | TAMSA现金保证金1.37% | 2026年12月14日 | 由1.87%更正 |  |
+| 韩国热轧钢进入美国 | 反补贴税初步复审 | Hyundai 0.66%；POSCO 1.10%；其他所有企业3.89% | 2026年12月14日初步裁定 | 初步阶段 |  |
+| 日本热轧钢进入美国 | 反倾销初步复审 | Nippon Steel实体26.87%；Tokyo Steel 3.10% | 2026年12月11日初步裁定 | 初步阶段 |  |
+| 中国钢制货架进入美国 | 反补贴税初步复审 | Nanjing Dongsheng 50.52%；Shenzhen Top China 134.47% | 2026年12月10日初步裁定 | 初步阶段 |  |
+| 印度铝板进入美国 | 反补贴税最终复审 | Manaksia Aluminium 7.62% | 2026年12月10日 | 最终裁定 |  |
+| 韩国、马来西亚、阿曼、台湾、越南钢钉 | 反倾销令延续 | 既有保证金税率继续适用 | 2026年12月3日适用 | 日落复审延续于12月11日公布 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25147.htm) |
+| 中国球墨铸铁制动鼓进入美国 | 规避认定 | 据报反倾销保证金150.25%、反补贴保证金11.94% | 2026年12月10日适用；自2026年1月27日起的进口 | 最终肯定性认定；税率须以Federal Register核实 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25114.htm) |
+| AGOA受益方 | 免税待遇及服装条款 | 按公告免税 | 至2026年12月31日 | 到期已排期 | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
+| 海地 | 免税待遇 | 按公告免税 | 至2026年12月31日 | 到期已排期 | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
+| 英国关税 | 最惠国及DCTS修订，1.35版 | 部分下调，包括所列编码由2.5%降至2%、由7%降至6% | 2027年1月1日 | 12月7日制定；12月8日提交议会 | [GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020) |
+| 中国电池出口 | 增值税出口退税 | 由6%至取消 | 2027年1月1日 | 已排期；签约前须核实公告 |  |
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#1e3a5f'}}}}%%
@@ -334,11 +334,11 @@ xychart-beta
 
 ### 5.1 第301条：十四项提案、一项新认定、一项待定
 
-十四项拟议第301条行动的书面意见及出庭申请须于January 5, 2027前提交。听证会自January 25, 2027开始。生效日期尚未确定。大多数提案以扣除既有第301条关税后的净额计算，包括在第122条措施到期后于July 24, 2026生效的强迫劳动相关关税。据Troutman Pepper Locke分析，对于十三个非中国经济体，受第232条约束的商品将豁免第二层关税。按Morgan Lewis和Baker Donelson的解读，针对中国的提案将叠加于2018年技术转让第301条行动之上；实施文本尚未发布。[Troutman Pepper Locke](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/)；[Baker Donelson](https://www.jdsupra.com/legalnews/ustr-proposes-excess-manufacturing-8507676/)；[Morgan Lewis](https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures)
+十四项拟议第301条行动的书面意见及出庭申请须于2027年1月5日前提交。听证会自2027年1月25日开始。生效日期尚未确定。大多数提案以扣除既有第301条关税后的净额计算，包括在第122条措施到期后于2026年7月24日生效的强迫劳动相关关税。据Troutman Pepper Locke分析，对于十三个非中国经济体，受第232条约束的商品将豁免第二层关税。按Morgan Lewis和Baker Donelson的解读，针对中国的提案将叠加于2018年技术转让第301条行动之上；实施文本尚未发布。[Troutman Pepper Locke](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/)；[Baker Donelson](https://www.jdsupra.com/legalnews/ustr-proposes-excess-manufacturing-8507676/)；[Morgan Lewis](https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures)
 
-若磋商被判定不足，十一个经济体另有替代税率提案：孟加拉国、欧洲联盟、日本和瑞士为20%，柬埔寨、印度尼西亚、韩国、马来西亚、台湾和泰国为25%，中国为40%。新加坡达成协议后的税率为10%，印度为17%，越南为20%。将July强迫劳动清单与December针对中国的通知相比较的分析发现，July未被纳入的智能手机和笔记本电脑被列入较低的附件A档，税率最高10%。该比较属于署名分析，并非实施指令。[Legal500](https://www.legal500.com/intelligence/global/international-law/tariff-ied-ustr-proposes-wide-ranging-section-301-manufacturing-overcapacity-tariffs)
+若磋商被判定不足，十一个经济体另有替代税率提案：孟加拉国、欧洲联盟、日本和瑞士为20%，柬埔寨、印度尼西亚、韩国、马来西亚、台湾和泰国为25%，中国为40%。新加坡达成协议后的税率为10%，印度为17%，越南为20%。将7月强迫劳动清单与12月针对中国的通知相比较的分析发现，7月未被纳入的智能手机和笔记本电脑被列入较低的附件A档，税率最高10%。该比较属于署名分析，并非实施指令。[Legal500](https://www.legal500.com/intelligence/global/international-law/tariff-ied-ustr-proposes-wide-ranging-section-301-manufacturing-overcapacity-tariffs)
 
-**关键数据：** Yale Budget Lab November 25版本将平均法定关税税率定为11.2%，伙伴税率分别为中国24.3%、日本12.9%、加拿大8.3%、欧洲联盟8.2%、英国7.0%、墨西哥6.4%。其模型显示，November 25提案如获实施，平均税率将升至13.9%。Tax Foundation估计，新关税适用于2026年54%的美国商品进口，全年适用税率为11.8%，有效税率为7.2%。定义和版本各不相同；这些数据并非同一序列。[Yale Budget Lab](https://budgetlab.yale.edu/topic/trade?page=0)；[Tax Foundation](https://taxfoundation.org/research/federal-tax/trump-tariffs-trade-war/)
+**关键数据：** Yale Budget Lab 11月25日版本将平均法定关税税率定为11.2%，伙伴税率分别为中国24.3%、日本12.9%、加拿大8.3%、欧洲联盟8.2%、英国7.0%、墨西哥6.4%。其模型显示，11月25日提案如获实施，平均税率将升至13.9%。Tax Foundation估计，新关税适用于2026年54%的美国商品进口，全年适用税率为11.8%，有效税率为7.2%。定义和版本各不相同；这些数据并非同一序列。[Yale Budget Lab](https://budgetlab.yale.edu/topic/trade?page=0)；[Tax Foundation](https://taxfoundation.org/research/federal-tax/trump-tariffs-trade-war/)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2563eb'}}}}%%
@@ -349,51 +349,51 @@ xychart-beta
     bar [24.3, 12.9, 8.3, 8.2, 7.0, 6.4]
 ```
 
-注：November 25, 2026 Yale Budget Lab伙伴税率确切为：中国24.3%、日本12.9%、加拿大8.3%、欧洲联盟8.2%、英国7.0%、墨西哥6.4%。该版本中全部进口的平均税率为11.2%。
+注：2026年11月25日 Yale Budget Lab伙伴税率确切为：中国24.3%、日本12.9%、加拿大8.3%、欧洲联盟8.2%、英国7.0%、墨西哥6.4%。该版本中全部进口的平均税率为11.2%。
 
 ### 5.2 巴西：征求意见时间表与WTO专家组请求
 
-拟议巴西第301条修改的出庭申请和证词摘要须于December 7前提交。书面意见须于December 30前提交，听证会定于January 14, 2027在1724 F Street NW, Washington举行，可能于January 15续会。该提案将以从量税取代对部分巴西糖征收的25%关税：原蔗糖每公斤$0.44，原甜菜糖或精制糖每公斤$0.60，适用于所有原产地，并叠加于高档普通税率之上。从量税总额将分别为每公斤$0.7787和每公斤$0.9574。提案还将终止整机飞机豁免，对来自巴西的整机飞机征收10%。[USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable)
+拟议巴西第301条修改的出庭申请和证词摘要须于12月7日前提交。书面意见须于12月30日前提交，听证会定于2027年1月14日在1724 F Street NW, Washington举行，可能于1月15日续会。该提案将以从量税取代对部分巴西糖征收的25%关税：原蔗糖每公斤$0.44，原甜菜糖或精制糖每公斤$0.60，适用于所有原产地，并叠加于高档普通税率之上。从量税总额将分别为每公斤$0.7787和每公斤$0.9574。提案还将终止整机飞机豁免，对来自巴西的整机飞机征收10%。[USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable)
 
-预计巴西将于December 17在争端解决机构再次请求设立世界贸易组织专家组，审查美国第301条关税。首次请求于November 24被美国阻止；第二次请求通常会自动设立专家组。专家组不会暂停关税，且上诉机构自2019年以来一直无法审理上诉。[Paral](https://paral.news/a/en/2026-12-13/brazil-wto-panel-sugar-embraer-tariffs-dec2026.html)
+预计巴西将于12月17日在争端解决机构再次请求设立世界贸易组织专家组，审查美国第301条关税。首次请求于11月24日被美国阻止；第二次请求通常会自动设立专家组。专家组不会暂停关税，且上诉机构自2019年以来一直无法审理上诉。[Paral](https://paral.news/a/en/2026-12-13/brazil-wto-panel-sugar-embraer-tariffs-dec2026.html)
 
 ### 5.3 第232条：多晶硅机制、无人机回岸生产与电池
 
-工业与安全局于December 7发布多晶硅行动澄清通知，设立Chapter 99税号9903.45.40至9903.45.51，并为按回岸生产类条件进口指定产品的企业设立新税号。《协调关税表》2026 Revision 24于December 7发布。一家信息来源给出的税号范围以.53而非.51结尾；申报进口前应在现行《协调关税表》中核实该范围。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24712.htm)；[USITC Harmonized Tariff Schedule](https://hts.usitc.gov/)
+工业与安全局于12月7日发布多晶硅行动澄清通知，设立第99章税号9903.45.40至9903.45.51，并为按回岸生产类条件进口指定产品的企业设立新税号。《协调关税表》2026年第24修订版于12月7日发布。一家信息来源给出的税号范围以.53而非.51结尾；申报进口前应在现行《协调关税表》中核实该范围。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24712.htm)；[USITC Harmonized Tariff Schedule](https://hts.usitc.gov/)
 
-最低进口价格为：多晶硅每公斤$21，硅锭和硅片每公斤$100，电池每瓦$0.22，组件每瓦$0.38。进口时须由进口商作出认证。在审查信息所涉摘要中，第301条关税、强迫劳动措施、反倾销和反补贴税令、其他第232条行动以及最惠国关税均计入最低价格计算。自December 4起，进入对外贸易区的货物适用特权外国地位。
+最低进口价格为：多晶硅每公斤$21，硅锭和硅片每公斤$100，电池每瓦$0.22，组件每瓦$0.38。进口时须由进口商作出认证。在审查信息所涉摘要中，第301条关税、强迫劳动措施、反倾销和反补贴税令、其他第232条行动以及最惠国关税均计入最低价格计算。自12月4日起，进入对外贸易区的货物适用特权外国地位。
 
-无人机回岸生产申请依据工业与安全局December 11提交的通知于December 15开放。获批计划将允许在建设期间免征第232条关税进口无人机、零部件和生产设备，数量与合理预期的年产量挂钩。建设必须在January 20, 2029前开工。据报，该通知未对部长作出决定的时限作出规定。[DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/)
+无人机回岸生产申请依据工业与安全局12月11日提交的通知于12月15日开放。获批计划将允许在建设期间免征第232条关税进口无人机、零部件和生产设备，数量与合理预期的年产量挂钩。建设必须在2029年1月20日前开工。据报，该通知未对部长作出决定的时限作出规定。[DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/)
 
-电池第232条调查于November 3启动。征求意见通知定于December 16在Federal Register发布，意见须在发布后二十一天内提交。范围包括电池、阳极、阴极、电解质、电芯、电池储能系统、逆变器和电力转换设备、电容器、电池管理系统及软件。该通知未征收关税。
+电池第232条调查于11月3日启动。征求意见通知定于12月16日在Federal Register发布，意见须在发布后二十一天内提交。范围包括电池、阳极、阴极、电解质、电芯、电池储能系统、逆变器和电力转换设备、电容器、电池管理系统及软件。该通知未征收关税。
 
 ### 5.4 海关：记录进口商、信息披露与低价值进口
 
-外国记录进口商临时最终规则于November 6发布于91 Federal Register 69977，January 5, 2027生效。对于个人，美国记录进口商以公民身份或合法永久居留身份界定；对于实体，则以在美国组建并位于美国、且至少51%合格受益所有权和控制权为条件，或以直接拥有大量无负担的美国不动产为条件。外国进口商仅在自身通过海关—商界反恐伙伴计划验证，或使用经验证的报关行时，方可为消费目的进口商品，并受December 11针对经认证报关行的初步灵活性安排约束。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf)；[CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e)
+外国记录进口商临时最终规则于11月6日发布于91 Federal Register 69977，2027年1月5日生效。对于个人，美国记录进口商以公民身份或合法永久居留身份界定；对于实体，则以在美国组建并位于美国、且至少51%合格受益所有权和控制权为条件，或以直接拥有大量无负担的美国不动产为条件。外国进口商仅在自身通过海关—商界反恐伙伴计划验证，或使用经验证的报关行时，方可为消费目的进口商品，并受12月11日针对经认证报关行的初步灵活性安排约束。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-06/pdf/2026-22735.pdf)；[CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e)
 
-September 2发布的供应链信息披露预先通知提出六十四个问题，涉及外国出口文件、当事方识别、制造商识别替代、全球及产品标识符，以及进口时点。征求意见期已延长至January 15, 2027。新的信息披露要求尚未实施。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24149.htm)
+9月2日发布的供应链信息披露预先通知提出六十四个问题，涉及外国出口文件、当事方识别、制造商识别替代、全球及产品标识符，以及进口时点。征求意见期已延长至2027年1月15日。新的信息披露要求尚未实施。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24149.htm)
 
-关于低价值进口提案的征求意见已于December 7截止，该提案涵盖价值不超过$2,500商品的电子非正式进口申报和保证金。截至December 9的报道中未见最终规则。
+关于低价值进口提案的征求意见已于12月7日截止，该提案涵盖价值不超过$2,500商品的电子非正式进口申报和保证金。截至12月9日的报道中未见最终规则。
 
 ### 5.5 出口管制：量子、叙利亚与信息和通信技术
 
 量子与半导体规则将新增四个出口管制分类编号，并修订四个现有条目。新ECCN 3A004涵盖在4.5开尔文下冷却功率至少1,500瓦的闭式循环氦制冷设备。ECCN 3D008涵盖用于设计在4.5开尔文或以下运行的互补金属氧化物半导体集成电路的电子计算机辅助设计软件。ECCN 3D007和3E005涵盖背面供电软件和技术。ECCN 6A004.a.5.a涵盖带介电涂层且总光学损耗低于百万分之30的反射镜。据报，该规则设有保留条款，并为已按实际订单在途运输的货物提供三十天过渡期。
 
-叙利亚规则删除15 Code of Federal Regulations 746.9和742.9，从ECCN 1C350、1C355和1C395中移除涉及叙利亚的表述，并据报将最低限度门槛由10%调整至25%。先进计算许可要求仍然保留。工业与安全局估计，许可证将减少520份，每年负担工时减少258小时，成本降低$9,804。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
+叙利亚规则删除《联邦法规汇编》第15篇第746.9和742.9条，从ECCN 1C350、1C355和1C395中移除涉及叙利亚的表述，并据报将最低限度门槛由10%调整至25%。先进计算许可要求仍然保留。工业与安全局估计，许可证将减少520份，每年负担工时减少258小时，成本降低$9,804。[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 
-December 13的一份汇总报道称，工业与安全局信息和通信技术与服务办公室作出December 1最终认定，禁止涉及RETN US LLC及其关联方的指定交易，并称这是同类第二项禁令。[Peacock Tariff Consulting](https://www.peacocktariffconsulting.com/four-national-security-moves-in-two-weeks-icts-drone-onshoring-the-battery-232-probe-and-the-cfius-hook-in-the-ear/)
+12月13日的一份汇总报道称，工业与安全局信息和通信技术与服务办公室作出12月1日最终认定，禁止涉及RETN US LLC及其关联方的指定交易，并称这是同类第二项禁令。[Peacock Tariff Consulting](https://www.peacocktariffconsulting.com/four-national-security-moves-in-two-weeks-icts-drone-onshoring-the-battery-232-probe-and-the-cfius-hook-in-the-ear/)
 
 ### 5.6 《协调关税表》与贸易促进事项
 
-美国国际贸易委员会于December 7向总统提交报告，建议修改《协调关税表》命名，以与世界海关组织June 2025批准的《协调制度》修订保持一致。Publication 5823载有相关建议。经六十天国会审查后，总统可批准修改，预计January 1, 2028生效。[USITC](https://www.usitc.gov/keywords/harmonized-tariff-schedule)
+美国国际贸易委员会于12月7日向总统提交报告，建议修改《协调关税表》命名，以与世界海关组织2025年6月批准的《协调制度》修订保持一致。第5823号出版物载有相关建议。经六十天国会审查后，总统可批准修改，预计2028年1月1日生效。[USITC](https://www.usitc.gov/keywords/harmonized-tariff-schedule)
 
-December 14审查信息的国际贸易管理局市场情报页面以测试版形式展示其Global Business Navigator聊天机器人。该页面未见日期为December 7–14的市场情报发布内容。[International Trade Administration](https://www.trade.gov/market-intelligence-search/1237)
+12月14日审查信息的国际贸易管理局市场情报页面以测试版形式展示其Global Business Navigator聊天机器人。该页面未见日期为12月7日–14的市场情报发布内容。[International Trade Administration](https://www.trade.gov/market-intelligence-search/1237)
 
 ### 5.7 诉讼与优惠到期
 
-据December 11摘要，进口商于December 3提起拟议集体诉讼，就已被裁定违法的已到期10%全球关税寻求约$31 billion退款。政府关于普遍退款的答复须于December 9前提交。最高法院于February 20, 2026裁定，《国际紧急经济权力法》不授权征收关税；相关报道称，自February 24以来未再征收此类关税。在财务报告中使用$31 billion这一数字前，应核实案件记录。
+据12月11日摘要，进口商于12月3日提起拟议集体诉讼，就已被裁定违法的已到期10%全球关税寻求约310亿美元退款。政府关于普遍退款的答复须于12月9日前提交。最高法院于2026年2月20日裁定，《国际紧急经济权力法》不授权征收关税；相关报道称，自2月24日以来未再征收此类关税。在财务报告中使用310亿美元这一数字前，应核实案件记录。
 
-根据May 2026公告，《非洲增长与机会法》免税待遇、区域服装条款和第三国面料待遇持续至December 31, 2026，海地免税待遇亦然。[White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/)
+根据2026年5月公告，《非洲增长与机会法》免税待遇、区域服装条款和第三国面料待遇持续至2026年12月31日，海地免税待遇亦然。[White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/)
 
 ---
 
@@ -423,25 +423,25 @@ xychart-beta
 
 欧盟委员会实施条例 (EU) 2026/2650 于12月3日通过、12月4日公布、12月5日生效。该条例对来自中国的特定新型充气橡胶轮胎征收23.89–24.01%的最终反补贴税，并将现行反倾销税降至0–27.99%，以避免双重救济。合并税率范围为23.94%至52.00%。调查期为2024日历年。2024年中国进口平均价格为每条轮胎€30.30，而抽样的欧盟生产商为€62.40；据报道贸易额超过€25亿、达9300万条轮胎。此前未征收临时税，因此不会对登记期追溯征收。[EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602650)
 
-据路透社12月4日报道，欧盟还对来自中国的轻型热敏纸征收28.8–70.5%的反补贴税，为期五年。审查信息中条例编号为 n/a。[Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products)
+据路透社12月4日报道，欧盟还对来自中国的轻型热敏纸征收28.8–70.5%的反补贴税，为期五年。审查信息中条例编号为未公布。[Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products)
 
 临时混合动力汽车保障措施仍有效至2027年6月18日。各国配额包括中国191,780辆、日本170,889辆、土耳其126,320辆、英国105,402辆、韩国67,924辆、墨西哥34,755辆、摩洛哥23,954辆和美国18,482辆。一个二级 TARIC 跟踪机构报道称，10%关税安排将于12月15日分阶段生效；该分阶段事项的条例文本未被独立查阅。[Global Trade Alert](https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers)；[Zolltor](https://www.zolltor.ai/en/insights/daily/)
 
 #### 毁林条例与贸易平衡
 
-《欧盟毁林条例》自2026年12月30日起适用于大中型经营者和贸易商，自2027年6月30日起适用于微型和小型经营者。其涵盖牛、可可、咖啡、油棕、橡胶、大豆和木材。产品必须为无毁林、合法生产，并附有尽职调查声明或简化申报。据报道，罚款最高可达欧盟营业额的4%。未发现日期为12月7–14日的变化。[Global-e summary](https://docs.global-e.com/eu-deforestation-regulation-eudr)
+《欧盟毁林条例》自2026年12月30日起适用于大中型经营者和贸易商，自2027年6月30日起适用于微型和小型经营者。其涵盖牛、可可、咖啡、油棕、橡胶、大豆和木材。产品必须为无毁林、合法生产，并附有尽职调查声明或简化申报。据报道，罚款最高可达欧盟营业额的4%。未发现日期为12月7–14日的变化。[Global-e摘要](https://docs.global-e.com/eu-deforestation-regulation-eudr)
 
 Eurostat 在该时段内的最新季度参考数据显示，第三季度欧盟自非欧盟国家进口货物€7300亿、出口€6940亿，逆差€360亿。中国供应€1630亿，占进口的22.3%；美国供应€1009亿，占13.8%。欧盟对美国出口为€1370亿，占19.7%。[Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261126-1)
 
 #### 对俄罗斯制裁
 
-欧盟各国大使于12月11日就第二十二轮制裁方案达成一致。外交部长于12月14日达成政治协议，预计本周晚些时候正式通过，并在《官方公报》公布后产生法律效力。报道称，交易禁令涵盖约六十家新增俄罗斯银行和金融机构、针对加密货币和支付平台的措施、七十一艘新增影子船队船舶、部门性和经济制裁延长三十六个月、启动针对俄罗斯战斗人员和前战斗人员的签证禁令，以及能源服务限制。最终船舶数量在《官方公报》文本公布前为 n/a。理事会声明确认了政治协议，并表示自今年年初以来已有2000多名个人和实体受到制裁。[欧盟理事会](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
+欧盟各国大使于12月11日就第二十二轮制裁方案达成一致。外交部长于12月14日达成政治协议，预计本周晚些时候正式通过，并在《官方公报》公布后产生法律效力。报道称，交易禁令涵盖约六十家新增俄罗斯银行和金融机构、针对加密货币和支付平台的措施、七十一艘新增影子船队船舶、部门性和经济制裁延长三十六个月、启动针对俄罗斯战斗人员和前战斗人员的签证禁令，以及能源服务限制。最终船舶数量在《官方公报》文本公布前为未公布。理事会声明确认了政治协议，并表示自今年年初以来已有2000多名个人和实体受到制裁。[欧盟理事会](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
 
 ### 6.2 英国
 
 《2026年海关（关税及杂项修正）（第8号）条例》于12月7日制定、12月8日提交议会。日期为12月1日的关税版本1.35于12月8日加入 GOV.UK 参考文件，2027年1月1日生效。报道内容包括更新授权用途、关税暂停、关税配额和优惠安排文件；因印度尼西亚被重新归类为中高收入国家，将其从发展中国家贸易计划中移除；对海军护卫舰建造专用钢的授权用途减免；根据《温莎框架》使关税代码与欧盟税则保持一致；以及延长排除俄罗斯和白俄罗斯原产地的选定暂停措施。[GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020)
 
-自1月1日起，代码4114101000和4114109000的最惠国关税从2.5%降至2%，所列以7019开头的代码从7%降至6%。所列代码的发展中国家贸易计划优惠从3.5%降至2.5%；审查的摘录中完整代码清单为 n/a。[UK Trade Tariff](https://trade-tariff.service.gov.uk/news/stories/updates-to-mfn-duty-rates-and-developing-countries-trading-scheme-dcts-tariff-preferences--9-december-2026?country=FR)
+自1月1日起，代码4114101000和4114109000的最惠国关税从2.5%降至2%，所列以7019开头的代码从7%降至6%。所列代码的发展中国家贸易计划优惠从3.5%降至2.5%；审查的摘录中完整代码清单为未公布。[UK Trade Tariff](https://trade-tariff.service.gov.uk/news/stories/updates-to-mfn-duty-rates-and-developing-countries-trading-scheme-dcts-tariff-preferences--9-december-2026?country=FR)
 
 贸易救济署对来自印度、台湾、土耳其和越南的涂层钢的调查要求自12月4日起对四十九个商品代码登记进口。尚未征收关税。如果随后采取最终救济措施，可能需缴纳临时救济前最长九十天期间的关税。利害关系方登记于12月17日截止。[GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam)
 
@@ -479,7 +479,7 @@ Eurostat 在该时段内的最新季度参考数据显示，第三季度欧盟�
 
 总理事会于12月11日和14日在日内瓦开会。关于改革的四份协调人报告于12月8日分发，在12月9日代表团团长非正式会议之前，涵盖基础问题、决策、公平竞争环境和发展。Third World Network 的报道描述了深刻分歧，发展中国家要求政策空间、特殊和差别待遇、未完成授权及恢复两级争端解决。总理事会主席大使 Clare Kelly 提议自2027年1月11日起举行改革会议。阿根廷提交了日期为12月10日的改革文件。[世界贸易组织](https://www.wto.org/english/tratop_e/reform_e/reform_e.htm)；[Third World Network](https://twn.my/title2/wto.info/2026/ti261211.htm)
 
-贸易政策审议机构于12月8日和10日审查了欧盟贸易政策。审查信息中结论为 n/a。该时段内未发现新的综合贸易情报门户发布。[综合贸易情报门户](https://www.wto.org/english/res_e/statis_e/itip_e.htm)
+贸易政策审议机构于12月8日和10日审查了欧盟贸易政策。审查信息中结论为未公布。该时段内未发现新的综合贸易情报门户发布。[综合贸易情报门户](https://www.wto.org/english/res_e/statis_e/itip_e.htm)
 
 #### 联合国贸易和发展会议
 
@@ -542,7 +542,7 @@ xychart-beta
 
 在12月1日启动的合并 EAPA 案件8291中，海关与边境保护局发现有合理怀疑，中国低速个人交通工具经台湾入境并申报为台湾原产。相关的涵盖商品调查于12月10日根据海关转介启动，转介列明十四家进口商。[CBP](https://www.cbp.gov/document/publications/eapa-cons-case-8291-various-importers-notice-initiation-investigation-and)；[Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25127.htm)
 
-海关与边境保护局表示，其在2026财年通过《执行与保护法》调查查明10亿美元逃税，称这是其历史上最多。该里程碑声明在该时段内的日期为 n/a。
+海关与边境保护局表示，其在2026财年通过《执行与保护法》调查查明10亿美元逃税，称这是其历史上最多。该里程碑声明在该时段内的日期为未公布。
 
 ### 7.3 强迫劳动
 
@@ -667,7 +667,7 @@ Drewry 综合世界集装箱指数（World Container Index）于12月10日上涨
 xychart-beta
     title "Drewry 航线，12月10日，$/40英尺"
     x-axis ["鹿特丹", "热那亚", "洛杉矶", "纽约"]
-    y-axis "dollars" 0 --> 8000
+    y-axis "美元" 0 --> 8000
     bar [4244, 5793, 6523, 7386]
 ```
 
@@ -680,7 +680,7 @@ Freightos 12月8日周平均运价显示，亚洲—北欧上涨16%至每40英�
 xychart-beta
     title "Freightos 周运价，$/FEU"
     x-axis ["北欧", "地中海", "美国西部", "美国东部"]
-    y-axis "dollars" 0 --> 10000
+    y-axis "美元" 0 --> 10000
     bar [4071, 6663, 6824, 8509]
 ```
 
@@ -695,7 +695,7 @@ Baltic Exchange 第50周12月11日周末评估采用了不同口径：Freightos 
 xychart-beta
     title "SCFI 综合指数，点"
     x-axis ["11月20日", "11月27日", "12月4日", "12月11日"]
-    y-axis "points" 0 --> 4000
+    y-axis "点" 0 --> 4000
     bar [3503.78, 3569.54, 3606.44, 3715.63]
 ```
 
@@ -715,14 +715,14 @@ Freight Right 12月8日的指数显示，中国及东亚至美国西海岸为每
 | 亚洲—北美东海岸 | n/a | +23.1% | 251,504 TEU/周，+25% |  |
 | 亚洲—北欧 | 365,002 TEU/周 | +19.5% | 同比+5.5% |  |
 | 亚洲—地中海 | 272,310 TEU/周 | +39.2% | 269,441 TEU/周，+34.5% |  |
-| 全部东西向航线 | 1.31m TEU/周 | +30.2% | 1.28m TEU/周，+21.3% | [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/) |
+| 全部东西向航线 | 131万TEU/周 | +30.2% | 128万TEU/周，+21.3% | [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/) |
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#d97706'}}}}%%
 xychart-beta
     title "12月运力增长，百分比"
     x-axis ["北美西部", "北美东部", "北欧", "地中海"]
-    y-axis "percent year on year" 0 --> 50
+    y-axis "同比百分比" 0 --> 50
     bar [40.0, 23.1, 19.5, 39.2]
 ```
 
@@ -734,18 +734,18 @@ Drewry 表示，截至11月，今年迄今提供的运力较2025年增长9.6%，
 
 ### 9.3 干散货
 
-波罗的海干散货指数（Baltic Dry Index）于12月11日下跌26点，即0.8%，至3,247点，为12月3日以来最低，并较3,298点周跌1.5%。海岬型船指数跌至5,072点，巴拿马型跌至2,473点，超灵便型升至1,950点，为2022年7月29日以来最高，灵便型为1,163点。海岬型船平均日收益约为42,500美元。[Baltic Exchange weekly report](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026)；[Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
+波罗的海干散货指数（Baltic Dry Index）于12月11日下跌26点，即0.8%，至3,247点，为12月3日以来最低，并较3,298点周跌1.5%。海岬型船指数跌至5,072点，巴拿马型跌至2,473点，超灵便型升至1,950点，为2022年7月29日以来最高，灵便型为1,163点。海岬型船平均日收益约为42,500美元。[波罗的海交易所周报](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026)；[Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
 
 ### 9.4 油轮与气体运输
 
-Baltic 第50周评估显示，超大型原油船运价进一步走弱，而苏伊士型油轮和多条成品油轮航线趋紧。中东湾至中国的超大型原油船航线 TD3C 评估为 Worldscale 975，往返航次等值期租收益为每天1,035,219美元。阿曼湾至中国为 Worldscale 288.63，每天282,059美元；西非至中国为 Worldscale 252.43，每天228,624美元。苏伊士型油轮尼日利亚至英国大陆航线为 Worldscale 419.44，每天约222,900美元；黑海 CPC 至奥古斯塔为 Worldscale 472.22，每天超过352,300美元。在审查信息中，第50周 Baltic 清洁油轮和脏油轮综合指数水平为 n/a。[Baltic Exchange](https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-50.html)
+Baltic 第50周评估显示，超大型原油船运价进一步走弱，而苏伊士型油轮和多条成品油轮航线趋紧。中东湾至中国的超大型原油船航线 TD3C 评估为 Worldscale 975，往返航次等值期租收益为每天1,035,219美元。阿曼湾至中国为 Worldscale 288.63，每天282,059美元；西非至中国为 Worldscale 252.43，每天228,624美元。苏伊士型油轮尼日利亚至英国大陆航线为 Worldscale 419.44，每天约222,900美元；黑海 CPC 至奥古斯塔为 Worldscale 472.22，每天超过352,300美元。在审查信息中，第50周 Baltic 清洁油轮和脏油轮综合指数水平为未公布。[Baltic Exchange](https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-50.html)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#e76f51'}}}}%%
 xychart-beta
     title "油轮 TCE，千美元/天"
     x-axis ["TD3C", "TD34", "TD15", "TD20", "TD6"]
-    y-axis "thousand dollars" 0 --> 1200
+    y-axis "千美元" 0 --> 1200
     bar [1035.219, 282.059, 228.624, 222.9, 352.3]
 ```
 
@@ -762,7 +762,7 @@ Freightos 12月8日航空基准显示，中国及远东至北美为每公斤10.3
 xychart-beta
     title "航空货运价，$/kg"
     x-axis ["中国-北美", "中国-欧洲", "欧洲-北美"]
-    y-axis "dollars per kilogram" 0 --> 12
+    y-axis "美元/公斤" 0 --> 12
     bar [10.33, 4.59, 3.88]
 ```
 
@@ -840,7 +840,7 @@ timeline
     2026-12-07 : 卡塔尔LNG油轮遭袭
     2026-12-11 : Captain Leon遭袭
     2026-12-13 : 水雷说法与CENTCOM否认
-    2026-12-14 : Limah东北部油轮遭袭
+    2026-12-14 : 利马东北部油轮遭袭
                : IMO海事安全委员会开幕
     2026-12-20 : Gemini AE3预定上海出发
     2026-12-27 : 巴拿马吃水降至49英尺
@@ -868,7 +868,7 @@ timeline
 | 2026年12月21–22日 | 希腊海员罢工 | 已表决举行48小时全国罢工 | [Splash247](https://splash247.com/greek-seafarers-call-nationwide-pre-christmas-strike/) |
 | 2026年12月27日 | 巴拿马运河吃水削减 | 新巴拿马型最大吃水49英尺 | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
 | 2026年12月30日 | 巴西301条款书面意见截止 | 听证会于1月14日举行 | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
-| 2026年12月30日 | 欧盟森林砍伐法规适用 | 大型和中型经营者与贸易商 | [Global-e summary](https://docs.global-e.com/eu-deforestation-regulation-eudr) |
+| 2026年12月30日 | 欧盟森林砍伐法规适用 | 大型和中型经营者与贸易商 | [Global-e摘要](https://docs.global-e.com/eu-deforestation-regulation-eudr) |
 | 2026年12月31日 | AGOA与海地免税到期 | 按公告执行 | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
 | 2026年12月31日 | 中国电池增值税退税最后一天 | 据报6%退税结束 |  |
 | 2027年1月1日 | 英国关税1.35版生效 | MFN、DCTS与参考文件变更 | [GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020) |

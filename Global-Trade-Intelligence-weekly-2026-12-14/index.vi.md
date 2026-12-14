@@ -22,9 +22,9 @@ Bản tin hàng tuần. Khung thời gian bao phủ: 7-14 tháng 12 năm 2026. �
 7. [Hành động thực thi](#7-enforcement-actions)
 8. [Công bố dữ liệu](#8-data-releases)
 9. [Thị trường vận tải](#9-freight-market)
-10. [Lộ trình chính sách](#10-policy-timelines)
+10. [Dòng thời gian chính sách](#10-policy-timelines)
 11. [Hạn chót và sự kiện sắp tới (90 ngày tới)](#11-upcoming-deadlines--events-next-90-days)
-12. [Nguồn và phương pháp](#12-sources--methodology)
+12. [Nguồn và phương pháp luận](#12-sources--methodology)
 
 ---
 
@@ -35,13 +35,13 @@ Các vụ tấn công tàu chở dầu tại và quanh Eo biển Hormuz tiếp d
 
 Tại Washington, Văn phòng Đại diện Thương mại Hoa Kỳ xác định vào ngày 11 tháng 12 rằng các hành vi, chính sách và thông lệ của Mexico liên quan đến dư thừa công suất và sản xuất mang tính cấu trúc trong các ngành chế tạo là bất hợp lý, gây gánh nặng hoặc hạn chế thương mại của Hoa Kỳ, và có thể bị xử lý theo Mục 301, đồng thời cho biết biện pháp đáp trả sẽ được đề xuất vào một thời điểm trong tương lai. Không có mức thuế, phụ lục thuế quan hay ngày hiệu lực nào được công bố đối với Mexico. Mexico trở thành nền kinh tế thứ mười lăm trong số mười sáu nền kinh tế bị điều tra nhận được kết luận khẳng định; Na Uy vẫn chưa có kết luận trong các thông cáo được xem xét. Mười bốn nền kinh tế nhận được đề xuất thuế quan vào ngày 3 tháng 12 phải đối mặt với hạn chót ngày 5 tháng 1 năm 2027 cho ý kiến bằng văn bản và yêu cầu điều trần. [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and)
 
-Châu Âu tiến triển trên hai hướng. Ủy ban Châu Âu trình bày gói an ninh kinh tế DiversifyEU và ReadyEU vào ngày 9 tháng 12, đề xuất một công cụ đa dạng hóa đối với các phụ thuộc trong đó một hoặc nhiều quốc gia thứ ba chiếm ít nhất 50% giá trị nhập khẩu một mặt hàng của Liên minh Châu Âu, một công cụ phản ứng nhanh đối với cưỡng ép thương mại, và phòng vệ thương mại nhanh hơn. Hội đồng Liên minh Châu Âu phê duyệt việc ký kết và áp dụng tạm thời thỏa thuận thương mại tự do Liên minh Châu Âu–Ấn Độ cùng ngày, với lễ ký dự kiến tại Brussels vào ngày 16 tháng 12. Canada và Ấn Độ tuyên bố kết thúc đàm phán Hiệp định Đối tác Kinh tế Toàn diện tại Ottawa vào ngày 12 tháng 12. Cả hai thỏa thuận đều chưa có hiệu lực vào cuối khung thời gian bao phủ. [ING Think](https://think.ing.com/downloads/pdf/article/europe-wants-to-reach-the-next-level-of-strategic-autonomy); [EU Council authorisation report](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms)
+Châu Âu tiến triển trên hai hướng. Ủy ban Châu Âu trình bày gói an ninh kinh tế DiversifyEU và ReadyEU vào ngày 9 tháng 12, đề xuất một công cụ đa dạng hóa đối với các phụ thuộc trong đó một hoặc nhiều quốc gia thứ ba chiếm ít nhất 50% giá trị nhập khẩu một mặt hàng của Liên minh Châu Âu, một công cụ phản ứng nhanh đối với cưỡng ép thương mại, và phòng vệ thương mại nhanh hơn. Hội đồng Liên minh Châu Âu phê duyệt việc ký kết và áp dụng tạm thời thỏa thuận thương mại tự do Liên minh Châu Âu–Ấn Độ cùng ngày, với lễ ký dự kiến tại Brussels vào ngày 16 tháng 12. Canada và Ấn Độ tuyên bố kết thúc đàm phán Hiệp định Đối tác Kinh tế Toàn diện tại Ottawa vào ngày 12 tháng 12. Cả hai thỏa thuận đều chưa có hiệu lực vào cuối khung thời gian bao phủ. [ING Think](https://think.ing.com/downloads/pdf/article/europe-wants-to-reach-the-next-level-of-strategic-autonomy); [Báo cáo phê duyệt của Hội đồng EU](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms)
 
 - **Hormuz: các vụ tấn công tiếp diễn; giao thông không phục hồi.** Dầu thô Brent chốt ở mức $101.36 một thùng vào ngày 8 tháng 12. Trung tâm Thông tin Hàng hải Hỗn hợp báo cáo khoảng 35 lượt quá cảnh do Hoa Kỳ hỗ trợ mỗi ngày từ ngày 6 đến ngày 9 tháng 12 và khoảng 161 tàu thương mại đứng yên tại các khu neo đậu phía đông eo biển. Hoạt động chuyển tải giữa các tàu được báo cáo là đang dịch chuyển từ Fujairah về phía Sohar và Shinas ở Oman. Hoa Kỳ đã thúc ép các công ty vận tải biển và nhà giao dịch dầu vào ngày 10 tháng 12 tăng giao thông qua Hormuz trong khi không đưa ra thêm hỗ trợ quân sự, theo bốn người am hiểu cuộc họp. [gCaptain](https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/); [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/)
 - **Nhập khẩu của Hoa Kỳ lập kỷ lục.** Các cảng lớn của Hoa Kỳ đã xử lý kỷ lục 2.41 triệu đơn vị tương đương hai mươi feet hàng nhập khẩu có tải vào tháng 10, tăng 16.3% so với cùng kỳ năm trước. Tháng 12 được dự báo ở mức 2.32 triệu, tăng 15.5% và là tháng 12 bận rộn nhất trong lịch sử, theo Global Port Tracker của National Retail Federation và Hackett Associates công bố ngày 9 tháng 12. Nhập khẩu cả năm 2026 được dự báo ở mức 26.6 triệu, tăng 4.4%. [FreightWaves](https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record); [Port Technology](https://www.porttechnology.org/news/global-trade/us-imports-teus-october/)
 - **Thặng dư của Trung Quốc tiến gần kỷ lục cả năm trong mười một tháng.** Thặng dư hàng hóa của Trung Quốc đạt khoảng $1.16 nghìn tỷ từ tháng 1 đến tháng 11, gần với kỷ lục cả năm 2025 được báo cáo là $1.19 nghìn tỷ. Xuất khẩu tháng 11 tăng 30.2% so với cùng kỳ năm trước lên $429.73 tỷ và nhập khẩu tăng 41.8% lên $312.19 tỷ, để lại thặng dư hàng tháng $117.54 tỷ. [CNN](https://www.cnn.com/2026/12/07/economy/china-record-trade-surplus-intl-hnk?cid=external-feeds_iluminar_meta); [State Council](https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html)
 - **Thâm hụt của Hoa Kỳ nới rộng mạnh trong tháng 10.** Thâm hụt hàng hóa và dịch vụ tăng 15.0% lên $120.3 tỷ, khi nhập khẩu đạt $451.6 tỷ và xuất khẩu $331.4 tỷ. Thâm hụt hàng hóa là $150.3 tỷ và thặng dư dịch vụ là $30.0 tỷ. [Bureau of Economic Analysis](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026); [Census Bureau](https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf)
-- **Kiểm soát xuất khẩu đi theo hai hướng trái ngược.** Cục Công nghiệp và An ninh đã chuẩn bị yêu cầu giấy phép trên toàn thế giới đối với một số mặt hàng lượng tử và bán dẫn được chỉ định, nộp ngày 11 tháng 12 và dự kiến công bố trên Federal Register và có hiệu lực vào ngày 15 tháng 12. Một quy định cuối cùng riêng biệt đã nới lỏng địa vị của Syria theo Quy định Quản lý Xuất khẩu với hiệu lực từ ngày 8 tháng 12. [Federal Register document 2026-25027](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
+- **Kiểm soát xuất khẩu đi theo hai hướng trái ngược.** Cục Công nghiệp và An ninh đã chuẩn bị yêu cầu giấy phép trên toàn thế giới đối với một số mặt hàng lượng tử và bán dẫn được chỉ định, nộp ngày 11 tháng 12 và dự kiến công bố trên Federal Register và có hiệu lực vào ngày 15 tháng 12. Một quy định cuối cùng riêng biệt đã nới lỏng địa vị của Syria theo Quy định Quản lý Xuất khẩu với hiệu lực từ ngày 8 tháng 12. [Tài liệu Federal Register 2026-25027](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 - **Việc triển khai hải quan được nới lỏng, không hoãn lại.** Cơ quan Hải quan và Bảo vệ Biên giới tuyên bố vào ngày 11 tháng 12 rằng các nhà nhập khẩu nước ngoài đứng tên ban đầu có thể sử dụng một nhà môi giới được cấp phép có chứng nhận hoặc được xác thực theo Chương trình Đối tác Hải quan-Thương mại Chống Khủng bố, và Môi trường Thương mại Tự động sẽ đưa ra cảnh báo thay vì từ chối tờ khai cho đến ngày 5 tháng 5 năm 2027. Ngày hiệu lực 5 tháng 1 năm 2027 vẫn không thay đổi. [CBP CSMS 70652318](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e)
 - **Cước container phân hóa theo tuyến.** Chỉ số Container Thế giới tổng hợp của Drewry tăng 1% lên $4,358 cho mỗi container 40ft vào ngày 10 tháng 12. Thượng Hải–Rotterdam tăng 6% lên $4,244 và Thượng Hải–Genoa tăng 4% lên $5,793, trong khi Thượng Hải–Los Angeles giảm 3% xuống $6,523. Công suất hàng tuần đông-tây dự kiến cho tháng 12 là 1.31 triệu đơn vị tương đương hai mươi feet, tăng 30.2% so với cùng kỳ năm trước. [Drewry](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/); [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/)
 - **Vận tải biển Biển Đen lại bị tấn công.** Tàu roll-on/roll-off *Mira* và tàu container *Aurelia* do Thổ Nhĩ Kỳ kiểm soát bị máy bay không người lái tấn công vào cuối tuần 12–13 tháng 12 và trở về bờ biển Thổ Nhĩ Kỳ bằng động lực của chính mình. Các đại sứ Liên minh Châu Âu đã nhất trí gói trừng phạt thứ hai mươi hai vào ngày 11 tháng 12 và các bộ trưởng ngoại giao đạt thỏa thuận chính trị vào ngày 14 tháng 12, với việc thông qua chính thức dự kiến vào cuối tuần. [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/); [Council of the European Union](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
@@ -60,7 +60,7 @@ Châu Âu tiến triển trên hai hướng. Ủy ban Châu Âu trình bày gói
 |---|-------|-----------|--------|--------|
 | A1 | Tàu LNG Qatar bị tấn công phía đông bắc Khasab ngày 7 tháng 12; *Captain Leon* bị tấn công ngày 11 tháng 12; tàu hướng ra ngoài bị tấn công phía đông bắc Limah ngày 14 tháng 12 | 7–14 tháng 12 năm 2026 | Các vụ việc IMO xác nhận đạt 157 tính đến ngày 11 tháng 12, trước hai vụ tấn công được xác nhận gần nhất | [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/) |
 | A2 | IRGC tuyên bố năm tàu chở dầu trúng thủy lôi ngày 13 tháng 12; CENTCOM cho biết không có tàu nào trúng thủy lôi trong các luồng giao thông được công nhận | 13 tháng 12 năm 2026 | Các tường thuật mâu thuẫn; danh tính và tình trạng tàu chưa được xác lập độc lập | [gCaptain](https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/) |
-| A3 | Iran cho biết các tàu cập cảng Israel vào hoặc sau ngày 1 tháng 1 năm 2027 sẽ bị cấm qua Hormuz trong 24 tháng | 1 tháng 1 năm 2027 | Lịch sử cập cảng trở thành điều kiện quá cảnh | [JINSA update](https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.11.26.pdf) |
+| A3 | Iran cho biết các tàu cập cảng Israel vào hoặc sau ngày 1 tháng 1 năm 2027 sẽ bị cấm qua Hormuz trong 24 tháng | 1 tháng 1 năm 2027 | Lịch sử cập cảng trở thành điều kiện quá cảnh | [Bản cập nhật JINSA](https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.11.26.pdf) |
 | A4 | USTR xác định các thông lệ dư thừa công suất của Mexico có thể bị xử lý theo Mục 301; chưa đề xuất thuế | 11 tháng 12 năm 2026 | Kết luận khẳng định thứ mười lăm; biện pháp đáp trả sẽ tiếp nối | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
 | A5 | Quy định giấy phép lượng tử và bán dẫn trên toàn thế giới của BIS nộp ngày 11 tháng 12, dự kiến hiệu lực ngày 15 tháng 12 | 15 tháng 12 năm 2026 | Yêu cầu giấy phép áp dụng trên toàn thế giới, kể cả đồng minh, tùy thuộc các ngoại lệ hạn chế |  |
 | A6 | Syria bị loại khỏi Nhóm Quốc gia E và D:5 và được bổ sung vào Nhóm Quốc gia B | 8 tháng 12 năm 2026 | Các mặt hàng EAR99 nhìn chung không cần giấy phép trừ khi áp dụng người dùng cuối hoặc mục đích sử dụng cuối bị hạn chế | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm) |
@@ -106,7 +106,7 @@ Cơ quan Eo biển Vịnh Ba Tư của Iran tuyên bố vào ngày 10 tháng 12 
 
 ### A4 — Kết luận về Mexico mà không có thuế
 
-Đại diện Thương mại Hoa Kỳ Jamieson Greer xác định vào ngày 11 tháng 12 rằng các thông lệ của Mexico liên quan đến dư thừa công suất và sản xuất mang tính cấu trúc là bất hợp lý và có thể bị xử lý. Tuyên bố trích dẫn bảo hộ lao động không đầy đủ, ưu đãi thuế hướng tới xuất khẩu, đầu vào và đầu tư từ nền kinh tế phi thị trường, đồng thời ghi nhận các cuộc đàm phán với Mexico về thương mại và an ninh kinh tế vẫn đang tiếp diễn. Biện pháp đáp trả sẽ được đề xuất vào một thời điểm trong tương lai. [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and); [USTR Federal Register notice](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf)
+Đại diện Thương mại Hoa Kỳ Jamieson Greer xác định vào ngày 11 tháng 12 rằng các thông lệ của Mexico liên quan đến dư thừa công suất và sản xuất mang tính cấu trúc là bất hợp lý và có thể bị xử lý. Tuyên bố trích dẫn bảo hộ lao động không đầy đủ, ưu đãi thuế hướng tới xuất khẩu, đầu vào và đầu tư từ nền kinh tế phi thị trường, đồng thời ghi nhận các cuộc đàm phán với Mexico về thương mại và an ninh kinh tế vẫn đang tiếp diễn. Biện pháp đáp trả sẽ được đề xuất vào một thời điểm trong tương lai. [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and); [Thông báo Federal Register của USTR](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf)
 
 ---
 
@@ -185,7 +185,7 @@ Các quan chức không nêu tên quốc gia nào. Báo cáo của Associated Pr
 
 ### 3.5 Ấn Độ khép lại hai hướng đàm phán
 
-Thương mại song phương Liên minh Châu Âu–Ấn Độ khoảng €180 tỷ một năm. Ấn Độ sẽ tự do hóa hoàn toàn 93% giá trị nhập khẩu hiện tại từ Liên minh Châu Âu và tự do hóa một phần thêm 3.6%, đạt phạm vi 96.6%. Liên minh Châu Âu sẽ tự do hóa hoàn toàn 91.4% nhập khẩu từ Ấn Độ, tăng lên gần 99% với tự do hóa một phần. Tiết kiệm thuế quan của các nhà xuất khẩu Liên minh Châu Âu được báo cáo khoảng €4 tỷ một năm. Thuế của Ấn Độ đối với ô tô sẽ giảm từ 110% xuống 10% trong hạn ngạch hàng năm 250,000 xe, và thuế rượu vang từ 150% xuống 20–30%, theo số liệu của Ủy ban được trích dẫn trong các báo cáo. Các cuộc đàm phán riêng về bảo vệ đầu tư và chỉ dẫn địa lý vẫn tiếp diễn. [EU Council authorisation report](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Dainik Jagran](https://english.dainikjagranmpcg.com/national/india-eu-trade-deal-approved-cheaper-european-cars-bigger-export-opportunities/article-50753)
+Thương mại song phương Liên minh Châu Âu–Ấn Độ khoảng €180 tỷ một năm. Ấn Độ sẽ tự do hóa hoàn toàn 93% giá trị nhập khẩu hiện tại từ Liên minh Châu Âu và tự do hóa một phần thêm 3.6%, đạt phạm vi 96.6%. Liên minh Châu Âu sẽ tự do hóa hoàn toàn 91.4% nhập khẩu từ Ấn Độ, tăng lên gần 99% với tự do hóa một phần. Tiết kiệm thuế quan của các nhà xuất khẩu Liên minh Châu Âu được báo cáo khoảng €4 tỷ một năm. Thuế của Ấn Độ đối với ô tô sẽ giảm từ 110% xuống 10% trong hạn ngạch hàng năm 250,000 xe, và thuế rượu vang từ 150% xuống 20–30%, theo số liệu của Ủy ban được trích dẫn trong các báo cáo. Các cuộc đàm phán riêng về bảo vệ đầu tư và chỉ dẫn địa lý vẫn tiếp diễn. [Báo cáo phê duyệt của Hội đồng EU](https://2eu.brussels/en/news/eu-council-authorises-signature-of-india-trade-agreement-expected-to-save-european-exporters-4-billion-annually); [Dainik Jagran](https://english.dainikjagranmpcg.com/national/india-eu-trade-deal-approved-cheaper-european-cars-bigger-export-opportunities/article-50753)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2a9d8f'}}}}%%
@@ -268,7 +268,7 @@ Các mức thuế được nêu theo trạng thái đề xuất, đang có hiệ
 | Na Uy | Mục 301 về công suất dư thừa | n/a | n/a | Không có xác định trong các thông cáo được xem xét |  |
 | Brazil | Sửa đổi Mục 301, máy bay hoàn thiện | 10% | n/a | Đề xuất; ý kiến đóng góp đến hạn ngày 30 tháng 12; phiên điều trần ngày 14 tháng 1 | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
 | Mọi xuất xứ | Sửa đổi liên quan đến đường của Brazil | Thêm $0.44/kg đường mía thô; $0.60/kg đường củ cải thô hoặc đường tinh luyện | n/a | Đề xuất trên cơ sở không phân biệt đối xử | [USTR](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Brazil%20301%20Modification%20FRN.pdf) |
-| Trung Quốc và các nước khác | Mục 232 về polysilicon và sản phẩm phái sinh | Thêm 15% nói chung; 10% Vương quốc Anh; trần tổng 15% đối với các đối tác được liệt kê | 4 tháng 12 năm 2026 | Đang có hiệu lực; giá nhập khẩu tối thiểu cũng được áp dụng | [White House annex](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
+| Trung Quốc và các nước khác | Mục 232 về polysilicon và sản phẩm phái sinh | Thêm 15% nói chung; 10% Vương quốc Anh; trần tổng 15% đối với các đối tác được liệt kê | 4 tháng 12 năm 2026 | Đang có hiệu lực; giá nhập khẩu tối thiểu cũng được áp dụng | [Phụ lục Nhà Trắng](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
 | Polysilicon | Giá nhập khẩu tối thiểu | $21/kg | 4 tháng 12 năm 2026 | Đang có hiệu lực |  |
 | Thỏi và tấm wafer | Giá nhập khẩu tối thiểu | $100/kg | 4 tháng 12 năm 2026 | Đang có hiệu lực |  |
 | Tế bào năng lượng mặt trời | Giá nhập khẩu tối thiểu | $0.22/W | 4 tháng 12 năm 2026 | Đang có hiệu lực |  |
@@ -307,7 +307,7 @@ Các mức thuế được nêu theo trạng thái đề xuất, đang có hiệ
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#1e3a5f'}}}}%%
 xychart-beta
     title "Mức thuế tiêu đề Mục 301 đề xuất"
-    x-axis ["EU etc", "ĐN Á", "Singapore", "Ấn Độ", "Việt Nam", "Trung Quốc"]
+    x-axis ["EU và các nước khác", "ĐN Á", "Singapore", "Ấn Độ", "Việt Nam", "Trung Quốc"]
     y-axis "phần trăm" 0 --> 40
     bar [15, 18, 20, 25, 35, 20]
 ```
@@ -318,7 +318,7 @@ Lưu ý: các mức thuế tiêu đề đề xuất chính xác là 15% đối v
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#e76f51'}}}}%%
 xychart-beta
     title "Thuế kết hợp lốp xe EU, phần trăm"
-    x-axis ["Hankook", "Cả hai", "Linglong", "AD coop", "Yongsheng", "Khác"]
+    x-axis ["Hankook", "Cả hai", "Linglong", "Hợp tác AD", "Yongsheng", "Khác"]
     y-axis "phần trăm" 0 --> 60
     bar [23.94, 28.72, 30.88, 31.10, 48.02, 52.00]
 ```
@@ -359,7 +359,7 @@ Brazil dự kiến sẽ gia hạn yêu cầu thành lập ban hội thẩm của
 
 ### 5.3 Mục 232: cơ chế polysilicon, đưa sản xuất máy bay không người lái về trong nước và pin
 
-Bureau of Industry and Security đã ban hành thông báo làm rõ ngày 7 tháng 12 đối với hành động polysilicon, tạo các mã Chương 99 từ 9903.45.40 đến 9903.45.51 và một mã mới cho các công ty nhập khẩu các mặt hàng được chỉ định theo điều kiện kiểu đưa sản xuất về trong nước. Harmonized Tariff Schedule 2026 Revision 24 được đăng ngày 7 tháng 12. Một nguồn thông tin được xem xét đưa dải mã kết thúc ở .53 thay vì .51; dải mã cần được xác minh trong Harmonized Tariff Schedule hiện hành trước khi nộp tờ khai. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24712.htm); [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/)
+Bureau of Industry and Security đã ban hành thông báo làm rõ ngày 7 tháng 12 đối với hành động polysilicon, tạo các mã Chương 99 từ 9903.45.40 đến 9903.45.51 và một mã mới cho các công ty nhập khẩu các mặt hàng được chỉ định theo điều kiện kiểu đưa sản xuất về trong nước. Biểu thuế hài hòa 2026 Bản sửa đổi 24 được đăng ngày 7 tháng 12. Một nguồn thông tin được xem xét đưa dải mã kết thúc ở .53 thay vì .51; dải mã cần được xác minh trong Biểu thuế hài hòa hiện hành trước khi nộp tờ khai. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24712.htm); [USITC Biểu thuế hài hòa](https://hts.usitc.gov/)
 
 Giá nhập khẩu tối thiểu là $21 mỗi kilôgam đối với polysilicon, $100 mỗi kilôgam đối với thỏi và tấm wafer, $0.22 mỗi watt đối với tế bào và $0.38 mỗi watt đối với mô-đun. Nhà nhập khẩu phải chứng nhận khi thông quan. Thuế theo Mục 301, biện pháp lao động cưỡng bức, lệnh thuế chống bán phá giá và chống trợ cấp, các hành động Mục 232 khác và thuế tối huệ quốc được tính vào phép tính giá tối thiểu trong các bản tóm tắt được xem xét. Hàng đưa vào khu thương mại tự do chịu trạng thái nước ngoài đặc quyền từ ngày 4 tháng 12.
 
@@ -377,21 +377,21 @@ Thông báo trước về công bố thông tin chuỗi cung ứng, công bố n
 
 ### 5.5 Kiểm soát xuất khẩu: lượng tử, Syria và công nghệ thông tin và truyền thông
 
-Quy định về lượng tử và bán dẫn sẽ bổ sung bốn Export Control Classification Numbers và sửa đổi bốn mục hiện hành. ECCN 3A004 mới bao gồm hệ thống làm lạnh heli vòng kín với công suất làm lạnh ít nhất 1,500 watts ở 4.5 kelvin. ECCN 3D008 bao gồm phần mềm thiết kế điện tử có máy tính hỗ trợ cho mạch tích hợp bán dẫn oxit kim loại bổ sung được thiết kế để hoạt động ở mức tối đa 4.5 kelvin. ECCN 3D007 và 3E005 bao gồm phần mềm và công nghệ cấp điện mặt sau. ECCN 6A004.a.5.a bao gồm gương có lớp phủ điện môi và tổng tổn hao quang học dưới 30 phần triệu. Điều khoản bảo lưu và thời gian chuyển tiếp ba mươi ngày đối với lô hàng đang vận chuyển theo đơn đặt hàng thực tế đã được báo cáo.
+Quy định về lượng tử và bán dẫn sẽ bổ sung bốn mã phân loại kiểm soát xuất khẩu (ECCN) và sửa đổi bốn mục hiện hành. ECCN 3A004 mới bao gồm hệ thống làm lạnh heli vòng kín với công suất làm lạnh ít nhất 1.500 watt ở 4.5 kelvin. ECCN 3D008 bao gồm phần mềm thiết kế điện tử có máy tính hỗ trợ cho mạch tích hợp bán dẫn oxit kim loại bổ sung được thiết kế để hoạt động ở mức tối đa 4.5 kelvin. ECCN 3D007 và 3E005 bao gồm phần mềm và công nghệ cấp điện mặt sau. ECCN 6A004.a.5.a bao gồm gương có lớp phủ điện môi và tổng tổn hao quang học dưới 30 phần triệu. Điều khoản bảo lưu và thời gian chuyển tiếp ba mươi ngày đối với lô hàng đang vận chuyển theo đơn đặt hàng thực tế đã được báo cáo.
 
-Quy định về Syria xóa 15 Code of Federal Regulations 746.9 và 742.9, loại bỏ các tham chiếu đến Syria khỏi ECCN 1C350, 1C355 và 1C395, và giảm ngưỡng de minimis từ 10% xuống 25% theo thông tin được xem xét. Yêu cầu giấy phép đối với điện toán tiên tiến vẫn còn. Bureau of Industry and Security ước tính giảm 520 giấy phép, giảm 258 giờ gánh nặng mỗi năm và giảm chi phí $9,804. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
+Quy định về Syria xóa 15 Code of Federal Regulations 746.9 và 742.9, loại bỏ các tham chiếu đến Syria khỏi ECCN 1C350, 1C355 và 1C395, và nâng ngưỡng de minimis từ 10% lên 25% theo thông tin được xem xét. Yêu cầu giấy phép đối với điện toán tiên tiến vẫn còn. Bureau of Industry and Security ước tính giảm 520 giấy phép, giảm 258 giờ gánh nặng mỗi năm và giảm chi phí $9,804. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 
 Một bản tổng hợp ngày 13 tháng 12 báo cáo xác định cuối cùng ngày 1 tháng 12 của Bureau of Industry and Security Office of Information and Communications Technology and Services cấm các giao dịch được chỉ định liên quan đến RETN US LLC và các công ty liên kết, được mô tả là lệnh cấm thứ hai thuộc loại này. [Peacock Tariff Consulting](https://www.peacocktariffconsulting.com/four-national-security-moves-in-two-weeks-icts-drone-onshoring-the-battery-232-probe-and-the-cfius-hook-in-the-ear/)
 
-### 5.6 Harmonized Tariff Schedule và các hạng mục xúc tiến thương mại
+### 5.6 Biểu thuế hài hòa và các hạng mục xúc tiến thương mại
 
-United States International Trade Commission đã trình báo cáo lên Tổng thống ngày 7 tháng 12 khuyến nghị thay đổi danh pháp Harmonized Tariff Schedule để phù hợp với sửa đổi Harmonized System của Tổ chức Hải quan Thế giới được phê duyệt vào tháng 6 năm 2025. Publication 5823 chứa các khuyến nghị. Sau thời gian Quốc hội xem xét sáu mươi ngày, Tổng thống có thể cho phép các thay đổi, với hiệu lực dự kiến ngày 1 tháng 1 năm 2028. [USITC](https://www.usitc.gov/keywords/harmonized-tariff-schedule)
+United States International Trade Commission đã trình báo cáo lên Tổng thống ngày 7 tháng 12 khuyến nghị thay đổi danh pháp Biểu thuế hài hòa để phù hợp với sửa đổi Hệ thống hài hòa của Tổ chức Hải quan Thế giới được phê duyệt vào tháng 6 năm 2025. Ấn phẩm 5823 chứa các khuyến nghị. Sau thời gian Quốc hội xem xét sáu mươi ngày, Tổng thống có thể cho phép các thay đổi, với hiệu lực dự kiến ngày 1 tháng 1 năm 2028. [USITC](https://www.usitc.gov/keywords/harmonized-tariff-schedule)
 
 Trang thông tin thị trường của International Trade Administration được xem xét ngày 14 tháng 12 trình bày chatbot Global Business Navigator ở dạng beta. Không thấy ấn phẩm thông tin thị trường nào đề ngày 7–14 tháng 12 trên trang đó. [International Trade Administration](https://www.trade.gov/market-intelligence-search/1237)
 
 ### 5.7 Kiện tụng và hết hạn ưu đãi
 
-Các nhà nhập khẩu đã nộp đơn kiện tập thể đề xuất ngày 3 tháng 12 yêu cầu hoàn trả khoảng $31 billion theo mức thuế toàn cầu 10% đã hết hạn bị phán quyết là trái pháp luật, theo bản tóm tắt ngày 11 tháng 12. Phản hồi của chính phủ về hoàn trả phổ quát đến hạn ngày 9 tháng 12. Tòa án Tối cao phán quyết ngày 20 tháng 2 năm 2026 rằng International Emergency Economic Powers Act không cho phép áp thuế quan, và các khoản thuế như vậy đã không được thu từ ngày 24 tháng 2 theo thông tin được xem xét. Hồ sơ vụ án cần được xác minh trước khi con số $31 billion được sử dụng trong báo cáo tài chính.
+Các nhà nhập khẩu đã nộp đơn kiện tập thể đề xuất ngày 3 tháng 12 yêu cầu hoàn trả khoảng 31 tỷ đô la theo mức thuế toàn cầu 10% đã hết hạn bị phán quyết là trái pháp luật, theo bản tóm tắt ngày 11 tháng 12. Phản hồi của chính phủ về hoàn trả phổ quát đến hạn ngày 9 tháng 12. Tòa án Tối cao phán quyết ngày 20 tháng 2 năm 2026 rằng International Emergency Economic Powers Act không cho phép áp thuế quan, và các khoản thuế như vậy đã không được thu từ ngày 24 tháng 2 theo thông tin được xem xét. Hồ sơ vụ án cần được xác minh trước khi con số 31 tỷ đô la được sử dụng trong báo cáo tài chính.
 
 Đối xử miễn thuế theo African Growth and Opportunity Act, các điều khoản may mặc khu vực và đối xử vải nước thứ ba kéo dài đến ngày 31 tháng 12 năm 2026 theo tuyên bố tháng 5 năm 2026, cũng như đối xử miễn thuế đối với Haiti. [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/)
 
@@ -648,7 +648,7 @@ TradeInt công bố hai mục dữ liệu thương mại quốc gia vào ngày 1
 
 ### 9.1 Cước container: châu Âu tăng, tuyến xuyên Thái Bình Dương hạ nhiệt
 
-Chỉ số Container Thế giới tổng hợp của Drewry tăng 1% lên 4.358 USD mỗi container 40ft vào ngày 10 tháng 12, sau khi tăng 7% lên 4.308 USD vào ngày 3 tháng 12 và từ mức 4.032 USD vào ngày 26 tháng 11. Một bản tổng hợp khác cho biết chỉ số tổng hợp tăng 123% so với tuần tương ứng năm ngoái. Drewry cho rằng mức tăng là nhờ các tuyến Á – Âu tăng, nhu cầu vững và tình trạng tắc nghẽn cảng châu Âu kéo dài. Hai chuyến tàu bị hủy (blank sailing) đã được thông báo cho tuần tiếp theo, so với một chuyến trong tuần hiện tại. [Drewry](https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update); [Hellenic Shipping News](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/)
+Chỉ số Container Thế giới tổng hợp của Drewry tăng 1% lên 4.358 USD mỗi container 40ft vào ngày 10 tháng 12, sau khi tăng 7% lên 4.308 USD vào ngày 3 tháng 12 và từ mức 4.032 USD vào ngày 26 tháng 11. Một bản tổng hợp khác cho biết chỉ số tổng hợp tăng 123% so với tuần tương ứng năm ngoái. Drewry cho rằng mức tăng là nhờ các tuyến Á – Âu tăng, nhu cầu vững và tình trạng tắc nghẽn cảng châu Âu kéo dài. Hai chuyến tàu bị hủy đã được thông báo cho tuần tiếp theo, so với một chuyến trong tuần hiện tại. [Drewry](https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update); [Hellenic Shipping News](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/)
 
 | Tuyến, mỗi container 40ft | 3/12/2026 | 10/12/2026 | Thay đổi hàng tuần | Nguồn |
 |---|---:|---:|---:|---|
@@ -703,7 +703,7 @@ Lưu ý: các mức chính xác của Chỉ số Cước Container Thượng H�
 
 Chỉ số ngày 8 tháng 12 của Freight Right cho thấy tuyến Trung Quốc và Đông Á đến Bờ Tây Hoa Kỳ ở mức 6.574 USD mỗi đơn vị tương đương bốn mươi foot, giảm 5,56% trong tuần, và đến Bờ Đông ở mức 9.480 USD, tăng 1,38%. Hoạt động đặt chỗ được mô tả là gần như bình thường, không có tình trạng đặt hàng trước đáng kể trong chỉ số đó, kèm cảnh báo rằng một đợt tăng cuối năm vẫn có thể xảy ra. [Container News](https://container-news.com/freight-right-warns-of-potential-year-end-surge-in-china-us-freight-rates/)
 
-Các phụ phí giữa tháng 12 đã được lên lịch. Phụ phí mùa cao điểm của Maersk từ ngày 14 tháng 12 là 1.500 USD mỗi đơn vị tương đương bốn mươi foot từ Viễn Đông đến Bắc Âu và 2.000 USD đến Địa Trung Hải. CMA CGM lên lịch mức 800 USD mỗi đơn vị tương đương hai mươi foot từ châu Á đến Bắc Âu từ ngày 14 tháng 12. Cước hàng hóa mọi loại (freight-all-kinds) của MSC được báo cáo từ ngày 15 hoặc 16 tháng 12, với các nguồn khác nhau về ngày, ở mức 5.600–5.800 USD đến Bắc Âu và 7.500 USD đến Địa Trung Hải. Ông Peter Sand của Xeneta cho biết vào ngày 11 tháng 12 rằng cước Địa Trung Hải có thể đe dọa mốc 7.000 USD, mức cao mới của năm 2026. [The Loadstar](https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/)
+Các phụ phí giữa tháng 12 đã được lên lịch. Phụ phí mùa cao điểm của Maersk từ ngày 14 tháng 12 là 1.500 USD mỗi đơn vị tương đương bốn mươi foot từ Viễn Đông đến Bắc Âu và 2.000 USD đến Địa Trung Hải. CMA CGM lên lịch mức 800 USD mỗi đơn vị tương đương hai mươi foot từ châu Á đến Bắc Âu từ ngày 14 tháng 12. Cước hàng hóa mọi loại của MSC được báo cáo từ ngày 15 hoặc 16 tháng 12, với các nguồn khác nhau về ngày, ở mức 5.600–5.800 USD đến Bắc Âu và 7.500 USD đến Địa Trung Hải. Ông Peter Sand của Xeneta cho biết vào ngày 11 tháng 12 rằng cước Địa Trung Hải có thể đe dọa mốc 7.000 USD, mức cao mới của năm 2026. [The Loadstar](https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/)
 
 ### 9.2 Năng lực: mức tăng đồng bộ đông–tây
 
@@ -715,7 +715,7 @@ Năng lực trung bình hàng tuần đông–tây dự kiến cho tháng 12 là
 | Châu Á–Bờ Đông Bắc Mỹ | n/a | +23.1% | 251,504 TEU/tuần, +25% |  |
 | Châu Á–Bắc Âu | 365,002 TEU/tuần | +19.5% | +5.5% so với cùng kỳ năm trước |  |
 | Châu Á–Địa Trung Hải | 272,310 TEU/tuần | +39.2% | 269,441 TEU/tuần, +34.5% |  |
-| Toàn bộ đông–tây | 1.31m TEU/tuần | +30.2% | 1.28m TEU/tuần, +21.3% | [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/) |
+| Toàn bộ đông–tây | 1,31 triệu TEU/tuần | +30.2% | 1,28 triệu TEU/tuần, +21.3% | [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/) |
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#d97706'}}}}%%
@@ -734,7 +734,7 @@ Drewry cho biết năng lực chào bán đã tăng 9,6% từ đầu năm đến
 
 ### 9.3 Hàng khô rời
 
-Chỉ số Baltic Dry giảm 26 điểm, tương đương 0,8%, xuống 3.247 vào ngày 11 tháng 12, mức thấp nhất kể từ ngày 3 tháng 12, và giảm 1,5% trong tuần từ 3.298. Capesize giảm xuống 5.072, Panamax xuống 2.473, Supramax tăng lên 1.950, mức cao nhất kể từ ngày 29 tháng 7 năm 2022, và Handysize ở mức 1.163. Thu nhập hàng ngày trung bình của Capesize khoảng 42.500 USD. [Baltic Exchange weekly report](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026); [Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
+Chỉ số Baltic Dry giảm 26 điểm, tương đương 0,8%, xuống 3.247 vào ngày 11 tháng 12, mức thấp nhất kể từ ngày 3 tháng 12, và giảm 1,5% trong tuần từ 3.298. Capesize giảm xuống 5.072, Panamax xuống 2.473, Supramax tăng lên 1.950, mức cao nhất kể từ ngày 29 tháng 7 năm 2022, và Handysize ở mức 1.163. Thu nhập hàng ngày trung bình của Capesize khoảng 42.500 USD. [Báo cáo tuần Baltic Exchange](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026); [Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
 
 ### 9.4 Tàu chở dầu và khí
 
@@ -831,7 +831,7 @@ timeline
                : Dự kiến yêu cầu thành lập ban hội thẩm WTO về Brazil
     2026-12-30 : Quy định chống phá rừng của EU được áp dụng
     2027-01-01 : Biểu thuế Vương quốc Anh phiên bản 1.35 có hiệu lực
-    2027-06-18 : Thời điểm kết thúc tối đa của biện pháp tự vệ hỗn hợp của EU
+    2027-06-18 : Thời điểm kết thúc tối đa của biện pháp tự vệ đối với xe hybrid của EU
 ```
 
 ```mermaid
@@ -868,7 +868,7 @@ timeline
 | 21–22 tháng 12 năm 2026 | Đình công của thuyền viên Hy Lạp | Cuộc đình công toàn quốc 48 giờ đã được biểu quyết | [Splash247](https://splash247.com/greek-seafarers-call-nationwide-pre-christmas-strike/) |
 | 27 tháng 12 năm 2026 | Giảm mớn nước Kênh đào Panama | Mớn nước tối đa của Neopanamax là 49 feet | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
 | 30 tháng 12 năm 2026 | Hạn nộp ý kiến bằng văn bản Mục 301 về Brazil | Phiên điều trần ngày 14 tháng 1 | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
-| 30 tháng 12 năm 2026 | Quy định chống phá rừng của EU được áp dụng | Các nhà khai thác và thương nhân lớn và vừa | [Global-e summary](https://docs.global-e.com/eu-deforestation-regulation-eudr) |
+| 30 tháng 12 năm 2026 | Quy định chống phá rừng của EU được áp dụng | Các nhà khai thác và thương nhân lớn và vừa | [Tóm tắt Global-e](https://docs.global-e.com/eu-deforestation-regulation-eudr) |
 | 31 tháng 12 năm 2026 | AGOA và miễn thuế cho Haiti hết hạn | Theo tuyên bố | [White House](https://www.whitehouse.gov/presidential-actions/2026/05/to-implement-certain-provisions-in-the-consolidated-appropriations-act-2026-and-for-other-purposes/) |
 | 31 tháng 12 năm 2026 | Ngày cuối cùng hoàn thuế VAT pin của Trung Quốc | Hoàn thuế 6% được báo cáo sẽ kết thúc |  |
 | 1 tháng 1 năm 2027 | Biểu thuế Vương quốc Anh phiên bản 1.35 có hiệu lực | Thay đổi MFN, DCTS và tài liệu tham chiếu | [GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020) |
@@ -876,7 +876,7 @@ timeline
 | 1 tháng 1 năm 2027 | CBAM của EU mở rộng sang Iceland và Na Uy | Khu vực CBAM thống nhất được báo cáo | [Environment + Energy Leader](https://www.environmentenergyleader.com/articles/45600-carbon-border-adjustment-mechanism-cbam-explained) |
 | 1 tháng 1 năm 2027 | Hạn chế cập cảng Hormuz được thông báo | Tàu cập cảng Israel bị cấm trong 24 tháng | [JINSA](https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.11.26.pdf) |
 | 5 tháng 1 năm 2027 | Hạn nộp ý kiến và yêu cầu điều trần Mục 301 | Mười bốn nền kinh tế | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
-| 5 tháng 1 năm 2027 | Quy tắc nhà nhập khẩu chính thức nước ngoài có hiệu lực | Yêu cầu khai báo; cảnh báo ACE bắt đầu | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
+| 5 tháng 1 năm 2027 | Quy tắc nhà nhập khẩu nước ngoài đứng tên có hiệu lực | Yêu cầu khai báo; cảnh báo ACE bắt đầu | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
 | 7 tháng 1 năm 2027 | Hoa Kỳ công bố số liệu thương mại tháng 11 | Cục Thống kê Dân số và Cục Phân tích Kinh tế | [Bureau of Economic Analysis](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026) |
 | 9 tháng 1 năm 2027 | Miễn trừ Mục 301 đối với Trung Quốc hết hạn | 178 miễn trừ đến 11:59 p.m. ET |  |
 | 9 tháng 1 năm 2027 | Đình chỉ phí cảng đối với tàu liên quan đến Trung Quốc hết hạn | Đến 11:59 p.m. ET |  |
@@ -892,8 +892,8 @@ timeline
 | 1 tháng 2 năm 2027 | Giảm nhẹ của Canada kết thúc đối với một số hàng hóa | Dây nhôm, thanh nhôm định hình và bìa cứng | [Finance Canada](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) |
 | 9 tháng 2 năm 2027 | Thuế Phụ lục III đối với máy bay không người lái | 25% đối với các linh kiện khác |  |
 | 11–12 tháng 2 năm 2027 | Diễn đàn Toàn cầu về Xuất xứ của WCO | Đăng ký đang mở | [World Customs Organization](https://www.wcoomd.org/en/media/newsroom/2026.aspx) |
-| 5 tháng 5 năm 2027 | Cảnh báo ACE kết thúc | Thực thi theo giai đoạn đối với nhà nhập khẩu chính thức nước ngoài | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
-| 6 tháng 5 năm 2027 | Hạn chót tuân thủ đầy đủ của nhà môi giới | Quy tắc nhà nhập khẩu chính thức nước ngoài | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
+| 5 tháng 5 năm 2027 | Cảnh báo ACE kết thúc | Thực thi theo giai đoạn đối với nhà nhập khẩu nước ngoài đứng tên | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
+| 6 tháng 5 năm 2027 | Hạn chót tuân thủ đầy đủ của nhà môi giới | Quy tắc nhà nhập khẩu nước ngoài đứng tên | [CBP](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e) |
 
 ---
 

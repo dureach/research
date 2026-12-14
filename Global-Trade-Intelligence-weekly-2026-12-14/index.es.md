@@ -16,14 +16,14 @@ Informe semanal. Ventana de cobertura: 7-14 de diciembre de 2026. Compilado a pa
 1. [Resumen ejecutivo](#1-executive-summary)
 2. [Alertas](#2-alerts)
 3. [Historias principales — análisis en profundidad](#3-top-stories--deep-dives)
-4. [Registro de aranceles](#4-tariff-tracker)
-5. [Análisis en profundidad de la política de EE. UU.](#5-us-policy-deep-dive)
+4. [Seguimiento arancelario](#4-tariff-tracker)
+5. [Análisis en profundidad de la política de Estados Unidos](#5-us-policy-deep-dive)
 6. [Política mundial por región](#6-world-policy-by-region)
-7. [Acciones de aplicación](#7-enforcement-actions)
+7. [Medidas de aplicación](#7-enforcement-actions)
 8. [Publicaciones de datos](#8-data-releases)
-9. [Mercado de transporte de mercancías](#9-freight-market)
+9. [Mercado de fletes](#9-freight-market)
 10. [Cronologías de políticas](#10-policy-timelines)
-11. [Plazos y eventos próximos (próximos 90 días)](#11-upcoming-deadlines--events-next-90-days)
+11. [Próximos plazos y eventos (próximos 90 días)](#11-upcoming-deadlines--events-next-90-days)
 12. [Fuentes y metodología](#12-sources--methodology)
 
 ---
@@ -43,13 +43,13 @@ Europa avanzó en dos vías. La Comisión Europea presentó el 9 de diciembre su
 - **El déficit de Estados Unidos se amplió bruscamente en octubre.** El déficit de bienes y servicios aumentó un 15.0% hasta 120.3 mil millones de dólares, mientras las importaciones alcanzaron 451.6 mil millones de dólares y las exportaciones 331.4 mil millones de dólares. El déficit de bienes fue de 150.3 mil millones de dólares y el superávit de servicios de 30.0 mil millones de dólares. [Bureau of Economic Analysis](https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026); [Census Bureau](https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf)
 - **Los controles de exportación se movieron en direcciones opuestas.** El Bureau of Industry and Security preparó un requisito de licencia mundial para artículos cuánticos y semiconductores especificados, presentado el 11 de diciembre y programado para su publicación en el Federal Register y su entrada en vigor el 15 de diciembre. Una norma final separada suavizó el estatus de Siria en virtud de las Export Administration Regulations con efecto desde el 8 de diciembre. [Documento del Federal Register 2026-25027](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 - **La implementación aduanera se suavizó, no se pospuso.** Customs and Border Protection anunció el 11 de diciembre que los importadores extranjeros registrados podrán utilizar inicialmente un agente con licencia certificado o validado por Customs Trade Partnership Against Terrorism, y que el Automated Commercial Environment emitirá advertencias en lugar de rechazar entradas hasta el 5 de mayo de 2027. La fecha de entrada en vigor del 5 de enero de 2027 permaneció sin cambios. [CBP CSMS 70652318](https://content.govdelivery.com/bulletins/gd/USDHSCBP-436119e)
-- **Las tarifas de contenedores divergieron por ruta.** El World Container Index compuesto de Drewry subió un 1% hasta $4,358 por contenedor de 40ft el 10 de diciembre. Shanghái–Róterdam subió un 6% hasta $4,244 y Shanghái–Génova subió un 4% hasta $5,793, mientras Shanghái–Los Ángeles cayó un 3% hasta $6,523. La capacidad semanal este-oeste programada para diciembre fue de 1.31 millones de unidades equivalentes a veinte pies, un 30.2% más interanual. [Drewry](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/); [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/)
+- **Las tarifas de contenedores divergieron por ruta.** El World Container Index compuesto de Drewry subió un 1% hasta $4,358 por contenedor de 40 pies el 10 de diciembre. Shanghái–Róterdam subió un 6% hasta $4,244 y Shanghái–Génova subió un 4% hasta $5,793, mientras Shanghái–Los Ángeles cayó un 3% hasta $6,523. La capacidad semanal este-oeste programada para diciembre fue de 1.31 millones de unidades equivalentes a veinte pies, un 30.2% más interanual. [Drewry](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/); [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/)
 - **La navegación en el mar Negro fue atacada de nuevo.** El buque roll-on/roll-off de control turco *Mira* y el portacontenedores *Aurelia* fueron alcanzados por drones durante el fin de semana del 12–13 de diciembre y regresaron a la costa turca por sus propios medios. Los embajadores de la Unión Europea acordaron un vigésimo segundo paquete de sanciones el 11 de diciembre y los ministros de Asuntos Exteriores alcanzaron un acuerdo político el 14 de diciembre, con la adopción formal prevista para más adelante en la semana. [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/); [Council of the European Union](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
 - **La cumbre del G20 se inauguró con la tregua sin resolver.** Los líderes se reunieron en Miami el 14–15 de diciembre. El presidente Donald Trump dijo el 10 de diciembre que Estados Unidos extendería la tregua comercial con China, que expira el 10 de enero de 2027, pero no se había publicado ninguna nueva fecha de finalización ni términos y Pekín no había confirmado públicamente una extensión en la información hasta el 13 de diciembre. Una cena Trump–Xi estaba programada para el 15 de diciembre, y la Casa Blanca declaró que no se esperaba ningún anuncio en particular. [Reuters](https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/)
 
 **Análisis:** El hecho central de política comercial de la semana es la separación entre determinaciones y derechos. México recibió una conclusión sin una propuesta arancelaria; las otras catorce economías tienen tasas propuestas pero ninguna fecha de entrada en vigor; la Unión Europea propuso nuevas facultades de seguridad económica que requieren aprobación legislativa; e India concluyó o se preparó para firmar acuerdos cuya entrada en vigor se espera en 2027. Las decisiones comerciales en diciembre giraron por tanto menos en torno a derechos ya pagaderos que a plazos en enero, cuando convergen comentarios, declaraciones aduaneras, exclusiones y la tregua entre Estados Unidos y China.
 
-**Transporte de mercancías:** Las tarifas de contenedores Asia–Europa y Asia–Mediterráneo subieron mientras las transpacíficas se moderaron; la capacidad programada este-oeste aumentó bruscamente; los puertos del norte de Europa permanecieron congestionados a medida que los servicios de Suez se reintroducían gradualmente; el Baltic Dry Index cayó un 1.5% en la semana hasta 3,247 puntos; las tarifas de carga aérea permanecieron elevadas mientras el crecimiento del volumen se enfrió; y la reducción por la Autoridad del Canal de Panamá del calado máximo Neopanamax a 49 feet permaneció programada para el 27 de diciembre.
+**Transporte de mercancías:** Las tarifas de contenedores Asia–Europa y Asia–Mediterráneo subieron mientras las transpacíficas se moderaron; la capacidad programada este-oeste aumentó bruscamente; los puertos del norte de Europa permanecieron congestionados a medida que los servicios de Suez se reintroducían gradualmente; el Baltic Dry Index cayó un 1.5% en la semana hasta 3,247 puntos; las tarifas de carga aérea permanecieron elevadas mientras el crecimiento del volumen se enfrió; y la reducción por la Autoridad del Canal de Panamá del calado máximo Neopanamax a 49 pies permaneció programada para el 27 de diciembre.
 
 ---
 
@@ -70,14 +70,14 @@ Europa avanzó en dos vías. La Comisión Europea presentó el 9 de diciembre su
 | A10 | Canadá e India concluyeron las negociaciones del CEPA en Ottawa el 12 de dic. | 12 de dic. de 2026 | Quedan la revisión jurídica y la firma; entrada en vigor prevista para mediados de 2027 | [Economic Times](https://s2sorigineconomictimes.timesofindia.co.in/news/economy/foreign-trade/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations/articleshow/136692454.cms) |
 | A11 | *Mira* y *Aurelia*, de control turco, alcanzados en el mar Negro el 12–13 de dic. | 12–13 de dic. de 2026 | Presión renovada por un corredor seguro y revisión de la cobertura por riesgo de guerra | [Splash247](https://splash247.com/black-sea-shipping-takes-another-pounding/) |
 | A12 | Los ministros de Asuntos Exteriores de la UE alcanzaron un acuerdo político sobre un vigésimo segundo paquete de sanciones contra Rusia | 14 de dic. de 2026 | Aún se requieren la adopción formal y la publicación en el Diario Oficial para el efecto jurídico | [Council of the European Union](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/) |
-| A13 | Calado máximo Neopanamax del Canal de Panamá programado para caer de 50ft a 49ft | 27 de dic. de 2026 | Los tránsitos diarios permanecen en 34; los límites de carga se endurecen | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
+| A13 | Calado máximo Neopanamax del Canal de Panamá programado para caer de 50 pies a 49 pies | 27 de dic. de 2026 | Los tránsitos diarios permanecen en 34; los límites de carga se endurecen | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
 | A14 | Los líderes del G20 se reunieron en Miami el 14–15 de dic.; la tregua Estados Unidos–China expira el 10 de ene. | 10 de ene. de 2027 | Extensión declarada por el presidente Trump; términos no publicados | [Reuters](https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/) |
 
 ### A1 — Los ataques en Ormuz continúan hasta el 14 de diciembre
 
 Un petrolero catarí de gas natural licuado se incendió tras ser alcanzado a última hora del 7 de diciembre a unos 17 kilómetros al noreste de Khasab, Omán, según el centro United Kingdom Maritime Trade Operations y el Ministerio de Asuntos Exteriores de Catar. El buque era propiedad de Qatar Gas Transport Company Ltd. El incidente se produjo horas después de que un superpetrolero de crudo también fuera alcanzado y fue el segundo ataque a un petrolero de gas natural licuado en menos de una semana, tras el *Glasgow*, con pabellón de Liberia, el 2 de diciembre. En ese momento se habían reportado siete petroleros atacados desde el 4 de diciembre. [gCaptain](https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/); [gCaptain](https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/)
 
-El *Captain Leon*, con pabellón de las Islas Marshall, fue alcanzado mientras salía del estrecho el 11 de diciembre. El ministro de Transporte Marítimo de India, Sarbananda Sonowal, confirmó el incidente el 12 de diciembre y dijo que los 19 marinos indios estaban a salvo. El buque, construido en 2018, tiene 49,999 toneladas de peso muerto y también había sido alcanzado el 20 de noviembre, según el registro de la Organización Marítima Internacional citado en la información. A primera hora del 14 de diciembre, otro petrolero saliente fue alcanzado por un proyectil no identificado a 11 millas náuticas al noreste de Limah, Omán; se informó de un incendio a bordo, no se reportaron víctimas, y la identidad del buque y cualquier impacto ambiental fueron n/a. [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/)
+El *Captain Leon*, con pabellón de las Islas Marshall, fue alcanzado mientras salía del estrecho el 11 de diciembre. El ministro de Transporte Marítimo de India, Sarbananda Sonowal, confirmó el incidente el 12 de diciembre y dijo que los 19 marinos indios estaban a salvo. El buque, construido en 2018, tiene 49,999 toneladas de peso muerto y también había sido alcanzado el 20 de noviembre, según el registro de la Organización Marítima Internacional citado en la información. A primera hora del 14 de diciembre, otro petrolero saliente fue alcanzado por un proyectil no identificado a 11 millas náuticas al noreste de Limah, Omán; se informó de un incendio a bordo, no se reportaron víctimas, y la identidad del buque y cualquier impacto ambiental fueron n/d. [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/)
 
 **Cifras clave:** El recuento de la Organización Marítima Internacional fue de 154 incidentes confirmados en la región del Golfo hasta el 7 de diciembre, 156 hasta el 10 de diciembre y 157 hasta el 11 de diciembre. Las muertes fueron 26 hasta el 10 de diciembre y 27 hasta el 11 de diciembre. El Joint Maritime Information Center informó de 217 incidentes desde el 1 de marzo con una metodología diferente. Ambas series miden poblaciones distintas y no se combinan en este informe.
 
@@ -170,7 +170,7 @@ Un borrador reportado el 7 de diciembre identificó 835 líneas de productos, ap
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#7c3aed'}}}}%%
 xychart-beta
     title "Dependencia UE, porcentaje"
-    x-axis ["Imanes", "Inversor", "Techo", "Evalúa"]
+    x-axis ["Imanes", "Inversores", "Techo", "Umbral"]
     y-axis "porcentaje" 0 --> 100
     bar [92, 80, 65, 50]
 ```
@@ -235,7 +235,7 @@ El Ministerio de Defensa de Rusia afirmó un ataque contra un buque roll-on/roll
 
 El análisis de Sea-Intelligence reportado alrededor del 8 de diciembre proyectó que alrededor del 80% de la capacidad Asia–Europa se movería vía Suez para finales de enero de 2027, frente a una proyección del 60% seis semanas antes, con la reanudación plena para el final del primer trimestre de 2027. Los servicios Asia–Mediterráneo lideraban, con el 80–90% de la capacidad en dirección norte y el 90–100% en dirección sur vía el canal en el período de finales de enero. Información separada describió alrededor del 80% de los servicios Asia–norte de Europa y el 90% de los circuitos Asia–Mediterráneo vía el canal para el final de diciembre. Las medidas de recuento de servicios y de capacidad difieren y no deberían tratarse como la misma estadística. [Kuehne+Nagel](https://mykn.kuehne-nagel.com/news/article/container-lines-accelerate-red-sea-return-as)
 
-La programación de Gemini Cooperation en la ventana permaneció condicionada a la estabilidad del mar Rojo: AE2 *Mary Maersk* ex Ningbo el 4 de diciembre, AE3 *Alette Maersk* ex Shanghái el 20 de diciembre y AE1 *Damietta Express* ex Shanghái el 14 de enero de 2027. No se encontró ninguna cancelación fechada del 7–14 de diciembre; la confirmación independiente de la salida del 4 de diciembre fue n/a.
+La programación de Gemini Cooperation en la ventana permaneció condicionada a la estabilidad del mar Rojo: AE2 *Mary Maersk* ex Ningbo el 4 de diciembre, AE3 *Alette Maersk* ex Shanghái el 20 de diciembre y AE1 *Damietta Express* ex Shanghái el 14 de enero de 2027. No se encontró ninguna cancelación fechada del 7–14 de diciembre; la confirmación independiente de la salida del 4 de diciembre fue n/d.
 
 El tiempo medio de espera de los buques en la semana del 2–8 de diciembre fue de unos 2.1 días en Róterdam, 1.45 días en Amberes y 1.08 días en Hamburgo. Un incendio en un gasoducto de hidrógeno en Rotterdam Maasvlakte el 6 de diciembre detuvo el acceso por carretera y cerró la N15; las terminales reabrieron posteriormente. [Port Technology](https://www.porttechnology.org/news/incident-reports/fire-rotterdam-port-access/); [Solain](https://www.solain.de/en/blog/suez-rueckkehr-staus-nordeuropa-haefen)
 
@@ -250,25 +250,25 @@ Las tasas se indican como propuestas, en vigor o programadas. Una tasa propuesta
 
 | País / bloque | Medida | Tasa | Fecha de entrada en vigor | Estado | Fuente |
 |---|---|---:|---|---|---|
-| Unión Europea | Sección 301, exceso de capacidad | Hasta 15%, neto de NMF y de la Sección 301 vigente | n/a | Propuesta el 3 dic; comentarios hasta el 5 ene, 2027 | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
-| Japón | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/a | Propuesta; comentarios hasta el 5 ene |  |
-| Corea del Sur | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/a | Propuesta; comentarios hasta el 5 ene |  |
-| Suiza | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/a | Propuesta; comentarios hasta el 5 ene |  |
-| Taiwán | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/a | Propuesta; comentarios hasta el 5 ene |  |
-| Bangladés | Sección 301, exceso de capacidad | Hasta 18%, neto de la Sección 301 vigente | n/a | Propuesta |  |
-| Camboya | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/a | Propuesta |  |
-| Indonesia | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/a | Propuesta |  |
-| Malasia | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/a | Propuesta |  |
-| Tailandia | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/a | Propuesta |  |
-| Singapur | Sección 301, exceso de capacidad | Hasta 20%; 10% con acuerdo | n/a | Propuesta |  |
-| India | Sección 301, exceso de capacidad | Hasta 25%; 17% con acuerdo | n/a | Propuesta |  |
-| Vietnam | Sección 301, exceso de capacidad | Hasta 35%; 20% con acuerdo | n/a | Propuesta; firma programada el 14 dic, tasa de Estados Unidos no indicada el 13 dic | [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/) |
-| China | Sección 301, exceso de capacidad | Hasta 20% en general; 10% Anexo A; Anexo B exento; alternativa hasta 40% | n/a | Propuesta | [Morgan Lewis](https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures) |
-| México | Sección 301, exceso de capacidad | n/a | n/a | Determinación accionable el 11 dic; acción de respuesta por proponer | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
-| Noruega | Sección 301, exceso de capacidad | n/a | n/a | Sin determinación en los comunicados revisados |  |
-| Brasil | Modificación Sección 301, aeronaves terminadas | 10% | n/a | Propuesta; comentarios hasta el 30 dic; audiencia el 14 ene | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
-| Todos los orígenes | Modificación del azúcar relacionada con Brasil | Adicional $0.44/kg caña en bruto; $0.60/kg remolacha en bruto o refinado | n/a | Propuesta sobre base no discriminatoria | [USTR](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Brazil%20301%20Modification%20FRN.pdf) |
-| China y otros | Sección 232, polisilicio y derivados | Adicional 15% en general; 10% Reino Unido; tope total 15% para socios enumerados | 4 dic, 2026 | En vigor; también se aplican precios mínimos de importación | [White House annex](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
+| Unión Europea | Sección 301, exceso de capacidad | Hasta 15%, neto de NMF y de la Sección 301 vigente | n/d | Propuesta el 3 dic; comentarios hasta el 5 ene, 2027 | [JD Supra](https://www.jdsupra.com/legalnews/section-301-overcapacity-tariffs-ustr-6032913/) |
+| Japón | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/d | Propuesta; comentarios hasta el 5 ene |  |
+| Corea del Sur | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/d | Propuesta; comentarios hasta el 5 ene |  |
+| Suiza | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/d | Propuesta; comentarios hasta el 5 ene |  |
+| Taiwán | Sección 301, exceso de capacidad | Hasta 15%, base neta | n/d | Propuesta; comentarios hasta el 5 ene |  |
+| Bangladés | Sección 301, exceso de capacidad | Hasta 18%, neto de la Sección 301 vigente | n/d | Propuesta |  |
+| Camboya | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/d | Propuesta |  |
+| Indonesia | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/d | Propuesta |  |
+| Malasia | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/d | Propuesta |  |
+| Tailandia | Sección 301, exceso de capacidad | Hasta 18%, base neta | n/d | Propuesta |  |
+| Singapur | Sección 301, exceso de capacidad | Hasta 20%; 10% con acuerdo | n/d | Propuesta |  |
+| India | Sección 301, exceso de capacidad | Hasta 25%; 17% con acuerdo | n/d | Propuesta |  |
+| Vietnam | Sección 301, exceso de capacidad | Hasta 35%; 20% con acuerdo | n/d | Propuesta; firma programada el 14 dic, tasa de Estados Unidos no indicada el 13 dic | [Reuters](https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/) |
+| China | Sección 301, exceso de capacidad | Hasta 20% en general; 10% Anexo A; Anexo B exento; alternativa hasta 40% | n/d | Propuesta | [Morgan Lewis](https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures) |
+| México | Sección 301, exceso de capacidad | n/d | n/d | Determinación accionable el 11 dic; acción de respuesta por proponer | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and) |
+| Noruega | Sección 301, exceso de capacidad | n/d | n/d | Sin determinación en los comunicados revisados |  |
+| Brasil | Modificación Sección 301, aeronaves terminadas | 10% | n/d | Propuesta; comentarios hasta el 30 dic; audiencia el 14 ene | [USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable) |
+| Todos los orígenes | Modificación del azúcar relacionada con Brasil | Adicional $0.44/kg caña en bruto; $0.60/kg remolacha en bruto o refinado | n/d | Propuesta sobre base no discriminatoria | [USTR](https://ustr.gov/sites/default/files/files/Press/Releases/2026/Brazil%20301%20Modification%20FRN.pdf) |
+| China y otros | Sección 232, polisilicio y derivados | Adicional 15% en general; 10% Reino Unido; tope total 15% para socios enumerados | 4 dic, 2026 | En vigor; también se aplican precios mínimos de importación | [Anexo de la Casa Blanca](https://www.whitehouse.gov/wp-content/uploads/2026/08/Annex-II.pdf) |
 | Polisilicio | Precio mínimo de importación | $21/kg | 4 dic, 2026 | En vigor |  |
 | Lingotes y obleas | Precio mínimo de importación | $100/kg | 4 dic, 2026 | En vigor |  |
 | Células solares | Precio mínimo de importación | $0.22/W | 4 dic, 2026 | En vigor |  |
@@ -276,16 +276,16 @@ Las tasas se indican como propuestas, en vigor o programadas. Una tasa propuesta
 | Drones de más de 25kg y artículos especificados | Sección 232 | 100% | 3 sep, 2026 | En vigor; solicitudes de relocalización desde el 15 dic | [DroneXL](https://dronexl.co/2026/12/13/commerce-drone-tariff-onshoring-agreements-section-232/) |
 | Drones de hasta 25kg | Sección 232 | 25% | 3 sep, 2026 | En vigor |  |
 | Otros componentes de drones, Anexo III | Sección 232 | 25% | 9 feb, 2027 | Programado |  |
-| Baterías y componentes | Investigación Sección 232 | n/a | n/a | Investigación iniciada el 3 nov; aviso de comentarios programado el 16 dic |  |
+| Baterías y componentes | Investigación Sección 232 | n/d | n/d | Investigación iniciada el 3 nov; aviso de comentarios programado el 16 dic |  |
 | China | Exclusiones Sección 301, 178 productos | Exclusión mantenida | Hasta el 9 ene, 2027, 11:59 p.m. ET | En vigor; vencimiento programado |  |
 | Buques vinculados a China | Tasas portuarias | Suspendidas | Hasta el 9 ene, 2027, 11:59 p.m. ET | Suspensión en vigor |  |
 | China | Derecho adicional sobre bienes de Estados Unidos | 10% en vigor; 24% suspendido | Suspensión hasta el 10 ene, 2027 | Vencimiento de la tregua programado |  |
 | Importaciones de la Unión Europea desde China | Derechos compensatorios definitivos, neumáticos | 23.89–24.01% CVD; combinado con AD 23.94–52.00% | 5 dic, 2026 | En vigor | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602650) |
-| Importaciones de la Unión Europea desde China | Derechos antisubvención, papel térmico ligero | 28.8–70.5% | Dic 2026 | Impuestos por cinco años; número de reglamento n/a | [Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products) |
+| Importaciones de la Unión Europea desde China | Derechos antisubvención, papel térmico ligero | 28.8–70.5% | Dic 2026 | Impuestos por cinco años; número de reglamento n/d | [Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products) |
 | Automóviles híbridos de la Unión Europea | Cuotas provisionales de salvaguardia | Derecho dentro de cuota 10%; importaciones prohibidas al agotarse la cuota | 1 dic, 2026–18 jun, 2027 | En vigor | [Global Trade Alert](https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers) |
 | Híbridos fabricados en China en la UE | Cuota de salvaguardia | 191,780 unidades en tres períodos | 1 dic, 2026–18 jun, 2027 | En vigor |  |
-| Importaciones de la UE de película BOPA desde China y Perú | Investigación antidumping AD770 | n/a | Iniciada el 11 dic, 2026 | Investigación; sin derecho impuesto | [Global Trade Alert](https://globaltradealert.org/state-act/102429-eu-initiation-of-anti-dumping-investigation-on-imports-of-biaxially-oriented-polyamide-film-from-china-and-peru) |
-| Acero recubierto del Reino Unido desde India, Taiwán, Türkiye, Vietnam | Investigación antidumping AD0098 | n/a | Registro desde el 4 dic, 2026 | Investigación; posible derecho retroactivo | [GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam) |
+| Importaciones de la UE de película BOPA desde China y Perú | Investigación antidumping AD770 | n/d | Iniciada el 11 dic, 2026 | Investigación; sin derecho impuesto | [Global Trade Alert](https://globaltradealert.org/state-act/102429-eu-initiation-of-anti-dumping-investigation-on-imports-of-biaxially-oriented-polyamide-film-from-china-and-peru) |
+| Acero recubierto del Reino Unido desde India, Taiwán, Türkiye, Vietnam | Investigación antidumping AD0098 | n/d | Registro desde el 4 dic, 2026 | Investigación; posible derecho retroactivo | [GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam) |
 | Importaciones de Canadá de bienes enumerados de Estados Unidos | Recargos arancelarios de represalia | 15%, 25% o 50% según artículo | Desde el 8 sep, 2026 | En vigor; sin cambios en el período | [Finance Canada](https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html) |
 | Productos de acero de Canadá | Remisión del recargo | Alivio por sector, producto o importador | Orden modificada en vigor el 7 dic, 2026 | En vigor | [GHY](https://www.ghy.com/trade-compliance/steel-goods-surtax-remission-order-amended/) |
 | Cubiertas de caja de camioneta de China a Estados Unidos | Orden de derecho compensatorio C-570-224 | 11.60–142.11%; demás 43.43% | Depósitos desde el 7 dic, 2026 | Orden emitida el 14 dic |  |
@@ -307,8 +307,8 @@ Las tasas se indican como propuestas, en vigor o programadas. Una tasa propuesta
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#1e3a5f'}}}}%%
 xychart-beta
     title "Tasas titulares propuestas Sección 301"
-    x-axis ["UE etc", "SE Asia", "Singapur", "India", "Vietnam", "China"]
-    y-axis "percent" 0 --> 40
+    x-axis ["UE etc", "Asia sudoriental", "Singapur", "India", "Vietnam", "China"]
+    y-axis "porcentaje" 0 --> 40
     bar [15, 18, 20, 25, 35, 20]
 ```
 
@@ -318,8 +318,8 @@ Nota: las tasas titulares propuestas exactas son 15% para la Unión Europea, Jap
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#e76f51'}}}}%%
 xychart-beta
     title "Derechos combinados UE neumáticos, %"
-    x-axis ["Hankook", "Ambas coop", "Linglong", "AD coop", "Yongsheng", "Otros"]
-    y-axis "percent" 0 --> 60
+    x-axis ["Hankook", "Ambas inv.", "Linglong", "Solo AD", "Yongsheng", "Otros"]
+    y-axis "porcentaje" 0 --> 60
     bar [23.94, 28.72, 30.88, 31.10, 48.02, 52.00]
 ```
 
@@ -345,7 +345,7 @@ Se propusieron tasas alternativas para once economías si la participación se j
 xychart-beta
     title "Tasa legal promedio por socio"
     x-axis ["China", "Japón", "Canadá", "UE", "RU", "México"]
-    y-axis "percent" 0 --> 30
+    y-axis "porcentaje" 0 --> 30
     bar [24.3, 12.9, 8.3, 8.2, 7.0, 6.4]
 ```
 
@@ -379,7 +379,7 @@ Los comentarios sobre la propuesta de entradas de bajo valor, que abarca entrada
 
 La regla sobre cuántica y semiconductores añadiría cuatro Números de Clasificación de Control de Exportaciones y revisaría cuatro entradas existentes. El nuevo ECCN 3A004 abarca refrigeración con helio de circuito cerrado con potencia de enfriamiento de al menos 1,500 vatios a 4.5 kelvin. El ECCN 3D008 abarca software de diseño asistido por computadora electrónica para circuitos integrados complementarios de óxido metálico diseñados para funcionar a 4.5 kelvin o por debajo. Los ECCN 3D007 y 3E005 abarcan software y tecnología de suministro de energía por la parte posterior. El ECCN 6A004.a.5.a abarca espejos con recubrimientos dieléctricos y pérdida óptica total inferior a 30 partes por millón. Se informaron una cláusula de salvaguardia y una transición de treinta días para envíos en tránsito bajo pedidos reales.
 
-La regla sobre Siria elimina 15 Code of Federal Regulations 746.9 y 742.9, retira las referencias a Siria de los ECCN 1C350, 1C355 y 1C395, y reduce el umbral de minimis de 10% a 25% según la información revisada. Los requisitos de licencia para computación avanzada permanecen. La Oficina de Industria y Seguridad estimó 520 licencias menos, 258 horas de carga menos al año y $9,804 menos de costo. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
+La regla sobre Siria elimina 15 Code of Federal Regulations 746.9 y 742.9, retira las referencias a Siria de los ECCN 1C350, 1C355 y 1C395, y eleva el umbral de minimis de 10% a 25% según la información revisada. Los requisitos de licencia para computación avanzada permanecen. La Oficina de Industria y Seguridad estimó 520 licencias menos, 258 horas de carga menos al año y $9,804 menos de costo. [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25027.htm)
 
 Un resumen del 13 de diciembre informó una determinación final de la Oficina de Industria y Seguridad, Oficina de Tecnología de la Información y las Comunicaciones y Servicios, fechada el 1 de diciembre, que prohíbe transacciones especificadas que involucran a RETN US LLC y afiliadas, descrita como la segunda prohibición de su tipo. [Peacock Tariff Consulting](https://www.peacocktariffconsulting.com/four-national-security-moves-in-two-weeks-icts-drone-onshoring-the-battery-232-probe-and-the-cfius-hook-in-the-ear/)
 
@@ -413,7 +413,7 @@ El Trade Brief de diciembre del Centro de Comercio Internacional proporcionó un
 xychart-beta
     title "Concentración insumos críticos, %"
     x-axis [">50% uno", ">=90% uno", "Alternativa"]
-    y-axis "percent of cases" 0 --> 100
+    y-axis "porcentaje de casos" 0 --> 100
     bar [60, 10, 89]
 ```
 
@@ -423,25 +423,25 @@ Nota: las cifras exactas son un socio que suministra más de 50% en 60% de los c
 
 El Reglamento de Ejecución (UE) 2026/2650 de la Comisión se adoptó el 3 de diciembre, se publicó el 4 de diciembre y entró en vigor el 5 de diciembre. Impone derechos compensatorios definitivos de 23.89–24.01% sobre ciertos neumáticos neumáticos nuevos de caucho procedentes de China y reduce los derechos antidumping existentes a 0–27.99% para evitar un doble remedio. Las tasas combinadas van de 23.94% a 52.00%. El período de investigación fue el año calendario 2024. El precio promedio de importación china fue €30.30 por neumático en 2024, comparado con €62.40 para productores muestreados de la Unión Europea; el comercio se informó en más de €2.5 mil millones y 93 millones de neumáticos. No se habían impuesto derechos provisionales, por lo que no hay cobro retroactivo desde el período de registro. [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602650)
 
-La Unión Europea también impuso derechos antisubvención de 28.8–70.5% sobre papel térmico ligero procedente de China por cinco años, según información de Reuters del 4 de diciembre. El número de reglamento fue n/a en la información revisada. [Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products)
+La Unión Europea también impuso derechos antisubvención de 28.8–70.5% sobre papel térmico ligero procedente de China por cinco años, según información de Reuters del 4 de diciembre. El número de reglamento fue n/d en la información revisada. [Euronext](https://live.euronext.com/en/financial-news/eu-imposes-anti-subsidy-duties-some-china-tyre-and-paper-products)
 
 La salvaguardia provisional para automóviles híbridos permanece en vigor hasta el 18 de junio de 2027. Las cuotas por país incluyen China 191,780 unidades, Japón 170,889, Türkiye 126,320, el Reino Unido 105,402, Corea del Sur 67,924, México 34,755, Marruecos 23,954 y Estados Unidos 18,482. Un rastreador secundario de TARIC informó calendarios de derechos de 10% escalonados para entrar en vigor el 15 de diciembre; el texto del reglamento no se abrió de forma independiente para ese punto de escalonamiento. [Global Trade Alert](https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers); [Zolltor](https://www.zolltor.ai/en/insights/daily/)
 
 #### Reglamento de deforestación y balanza comercial
 
-El Reglamento de Deforestación de la Unión Europea se aplica desde el 30 de diciembre de 2026 a operadores y comerciantes grandes y medianos, y desde el 30 de junio de 2027 a micro y pequeños operadores. Abarca ganado, cacao, café, palma aceitera, caucho, soja y madera. Los productos deben ser libres de deforestación, producidos legalmente y estar cubiertos por una declaración de diligencia debida o declaración simplificada. Se informaron multas de hasta 4% de la facturación en la Unión Europea. No se encontró ningún cambio fechado del 7 al 14 de diciembre. [Global-e summary](https://docs.global-e.com/eu-deforestation-regulation-eudr)
+El Reglamento de Deforestación de la Unión Europea se aplica desde el 30 de diciembre de 2026 a operadores y comerciantes grandes y medianos, y desde el 30 de junio de 2027 a micro y pequeños operadores. Abarca ganado, cacao, café, palma aceitera, caucho, soja y madera. Los productos deben ser libres de deforestación, producidos legalmente y estar cubiertos por una declaración de diligencia debida o declaración simplificada. Se informaron multas de hasta 4% de la facturación en la Unión Europea. No se encontró ningún cambio fechado del 7 al 14 de diciembre. [Resumen de Global-e](https://docs.global-e.com/eu-deforestation-regulation-eudr)
 
 La última referencia trimestral de Eurostat en el período mostró importaciones de bienes de la Unión Europea desde países fuera de la Unión Europea de €730.0 mil millones y exportaciones de €694.0 mil millones en el tercer trimestre, un déficit de €36.0 mil millones. China suministró €163.0 mil millones, o 22.3% de las importaciones; Estados Unidos suministró €100.9 mil millones, o 13.8%. Las exportaciones de la Unión Europea a Estados Unidos fueron €137.0 mil millones, o 19.7%. [Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261126-1)
 
 #### Sanciones contra Rusia
 
-Los embajadores de la Unión Europea acordaron el vigésimo segundo paquete de sanciones el 11 de diciembre. Los ministros de Relaciones Exteriores alcanzaron un acuerdo político el 14 de diciembre, con adopción formal esperada más adelante en la semana y efecto jurídico tras la publicación en el Diario Oficial. La información revisada describió prohibiciones de transacciones que abarcan unas sesenta bancos e instituciones financieras rusas adicionales, medidas sobre cripto y plataformas de pago, setenta y un buques adicionales de la flota en la sombra, una extensión de treinta y seis meses para sanciones sectoriales y económicas, activación de una prohibición de visados para combatientes y excombatientes rusos, y restricciones a servicios energéticos. El recuento final de buques es n/a hasta que se publique el texto del Diario Oficial. La declaración del Consejo confirmó el acuerdo político e indicó que más de 2,000 personas y entidades habían sido sancionadas desde principios de año. [Council of the European Union](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
+Los embajadores de la Unión Europea acordaron el vigésimo segundo paquete de sanciones el 11 de diciembre. Los ministros de Relaciones Exteriores alcanzaron un acuerdo político el 14 de diciembre, con adopción formal esperada más adelante en la semana y efecto jurídico tras la publicación en el Diario Oficial. La información revisada describió prohibiciones de transacciones que abarcan unas sesenta bancos e instituciones financieras rusas adicionales, medidas sobre cripto y plataformas de pago, setenta y un buques adicionales de la flota en la sombra, una extensión de treinta y seis meses para sanciones sectoriales y económicas, activación de una prohibición de visados para combatientes y excombatientes rusos, y restricciones a servicios energéticos. El recuento final de buques es n/d hasta que se publique el texto del Diario Oficial. La declaración del Consejo confirmó el acuerdo político e indicó que más de 2,000 personas y entidades habían sido sancionadas desde principios de año. [Council of the European Union](https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/)
 
 ### 6.2 Reino Unido
 
-Las Regulations 2026 Customs (Tariff and Miscellaneous Amendments) (No. 8) se adoptaron el 7 de diciembre y se presentaron ante el Parlamento el 8 de diciembre. La versión arancelaria 1.35, fechada el 1 de diciembre, se añadió al documento de referencia de GOV.UK el 8 de diciembre, con entrada en vigor el 1 de enero de 2027. El contenido informado incluye documentos actualizados de uso autorizado, suspensión de derechos, cuotas arancelarias y acuerdos preferenciales; eliminación de Indonesia del Developing Countries Trading Scheme tras su reclasificación como ingreso mediano-alto; reducciones de uso autorizado para acero especializado para construcción de fragatas navales; alineación de códigos arancelarios con calendarios de la Unión Europea bajo el Windsor Framework; y extensión de suspensiones seleccionadas que excluyen origen ruso y bielorruso. [GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020)
+Las Customs (Tariff and Miscellaneous Amendments) (No. 8) Regulations 2026 se adoptaron el 7 de diciembre y se presentaron ante el Parlamento el 8 de diciembre. La versión arancelaria 1.35, fechada el 1 de diciembre, se añadió al documento de referencia de GOV.UK el 8 de diciembre, con entrada en vigor el 1 de enero de 2027. El contenido informado incluye documentos actualizados de uso autorizado, suspensión de derechos, cuotas arancelarias y acuerdos preferenciales; eliminación de Indonesia del Developing Countries Trading Scheme tras su reclasificación como ingreso mediano-alto; reducciones de uso autorizado para acero especializado para construcción de fragatas navales; alineación de códigos arancelarios con calendarios de la Unión Europea bajo el Windsor Framework; y extensión de suspensiones seleccionadas que excluyen origen ruso y bielorruso. [GOV.UK](https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020)
 
-El derecho de nación más favorecida baja de 2.5% a 2% para los códigos 4114101000 y 4114109000, y de 7% a 6% para códigos enumerados que comienzan con 7019, desde el 1 de enero. Una preferencia del Developing Countries Trading Scheme baja de 3.5% a 2.5% para códigos enumerados; la lista completa de códigos fue n/a en el extracto revisado. [UK Trade Tariff](https://trade-tariff.service.gov.uk/news/stories/updates-to-mfn-duty-rates-and-developing-countries-trading-scheme-dcts-tariff-preferences--9-december-2026?country=FR)
+El derecho de nación más favorecida baja de 2.5% a 2% para los códigos 4114101000 y 4114109000, y de 7% a 6% para códigos enumerados que comienzan con 7019, desde el 1 de enero. Una preferencia del Developing Countries Trading Scheme baja de 3.5% a 2.5% para códigos enumerados; la lista completa de códigos fue n/d en el extracto revisado. [UK Trade Tariff](https://trade-tariff.service.gov.uk/news/stories/updates-to-mfn-duty-rates-and-developing-countries-trading-scheme-dcts-tariff-preferences--9-december-2026?country=FR)
 
 La investigación de la Trade Remedies Authority sobre acero recubierto procedente de India, Taiwán, Türkiye y Vietnam requiere registro de importaciones desde el 4 de diciembre bajo cuarenta y nueve códigos de mercancía. No se ha impuesto ningún derecho. Si sigue un remedio definitivo, los derechos pueden ser exigibles por un período de hasta noventa días antes de un remedio provisional. El registro de partes interesadas cierra el 17 de diciembre. [GOV.UK](https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam)
 
@@ -479,7 +479,7 @@ Los datos de navegación ártica publicados alrededor del 13 de diciembre inform
 
 El Consejo General se reunió el 11 y 14 de diciembre en Ginebra. Cuatro informes de facilitadores sobre reforma circularon el 8 de diciembre antes de una reunión informal de jefes de delegación el 9 de diciembre, abarcando asuntos fundacionales, toma de decisiones, igualdad de condiciones y desarrollo. La información del Third World Network describió divisiones profundas, con países en desarrollo presionando por espacio de política, trato especial y diferenciado, mandatos pendientes y restauración de la solución de diferencias en dos niveles. La presidenta del Consejo General, embajadora Clare Kelly, propuso reuniones de reforma desde el 11 de enero de 2027. Argentina presentó un documento de reforma fechado el 10 de diciembre. [World Trade Organization](https://www.wto.org/english/tratop_e/reform_e/reform_e.htm); [Third World Network](https://twn.my/title2/wto.info/2026/ti261211.htm)
 
-El Órgano de Examen de Políticas Comerciales examinó las políticas comerciales de la Unión Europea el 8 y 10 de diciembre. Los hallazgos fueron n/a en la información revisada. No se encontró ninguna nueva publicación del Portal Integrado de Inteligencia Comercial en el período. [Integrated Trade Intelligence Portal](https://www.wto.org/english/res_e/statis_e/itip_e.htm)
+El Órgano de Examen de Políticas Comerciales examinó las políticas comerciales de la Unión Europea el 8 y 10 de diciembre. Los hallazgos fueron n/d en la información revisada. No se encontró ninguna nueva publicación del Portal Integrado de Inteligencia Comercial en el período. [Integrated Trade Intelligence Portal](https://www.wto.org/english/res_e/statis_e/itip_e.htm)
 
 #### Conferencia de las Naciones Unidas sobre Comercio y Desarrollo
 
@@ -635,7 +635,7 @@ Descartes publicó su Global Shipping Report de diciembre el 10 de diciembre. La
 
 Las importaciones de origen chino cayeron un 18.5% intermensual hasta 804,843 unidades, el nivel más bajo desde abril de 2026, poniendo fin a cuatro aumentos mensuales consecutivos y representando el 68.3% del descenso intermensual total de Estados Unidos. Las importaciones de los diez principales países de origen cayeron un 12.2%; la disminución de China, de 182,962 unidades, representó el 76.6% del descenso neto de ese grupo. Nueve de los diez principales puertos de las costas oeste, este y del Golfo registraron volúmenes intermensuales menores, y siete mostraron mejoras en los retrasos de tránsito portuario. Jackson Wood, vicepresidente de regulaciones comerciales, afirmó que el crecimiento acumulado del año pasó del 0.8% en septiembre al 2.3% en octubre y al 2.9% hasta noviembre, y aconsejó a los importadores que planifican principios de 2027 vigilar la seguridad marítima, los cambios de rutas de los transportistas, la exposición de abastecimiento y el tratamiento arancelario. [Descartes](https://www.descartes.com/resources/knowledge-center/descartes-releases-december-global-shipping-report-us-container-imports-post-second-highest-november)
 
-Descartes también anunció la aceptación por la Bolsa de Toronto de una oferta de emisor en el curso normal para recomprar hasta 8,529,825 acciones ordinarias, alrededor del 10% del capital flotante público, del 11 de diciembre de 2026 al 10 de diciembre de 2027. La oferta anterior expiró el 10 de diciembre; se habían recomprado 665,700 acciones por $46.1 millones en los tres primeros trimestres. [Descartes filing summary](https://flashfinanceusa.com/stock/DSGX/8-k-filings/)
+Descartes también anunció la aceptación por la Bolsa de Toronto de una oferta de emisor en el curso normal para recomprar hasta 8,529,825 acciones ordinarias, alrededor del 10% del capital flotante público, del 11 de diciembre de 2026 al 10 de diciembre de 2027. La oferta anterior expiró el 10 de diciembre; se habían recomprado 665,700 acciones por $46.1 millones en los tres primeros trimestres. [Resumen de la presentación de Descartes](https://flashfinanceusa.com/stock/DSGX/8-k-filings/)
 
 TradeInt publicó dos artículos sobre datos comerciales por país el 11 de diciembre. China suministró $39.73 mil millones, o el 27.57%, de las importaciones registradas de Arabia Saudita en 2025, ocupando el primer lugar entre los proveedores. China continental encabezó las importaciones de Pakistán de enero a julio de 2026 con $14.1 mil millones, o el 34.1%. [TradeInt](https://tradeint.com/insights/saudi-arabia-imports-by-country/); [TradeInt Insights](https://tradeint.com/insights/)
 
@@ -648,9 +648,9 @@ TradeInt publicó dos artículos sobre datos comerciales por país el 11 de dici
 
 ### 9.1 Tarifas de contenedores: Europa sube, el transpacífico se modera
 
-El índice compuesto World Container Index de Drewry aumentó un 1% hasta $4,358 por contenedor de 40ft el 10 de diciembre, tras subir un 7% hasta $4,308 el 3 de diciembre y desde $4,032 el 26 de noviembre. Un resumen situó el compuesto un 123% por encima de la semana correspondiente del año anterior. Drewry atribuyó el aumento a las subidas Asia–Europa, la sólida demanda y la persistente congestión portuaria europea. Se anunciaron dos salidas canceladas para la semana siguiente, frente a una en la semana actual. [Drewry](https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update); [Hellenic Shipping News](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/)
+El índice compuesto World Container Index de Drewry aumentó un 1% hasta $4,358 por contenedor de 40 pies el 10 de diciembre, tras subir un 7% hasta $4,308 el 3 de diciembre y desde $4,032 el 26 de noviembre. Un resumen situó el compuesto un 123% por encima de la semana correspondiente del año anterior. Drewry atribuyó el aumento a las subidas Asia–Europa, la sólida demanda y la persistente congestión portuaria europea. Se anunciaron dos salidas canceladas para la semana siguiente, frente a una en la semana actual. [Drewry](https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update); [Hellenic Shipping News](https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/)
 
-| Ruta, por 40ft | 3 dic 2026 | 10 dic 2026 | Cambio semanal | Fuente |
+| Ruta, por 40 pies | 3 dic 2026 | 10 dic 2026 | Cambio semanal | Fuente |
 |---|---:|---:|---:|---|
 | Compuesto WCI | $4,308 | $4,358 | +1% | [Drewry](https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update) |
 | Shanghái–Róterdam | $3,994 | $4,244 | +6% |  |
@@ -665,13 +665,13 @@ El índice compuesto World Container Index de Drewry aumentó un 1% hasta $4,358
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2563eb'}}}}%%
 xychart-beta
-    title "Rutas Drewry, 10 dic, $/40ft"
+    title "Rutas Drewry, 10 dic, $/40 pies"
     x-axis ["Róterdam", "Génova", "Los Ángeles", "Nueva York"]
     y-axis "dólares" 0 --> 8000
     bar [4244, 5793, 6523, 7386]
 ```
 
-Nota: las tarifas exactas con origen en Shanghái el 10 de diciembre fueron Róterdam, $4,244; Génova, $5,793; Los Ángeles, $6,523; y Nueva York, $7,386 por contenedor de 40ft. Fuente: World Container Index de Drewry.
+Nota: las tarifas exactas con origen en Shanghái el 10 de diciembre fueron Róterdam, $4,244; Génova, $5,793; Los Ángeles, $6,523; y Nueva York, $7,386 por contenedor de 40 pies. Fuente: World Container Index de Drewry.
 
 Los promedios semanales de Freightos del 8 de diciembre situaron Asia–Norte de Europa un 16% más alto, en $4,071 por unidad equivalente a cuarenta pies; Asia–Mediterráneo, un 20% más, en $6,663; Asia–costa oeste de Estados Unidos, un 9% menos, en $6,824; y Asia–costa este de Estados Unidos, un 6% menos, en $8,509. Freightos afirmó que las tarifas Asia–Mediterráneo habían subido más de un 50% desde mediados de noviembre, con tarifas diarias por encima de $7,000, mientras que ambas costas estadounidenses se mantenían unos $4,000 por encima de los niveles previos al Año Nuevo Lunar de 2026. La publicación también contenía una cifra de $6,824 en el texto para la ruta mediterránea; aquí se utiliza el dato semanal principal de $6,663 y la discrepancia se registra en lugar de promediarse. [Freightos](https://www.freightos.com/freight-resources/asia-europe-ocean-rates-climbing-while-transpac-cools-december-8-2026-update/)
 
@@ -679,7 +679,7 @@ Los promedios semanales de Freightos del 8 de diciembre situaron Asia–Norte de
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2a9d8f'}}}}%%
 xychart-beta
     title "Tarifas semanales Freightos, $/FEU"
-    x-axis ["N. Europa", "Med.", "Oeste EEU", "Este EEU"]
+    x-axis ["N. Europa", "Med.", "Oeste EE. UU.", "Este EE. UU."]
     y-axis "dólares" 0 --> 10000
     bar [4071, 6663, 6824, 8509]
 ```
@@ -715,13 +715,13 @@ La capacidad semanal media este-oeste programada para diciembre fue de 1.31 mill
 | Asia–costa este de Norteamérica | n/d | +23.1% | 251,504 TEU/semana, +25% |  |
 | Asia–Norte de Europa | 365,002 TEU/semana | +19.5% | +5.5% interanual |  |
 | Asia–Mediterráneo | 272,310 TEU/semana | +39.2% | 269,441 TEU/semana, +34.5% |  |
-| Todo este-oeste | 1.31m TEU/semana | +30.2% | 1.28m TEU/semana, +21.3% | [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/) |
+| Todo este-oeste | 1.31 millones de TEU/semana | +30.2% | 1.28 millones de TEU/semana, +21.3% | [The Loadstar](https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/) |
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#d97706'}}}}%%
 xychart-beta
     title "Crecimiento de capacidad en diciembre, porcentaje"
-    x-axis ["Oeste NA", "Este NA", "N. Europa", "Med."]
+    x-axis ["Oeste Norteamérica", "Este Norteamérica", "N. Europa", "Med."]
     y-axis "porcentaje interanual" 0 --> 50
     bar [40.0, 23.1, 19.5, 39.2]
 ```
@@ -734,7 +734,7 @@ Drewry afirmó que la capacidad ofrecida aumentó un 9.6% en lo que va de año h
 
 ### 9.3 Granel seco
 
-El Baltic Dry Index cayó 26 puntos, o un 0.8%, hasta 3,247 el 11 de diciembre, su nivel más bajo desde el 3 de diciembre, y cayó un 1.5% en la semana desde 3,298. Capesize cayó a 5,072; Panamax, a 2,473; Supramax aumentó a 1,950, su nivel más alto desde el 29 de julio de 2022; y Handysize se situó en 1,163. Los ingresos diarios medios de Capesize fueron de unos $42,500. [Baltic Exchange weekly report](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026); [Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
+El Baltic Dry Index cayó 26 puntos, o un 0.8%, hasta 3,247 el 11 de diciembre, su nivel más bajo desde el 3 de diciembre, y cayó un 1.5% en la semana desde 3,298. Capesize cayó a 5,072; Panamax, a 2,473; Supramax aumentó a 1,950, su nivel más alto desde el 29 de julio de 2022; y Handysize se situó en 1,163. Los ingresos diarios medios de Capesize fueron de unos $42,500. [Informe semanal de Baltic Exchange](https://www.thedcn.com.au/news/baltic-exchange-weekly-report-11-december-2026); [Hellenic Shipping News](https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/)
 
 ### 9.4 Petroleros y gas
 
@@ -761,7 +761,7 @@ Los índices aéreos de Freightos del 8 de diciembre situaron China y el Lejano 
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#2563eb'}}}}%%
 xychart-beta
     title "Tarifas de carga aérea, $/kg"
-    x-axis ["China-NA", "China-Eur", "Eur-NA"]
+    x-axis ["China-Norteamérica", "China-Eur", "Eur-Norteamérica"]
     y-axis "dólares por kilogramo" 0 --> 12
     bar [10.33, 4.59, 3.88]
 ```
@@ -786,7 +786,7 @@ São Paulo Guarulhos detuvo la carga seca internacional de importación del 7 al
 | London Gateway | 4 días de espera media | Resumen de Flexport, 11 dic | [Hylios](https://www.hylios.com/intelligence/north-europe-port-congestion-extends-through-january-2027) |
 | Felixstowe | 5.6 días de retraso de llegada | Resumen de Flexport, 11 dic |  |
 | Le Havre | 5 días; huelgas de remolcadores | Inter-Sped, 11 dic | [Inter-Sped](https://inter-sped.net/inter-sped-freight-logistics-brief-11-december-2026/) |
-| Canal de Panamá | Calado de 50ft a 49ft | Desde el 27 dic | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
+| Canal de Panamá | Calado de 50 pies a 49 pies | Desde el 27 dic | [Panama Canal Authority](https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/) |
 | Ormuz | Unos 35 tránsitos facilitados/día | 6–9 dic, JMIC | [Splash247](https://splash247.com/no-respite-for-tankers-in-hormuz/) |
 | Al este de Ormuz | Unos 161 buques estacionarios | 10 dic, JMIC |  |
 
