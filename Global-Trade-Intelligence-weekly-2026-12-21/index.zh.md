@@ -29,6 +29,7 @@ draft: false
 ---
 
 <span id="1-executive-summary"></span>
+
 ## 1. 执行摘要
 
 本周，针对商船的袭击在三个海域扩大，而贸易外交则产生了已签署或实质性达成的协议，其关税效应大多将在2027年显现。在霍尔木兹海峡及周边地区，海事安全消息人士报告称，截至12月17日的24小时内至少有八艘油轮被击中，这是自2月战争开始以来单日数量最多的一次；12月20日至21日，巴士拉附近和海峡内又报告了进一步袭击。
@@ -74,6 +75,7 @@ xychart-beta
 ---
 
 <span id="2-alerts"></span>
+
 ## 2. 警报
 
 | # | 警报 | 生效 | 影响 | 来源 |
@@ -122,7 +124,7 @@ xychart-beta
 
 悬挂塞浦路斯旗、前往罗马尼亚加拉茨的集装箱船*Queen B II*号几分钟后被击中，未报告火灾或受伤。*Oris Sofi*号被击中位置存在争议，海军当局说法称苏利纳以南约六海里，另一说法称13海里。[Crew Board](https://crew-board.net/news/black-sea-fire-hits-the-tanker-oris-sofi-off-sulina-13-crew-are-safe-and-rescuer); [Pentagon Defence](https://pentagondefence.com/sulina-ship-strikes-what-romania-has-confirmed/)
 
-罗马尼亚总统尼库绍尔·达恩12月19日表示，无人机是俄罗斯的， 引用飞行路径称从克里米亚半岛发射。俄罗斯否认以商船或乌克兰邻国为目标。罗马尼亚12月18日紧急出动六架战斗机，一架罗马尼亚F-16于12月19日在黑海上空击落一架无人机。包括英国、法国和德国在内的八国外长12月18日呼吁立即停火，停止针对运载粮食出口的黑海海上交通的行动。[Triple Frontiers](https://www.triplefrontiers.com/world/romania-russian-drones-ships-sulina/); [Glasgow Report](https://glasgowreport.co.uk/2026/12/black-sea-drone-attacks-romania-russia/)
+罗马尼亚总统尼库绍尔·达恩12月19日表示，无人机是俄罗斯的，引用飞行路径称从克里米亚半岛发射。俄罗斯否认以商船或乌克兰邻国为目标。罗马尼亚12月18日紧急出动六架战斗机，一架罗马尼亚F-16于12月19日在黑海上空击落一架无人机。包括英国、法国和德国在内的八国外长12月18日呼吁立即停火，停止针对运载粮食出口的黑海海上交通的行动。[Triple Frontiers](https://www.triplefrontiers.com/world/romania-russian-drones-ships-sulina/); [Glasgow Report](https://glasgowreport.co.uk/2026/12/black-sea-drone-attacks-romania-russia/)
 
 **分析：** 苏利纳袭击的重要性超出三艘船本身，因为多瑙河港口伊兹梅尔和雷尼是乌克兰出口的剩余后备，而敖德萨地区港口的粮食运输已基本停止。袭击模式延伸到罗马尼亚水域，引发了走廊本身的保险和护航问题，而不仅仅是单个货物。
 
@@ -155,6 +157,7 @@ xychart-beta
 ---
 
 <span id="3-top-stories--deep-dives"></span>
+
 ## 3. 头条新闻——深度分析
 
 ### 3.1 霍尔木兹升级：袭击到达巴士拉和富查伊拉
@@ -210,7 +213,7 @@ xychart-beta
 
 ### 3.3 G20迈阿密与美中休战
 
-领导人12月14日至15日在迈阿密特朗普国家多拉尔会晤。美国贸易代表表示，G20通过《多拉尔宣言》，承诺成员消除强迫劳动并采取进口禁令，并谴责将粮食武器化。同一发布称，特朗普总统已与越南和印度达成覆盖15亿消费者的贸易协议。越南协议12月14日与苏林的联合声明中签署，规定越南在最终确定后取消对几乎所有美国工业和农业出口的关税，接受美国车辆安全和排放标准，并在知识产权、逃避关税和出口管制方面合作。
+领导人12月14日至15日在迈阿密特朗普国家多拉尔度假村会晤。美国贸易代表表示，G20通过《多拉尔宣言》，承诺成员消除强迫劳动并采取进口禁令，并谴责将粮食武器化。同一发布称，特朗普总统已与越南和印度达成覆盖15亿消费者的贸易协议。越南协议12月14日与苏林的联合声明中签署，规定越南在最终确定后取消对几乎所有美国工业和农业出口的关税，接受美国车辆安全和排放标准，并在知识产权、逃避关税和出口管制方面合作。
 
 同时宣布近200亿美元商业和国防协议。审查的情况说明书或联合声明未具体说明美国对越南商品的关税。[USTR](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit); [White House](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/)
 
@@ -239,7 +242,6 @@ xychart-beta
 
 **分析：** 迈阿密产生了宣言、联合声明和信号，但决定1月应付关税的文件仍未公布。休战延长已由双方表示却无日期；与越南、印度和哥伦比亚的协议已宣布却无美国税率；这些协议旨在缓和的301条款提案按自身时间表进入意见和听证阶段。因此进口商面临1月多个期限在五天内接连到来，每个期限由一份尚未以公布形式存在的文件管辖。
 
-
 ### 3.4 黑海和红海：走廊风险、制裁回应
 
 俄罗斯国防部12月13日表示，其部队袭击了敖德萨附近三艘货船，12月14日表示敖德萨西南另外四艘货船和一艘随行拖船被袭击。12月14日说法未提供船只身份、旗帜、损坏或船员细节，12月13日说法在报道中无法独立核实。俄罗斯此前声称自11月以来82艘船被击中；该数字是俄罗斯说法，并非已确认统计。
@@ -252,7 +254,7 @@ xychart-beta
 
 12月15日G20《多拉尔宣言》呼吁黑海自由、安全和可预测航行。克里姆林宫12月16日表示该措辞不带具体协议，基辅同日报告与土耳其就粮食安全通行单独谈判。罗马尼亚以无人机干扰器、水下探测和炮座加强康斯坦察港军事保护。[UASL](https://uasl.co/2026/12/18/the-black-sea-made-it-into-the-g20-declaration-ukraine-didn-t/); [CargoCompass](https://www.cargocompass.eu/news/topic/ports/)
 
-红海方面，悬挂多米尼加旗的成品油轮*Lilac*号12月16日在吉布提东北约33海里被不明射弹击中。最初报告沉没；英国海上贸易行动中心后来澄清船只仍漂浮并起火，向吉布提海岸漂移。19人被一艘路过帆船救起，两人受伤。
+红海方面，悬挂多米尼加旗的成品油轮*Lilac*号12月16日在吉布提东北约33海里被不明射弹击中。最初报告沉没；英国海上贸易行动组织后来澄清船只仍漂浮并起火，向吉布提海岸漂移。19人被一艘路过帆船救起，两人受伤。
 
 失踪人数冲突：英国和印度说法为四人，船上23名船员；吉布提总统府说法为七人，船上26人包括三名安保人员。该船已在吉布提卸下石油货物，正前往富查伊拉。未确认责任声称。[Safety4Sea](https://safety4sea.com/djibouti-provides-updates-on-tanker-attack-as-search-for-missing-seafarers-continues/); [Partner-Ship](https://www.partner-ship.org/major-casualties/2026-12-16-lilac-djibouti)
 
@@ -270,7 +272,7 @@ xychart-beta
 
 服务业顺差160.9亿美元，因此总体逆差335.4亿美元。电子产品出口增长45.23%至69.8亿美元，石油产品增长59.52%至58.7亿美元，而工程产品下降4.31%。[Hindu BusinessLine](https://www.thehindubusinessline.com/economy/goods-trade-deficit-hits-record-high-in-nov-as-crude-gold-imports-surge/article71814135.ece); [ICIS](https://www.icis.com/explore/resources/news/2026/12/15/11245733/indias-trade-deficit-widens-to-49-6bn-in-november-as-imports-surge-46/)
 
-韩国报告相反极端。12月1日至20日出口同比增长83.5%至788.58亿美元，为该期间纪录，进口增长27.8%至500.98亿美元，顺差287.60亿美元。半导体393.79亿美元，增长237.3%，占全部出口49.8%，亦为纪录。截至12月20日累计出口达11,306.71亿美元，增长65.6%，11月19日首次一年突破1万亿美元。计算机外设增长382.2%，石油产品36.1%，乘用车7.6%。[Seoul Economic Daily](https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498); [Edge Consultancy](https://edgeconsultancykw.com/south-korea-exports-december-1-20-2026-record-semiconductors/)
+韩国报告相反极端。12月1日至20日出口同比增长83.5%至788.58亿美元，为该期间纪录，进口增长27.8%至500.98亿美元，顺差287.60亿美元。半导体392.79亿美元，增长237.3%，占全部出口49.8%，亦为纪录。截至12月20日累计出口达11,306.71亿美元，增长65.6%，11月19日首次一年突破1万亿美元。计算机外设增长382.2%，石油产品36.1%，乘用车7.6%。[Seoul Economic Daily](https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498); [Edge Consultancy](https://edgeconsultancykw.com/south-korea-exports-december-1-20-2026-record-semiconductors/)
 
 欧洲和日本因能源进口转入逆差。Eurostat报告欧盟10月商品逆差234亿欧元，而一年前顺差103亿欧元，欧盟外进口增长25.4%至2737亿欧元，出口增长9.5%至2503亿欧元。欧元区逆差183亿欧元。1月至10月欧盟逆差达1077亿欧元。日本11月初步数字显示逆差1.22万亿日元，连续第七个月逆差，出口增长11.5%至10.83万亿日元，进口增长27.5%至12.05万亿日元。[Eurostat](https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/6-16122026-ap); [Japan Customs](https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.html)
 
@@ -295,19 +297,9 @@ xychart-beta
 
 **分析：** 创纪录价值并非创纪录数量。在构成可见之处，同两项驱动账目两边：能源进口扩大印度、欧洲和日本逆差，而半导体价格抬高韩国和中国出口。这种形态的贸易扩张易受任一价格逆转影响，并同时美化关税收入和出口目标。1月期限将在描述价格多于数量的数据背景下谈判。
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#1e3a5f'}}}}%%
-xychart-beta
-    title "12月17日WCI航线，美元/40英尺"
-    x-axis ["综合", "鹿特丹", "热那亚", "洛杉矶", "纽约"]
-    y-axis "美元/40英尺" 0 --> 8000
-    bar [4609, 4869, 6670, 6316, 7660]
-```
-
-注：确切数字为Drewry综合世界集装箱指数每40英尺集装箱4,609美元，上海—鹿特丹4,869美元，上海—热那亚6,670美元，上海—洛杉矶6,316美元，上海—纽约7,660美元，评估于2026年12月17日。来源：Drewry世界集装箱指数每周更新。
-
 ---
 <span id="4-tariff-tracker"></span>
+
 ## 4. 关税追踪
 
 税率按拟议、生效、已安排或威胁陈述。拟议税率不是应付关税，没有正式文件的威胁税率不是已安排关税。当措施扣除最惠国关税或现有301条款关税时，说明该基础，因为标题税率在各经济体间不可直接比较。审查信息涵盖2026年12月14日至21日，较早措施在未来几周日期改变其状态时纳入。
@@ -339,7 +331,7 @@ xychart-beta
 | 加拿大 | 美国对汽车、卡车、汽车零部件和钢铁关税 | 汽车25%生效；威胁50% | 威胁2027年1月1日 | 审查信息中未发现正式确立加税的行政文件；谈判继续 | [Hindu BusinessLine](https://www.thehindubusinessline.com/news/world/trumps-50-tariff-threat-on-hangs-over-canada-auto-sector-as-deadline-nears/article71837441.ece) |
 | 加拿大 | 熔炼浇注附加税，俄罗斯钢铁和铝 | 25% | 2026年12月17日 | 生效；扩大自2025年7月31日起中国熔炼浇注附加税 |  |
 | 加拿大 | 离岸钢铁关税配额，八类 | 数量减少；配额外50%附加税继续 | 2026年12月30日 | 12月14日发布修订通知，季度至2027年3月29日 | [Peacock Tariff Consulting](https://www.peacocktariffconsulting.com/steel-quota-cut/) |
-| 加拿大 | 中国附加税，列名钢铁和铝 | 25% | 自2024年10月22日起 | 生效，未述结束日期；大多数减免 2026年12月31日结束，宣布延长至2028年底待公报公布 |  |
+| 加拿大 | 中国附加税，列名钢铁和铝 | 25% | 自2024年10月22日起 | 生效，未述结束日期；大多数减免2026年12月31日结束，宣布延长至2028年底待公报公布 |  |
 | 欧盟从中国进口 | 最终反倾销关税，硅锰焊丝 | 75.2–102.4% | 2026年12月18日 | 生效五年；第2026/2750号条例 | [European Commission](https://policy.trade.ec.europa.eu/news/commission-acts-against-imports-silico-manganese-welding-wire-china-2026-12-17_en) |
 | 欧盟从中国进口 | 最终反倾销关税，赖氨酸，吸收再调查后 | 72.8–78.7%，从47.7–58.2%提高 | 2026年12月19日 | 生效；实施条例(EU) 2026/2809；不追溯 |  |
 | 欧盟 | 钢铁关税配额 | 按原产地和类别重新分配；背景措施配额外关税50% | 2027年1月1日 | 实施条例(EU) 2026/2819于12月18日公布；审查信息中数量n/a |  |
@@ -392,6 +384,7 @@ xychart-beta
 **关键数据：** 据审查报道引用的加拿大财政部数字，超过90%加拿大制造车辆和60%零部件出口到美国。加拿大对美国车辆适用25%反制关税，减免配额运行至2027年4月8日。
 
 <span id="5-us-policy-deep-dive"></span>
+
 ## 5. 美国政策深度分析
 
 ### 5.1 G20协议：越南、印度和哥伦比亚
@@ -469,7 +462,7 @@ xychart-beta
 
 美国全国海关经纪人和货运代理协会12月11日在国际贸易法院起诉。70多家贸易协会寻求延迟至2027年7月31日。审查信息中尚未宣布延迟。规则基础行政命令还要求提高最低保证金并限制外国进口商连续保证金，这些不属于本规则。
 
-海关还修改对台湾捷安特制造的暂扣放行令，自12月16日起生效，自行车、零部件和配件若其他方面合规可入境。2025年9月24日原命令引用五项国际劳工组织强迫劳动指标。审查信息中本周未发现新暂扣放行令。海关关于强迫劳动执法已确保超过1.12亿美元偿还扣留工资和招聘费的声明针对整体执法措辞；将该金额归于捷安特 在审查信息中冲突，此处不作归属。[CBP](https://www.cbp.gov/newsroom/national-media-release/cbp-modifies-withhold-release-order-giant-manufacturing-co-ltd)
+海关还修改对台湾捷安特制造的暂扣放行令，自12月16日起生效，自行车、零部件和配件若其他方面合规可入境。2025年9月24日原命令引用五项国际劳工组织强迫劳动指标。审查信息中本周未发现新暂扣放行令。海关关于强迫劳动执法已确保超过1.12亿美元偿还扣留工资和招聘费的声明针对整体执法措辞；将该金额归于捷安特在审查信息中冲突，此处不作归属。[CBP](https://www.cbp.gov/newsroom/national-media-release/cbp-modifies-withhold-release-order-giant-manufacturing-co-ltd)
 
 ### 5.6 反倾销和反补贴关税：12月18日批次
 
@@ -483,7 +476,7 @@ xychart-beta
 | 耐腐蚀钢，韩国，在泰国完成 | 初步规避裁定 | 肯定；韩国基材在泰国完成 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25746.htm) |
 | 活性炭，中国 | 最终行政审查，2024–25 | 审查信息中n/a；13家单独税率合格出口商 | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25918.htm) |
 
-钢制货架审查涵盖2024年9月1日至2025年8月31日。中国全国税率适用于41家公司，一家具名出口商未获单独税率，六项审查撤销。除非延长，最终结果120天内到期，核实和案件简报在最后核实报告后七天。规避裁定涵盖使用韩国冷轧基材在泰国完成的耐腐蚀钢，规避韩国产品命令；由非韩国基材制造产品排除。
+钢制货架审查涵盖2024年9月1日至2025年8月31日。中国全国税率适用于41家公司，一家具名出口商未获单独税率，六项审查撤销。除非延长，最终结果应在120天内作出，核实和案件简报在最后核实报告后七天。规避裁定涵盖使用韩国冷轧基材在泰国完成的耐腐蚀钢，规避韩国产品命令；由非韩国基材制造产品排除。
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#d97706'}}}}%%
@@ -503,6 +496,7 @@ xychart-beta
 12月17日，世界贸易组织争端解决机构应巴西第二次请求设立专家组DS646，审查两项美国301条款行动：2026年7月22日起入境生效25%巴西特定关税和2026年7月24日起12.5%强迫劳动关税，可累计适用。美国11月24日阻止第一次请求。审查信息中第三方数量冲突，一种说法19个成员，其他约45个，数量n/a。设立专家组不暂停关税。下次争端解决机构会议2027年1月26日。[WTO](https://www.wto.org/english/news_e/archive_e/dis_arc_e.htm); [Poland Insight](https://polandinsight.com/brazil-us-tariffs-wto-95282/)
 
 <span id="6-world-policy-by-region"></span>
+
 ## 6. 按地区划分的世界政策
 
 ### 6.1 欧盟
@@ -619,6 +613,7 @@ Descartes于2026年12月10日发布12月全球航运报告。11月美国集装�
 
 **分析：** 12月产生协议签署和裁定速度快于实施文件。因此未来五周约束日程既是程序性也是实质性：1月1日上调和碳边境开始，1月5日意见和记录进口商生效，1月9日豁免，1月10日休战到期，1月25日听证会。已签署、拟议或威胁税率应在合同中分开携带，直到每项由具日期文件生效。
 <span id="7-enforcement-actions"></span>
+
 ## 7. 执法行动
 
 | 日期 | 机构 | 行动 | 细节 | 来源 |
@@ -706,6 +701,7 @@ xychart-beta
 ---
 
 <span id="8-data-releases"></span>
+
 ## 8. 数据发布
 
 | 发布日期 | 经济体 | 期间 | 标题结果 | 来源 |
@@ -756,11 +752,11 @@ xychart-beta
 
 ### 8.5 美国
 
-最新美国发布仍是12月8日公布10月数据，在覆盖窗口之前；11月数据2027年1月7日到期。商品和服务逆差扩大157亿美元或15.0%至1203亿美元。出口增长2.8%至3314亿美元，进口增长5.8%至4516亿美元。商品逆差1503亿美元，服务顺差300亿美元。年至今逆差比一年前窄103亿美元或1.3%，出口增长11.6%，进口增长8.8%。[BEA](https://bea.gov/news/2026/us-international-trade-goods-and-services-october-2026)
+最新美国发布仍是12月8日公布10月数据，在覆盖窗口之前；11月数据将于2027年1月7日发布。商品和服务逆差扩大157亿美元或15.0%至1203亿美元。出口增长2.8%至3314亿美元，进口增长5.8%至4516亿美元。商品逆差1503亿美元，服务顺差300亿美元。年至今逆差比一年前窄103亿美元或1.3%，出口增长11.6%，进口增长8.8%。[BEA](https://bea.gov/news/2026/us-international-trade-goods-and-services-october-2026)
 
 ### 8.6 中国
 
-中国11月数据12月8日发布，美元出口同比增长30.2%至4297亿美元，进口增长41.8%至约3122亿美元，为2021年5月以来最快进口增长。11月顺差1175.4亿美元，1月至11月顺差创纪录1.16万亿美元，而2025全年纪录1.19万亿美元。1月至11月商品贸易49.8万亿元，增长20.8%，机电产品占出口60%以上。12月和全年海关数据1月到期。[Gov.cn](https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html)
+中国11月数据12月8日发布，美元出口同比增长30.2%至4297亿美元，进口增长41.8%至约3122亿美元，为2021年5月以来最快进口增长。11月顺差1175.4亿美元，1月至11月顺差创纪录1.16万亿美元，而2025全年纪录1.19万亿美元。1月至11月商品贸易49.8万亿元，增长20.8%，机电产品占出口60%以上。12月和全年海关数据将于1月发布。[Gov.cn](https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html)
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#e76f51'}}}}%%
@@ -801,6 +797,7 @@ xychart-beta
 ---
 
 <span id="9-freight-market"></span>
+
 ## 9. 货运市场
 
 ### 9.1 集装箱运价：Drewry WCI、FBX和SCFI
@@ -854,7 +851,7 @@ Container News报道Sea-Intelligence数字，部署东西运力12月达每周131
 
 集装箱服务重返苏伊士运河本周继续。12月初报道Sea-Intelligence预测到2027年1月底约80%亚洲—欧洲集装箱运力经苏伊士，高于六周前预测60%，第一季度末完全恢复。集装箱船苏伊士过境11月环比增长18.4%至366艘。苏伊士运河管理局报告11月1,550次过境和7.8亿美元收入，同比增长105%。Xeneta将12月1日红海每周运力定为危机前2023年8月水平74%，Drewry统计截至12月6日当周68艘集装箱船苏伊士过境，同比增长162%。[Kuehne+Nagel](https://mykn.kuehne-nagel.com/news/article/container-lines-accelerate-red-sea-return-as)
 
-Gemini合作分阶段回归安排AE3服务12月20日从上海，AE1 2027年1月14日从上海；这些是首装港日期，审查信息中12月20日AE3出发和航线未独立确认，因此航行记录为已安排。欧洲港口到港集中报道北欧到港正常131%，鹿特丹145%，安特卫普-布鲁日151%，全球班期可靠性10月46.6%，亚洲—欧洲准时表现第48周报道6%。成品油轮*Lilac*号12月16日在吉布提东北被击中，提醒即使集装箱运力回归，红海安全立场仍未稳定。[The Loadstar](https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/); [Safety4Sea](https://safety4sea.com/djibouti-provides-updates-on-tanker-attack-as-search-for-missing-seafarers-continues/)
+Gemini联盟分阶段回归安排AE3服务12月20日从上海，AE1 2027年1月14日从上海；这些是首装港日期，审查信息中12月20日AE3出发和航线未独立确认，因此航行记录为已安排。欧洲港口到港集中报道北欧到港正常131%，鹿特丹145%，安特卫普-布鲁日151%，全球班期可靠性10月46.6%，亚洲—欧洲准时表现第48周报道6%。成品油轮*Lilac*号12月16日在吉布提东北被击中，提醒即使集装箱运力回归，红海安全立场仍未稳定。[The Loadstar](https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/); [Safety4Sea](https://safety4sea.com/djibouti-provides-updates-on-tanker-attack-as-search-for-missing-seafarers-continues/)
 
 ### 9.4 巴拿马运河吃水
 
@@ -862,7 +859,7 @@ Gemini合作分阶段回归安排AE3服务12月20日从上海，AE1 2027年1月1
 
 ### 9.5 港口拥堵和罢工
 
-Linerlytica 12月6日数据，全球约356万TEU船舶运力（约占船队10.2%）等待泊位。上海和宁波合计约125万TEU等待运力，香港锚泊船一周从17艘增至43艘，科伦坡等待运力翻倍至约92,000 TEU。12月15日报道欧洲等待时间鹿特丹1.7天、安特卫普1.8天、拉斯佩齐亚3.6天、巴伦西亚2.4天，拖船罢工影响福斯港和勒阿弗尔。船舶伦敦门户等待约四天，费利克斯托平均晚到5.6天；CMA CGM从SAFRAN服务移除南安普敦，Maersk NEOSAMBA绕过南安普敦至4月1日。
+Linerlytica 12月6日数据，全球约356万TEU船舶运力（约占船队10.2%）等待泊位。上海和宁波合计约125万TEU等待运力，香港锚泊船一周从17艘增至43艘，科伦坡等待运力翻倍至约92,000 TEU。12月15日报道欧洲等待时间鹿特丹1.7天、安特卫普1.8天、拉斯佩齐亚3.6天、巴伦西亚2.4天，拖船罢工影响福斯港和勒阿弗尔。船舶在伦敦门户港（London Gateway）等待约四天，费利克斯托平均晚到5.6天；CMA CGM从SAFRAN服务移除南安普敦，Maersk NEOSAMBA绕过南安普敦至4月1日。
 
 Transnet 12月17日解除所有南非集装箱码头不可抗力，恶意软件事件后宣布十一天，仍20艘船锚泊。24小时码头工人罢工12月18日停止塞浦路斯利马索尔、拉纳卡和瓦西利科货物装卸；审查报道延迟船舶和集装箱n/a。希腊海员宣布12月21日至22日48小时全国罢工。洛杉矶和长滩截至12月11日约30%铁路等待集装箱在码头九天或以上，约250名港口安保工人四年协议避免罢工。加拿大CN铁路合同12月31日到期，谈判继续。[Splash247](https://splash247.com/greek-seafarers-call-nationwide-pre-christmas-strike/)
 
@@ -913,6 +910,7 @@ xychart-beta
 ---
 
 <span id="10-policy-timelines"></span>
+
 ## 10. 政策时间线
 
 ```mermaid
@@ -966,6 +964,7 @@ timeline
 ---
 
 <span id="11-upcoming-deadlines--events-next-90-days"></span>
+
 ## 11. 即将到来的期限与活动（未来90天）
 
 | 日期 | 事件 | 细节 | 来源 |
@@ -1018,8 +1017,8 @@ timeline
 
 ---
 
-
 <span id="12-sources--methodology"></span>
+
 ## 12. 来源与方法
 
 覆盖窗口：2026年12月14日至21日。审查信息涵盖FreightWaves、The Loadstar、Journal of Commerce、Splash247、gCaptain、Hellenic Shipping News、Lloyd's List、Container News、Supply Chain Dive、Logistics Management、Air Cargo News、Port Technology和TradeInt贸易新闻与分析；美国政策来源包括白宫、海关与边境保护局、美国贸易代表办公室、《联邦公报》、国际贸易管理局、美国国际贸易委员会、工业与安全局、JD Supra和International Trade Today；世界政府来源包括欧洲委员会和理事会、GOV.UK、加拿大边境服务局和加拿大财政部，以及中国商务部；多边来源包括世界贸易组织及其综合贸易情报门户、贸发会议、国际贸易中心和世界海关组织；数据来源包括USITC DataWeb、USA Trade Online、联合国Comtrade、世界银行WITS、Eurostat、世界银行和国际货币基金组织；Tax Foundation、Yale Budget Lab和International Trade Intelligence研究；货运来源包括Drewry、波罗的海交易所和Freightos；以及Descartes和TradeInt供应商新闻。

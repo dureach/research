@@ -1,7 +1,7 @@
 ---
 title: Global Trade Intelligence Report — Week of December 14–21, 2026
 meta_title: ''
-description: Tanker attacks widened across Hormuz, the Red Sea and the Black Sea as India signed the EU free trade agreement and substantially concluded deals with the United States and Canada, the EU adopted its 22nd Russia sanctions package, and Asia-Europe container rates rose for a third week.
+description: Tanker attacks widened across Hormuz, the Red Sea and the Black Sea as India signed the EU free trade agreement and substantially concluded a deal with the United States and concluded negotiations with Canada, the EU adopted its 22nd Russia sanctions package, and Asia-Europe container rates rose for a third week.
 draft: false
 ---
 
@@ -23,7 +23,7 @@ Weekly briefing. Coverage window: December 14-21, 2026. Compiled from approximat
 8. [Data releases](#8-data-releases)
 9. [Freight market](#9-freight-market)
 10. [Policy timelines](#10-policy-timelines)
-11. [Upcoming deadlines & events (next 90 days)](#11-upcoming-deadlines--events-next-90-days)
+11. [Upcoming deadlines & events](#11-upcoming-deadlines--events-next-90-days)
 12. [Sources & methodology](#12-sources--methodology)
 
 ---
@@ -91,7 +91,7 @@ Note: exact figures are Brent settlements of $84.77 on December 11, $86.18 on De
 | A13 | Section 301 excess-capacity comments due Jan 5, hearing from Jan 25; Mexico determined actionable, Norway pending | Jan 5 and Jan 25, 2027 | Proposed rates only; no effective date or customs guidance published | [JD Supra](https://www.jdsupra.com/legalnews/ustr-proposes-excess-manufacturing-8507676/) |
 | A14 | WTO panel established on US Section 301 duties on Brazil, 25% plus 12.5% | Dec 17, 2026 | Duties remain in force during proceedings | [WTO](https://www.wto.org/english/news_e/archive_e/dis_arc_e.htm) |
 | A15 | Panama Canal Neopanamax draft cut 50ft to 49ft; long-term slots Jan–Apr 2027 reported sold out | Dec 27, 2026 | Daily slots unchanged at 34; loading limits tighten | [Forwarder News](https://www.forwardernews.com/trackers/panama-canal) |
-| A16 | US antidumping batch Dec 18: steel racks from China, plates from Japan, methionine from Spain, polymers from Korea | Dec 18, 2026 | Preliminary margins from 0% to 55.12%, China-wide rate 144.50% for steel racks | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25749.htm) |
+| A16 | US anti-dumping batch Dec 18: steel racks from China, plates from Japan, methionine from Spain, polymers from Korea | Dec 18, 2026 | Preliminary margins from 0% to 55.12% for named respondents; China-wide rate 144.50% for steel racks | [Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25749.htm) |
 
 ### A1 — Hormuz: largest single day of tanker strikes
 
@@ -236,7 +236,6 @@ Note: exact figures are primary proposed ceilings of 15% for the European Union,
 
 **Analysis:** Miami produced declarations, joint statements and signals, but the instruments that determine duty payable in January remain unpublished. An extension of the truce has been stated by both sides without a date; agreements with Vietnam, India and Colombia have been announced without United States rates; and the Section 301 proposals that those agreements are meant to moderate proceed to comment and hearing on their own timetable. Importers therefore face a January in which several deadlines fall within five days of each other, each governed by a document that does not yet exist in published form.
 
-
 ### 3.4 Black Sea and Red Sea: corridor risk, sanctions response
 
 Russia's Defence Ministry stated on December 13 that its forces had struck three cargo ships around Odesa and on December 14 that four additional cargo vessels and an accompanying tug had been struck southwest of Odesa. No vessel identities, flags, damage or crew details were provided for the December 14 claim, and the December 13 claim could not be independently verified in reporting. Russia had earlier claimed 82 vessels struck since November; that figure is a Russian claim, not a confirmed count.
@@ -292,18 +291,8 @@ The Port of Los Angeles handled 974,089 twenty-foot equivalent units in November
 
 **Analysis:** Record values are not record volumes. Where the composition is visible, the same two items drive both sides of the ledger: energy imports widen deficits in India, Europe and Japan, while semiconductor prices inflate exports from Korea and China. A trade expansion of this shape is vulnerable to reversal in either price, and it flatters tariff revenue and export targets alike. The January deadlines will be negotiated against data that describe prices more than quantities.
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'xyChart': {'plotColorPalette': '#1e3a5f'}}}}%%
-xychart-beta
-    title "WCI lanes Dec 17, $ per 40ft"
-    x-axis ["Composite", "Rotterdam", "Genoa", "Los Ang", "New York"]
-    y-axis "$ per 40ft" 0 --> 8000
-    bar [4609, 4869, 6670, 6316, 7660]
-```
-
-Note: exact figures are the Drewry composite World Container Index of $4,609 per 40-foot container, Shanghai–Rotterdam $4,869, Shanghai–Genoa $6,670, Shanghai–Los Angeles $6,316 and Shanghai–New York $7,660, assessed December 17, 2026. Source: Drewry World Container Index weekly update.
-
 ---
+
 ## 4. Tariff tracker
 
 Rates are stated as proposed, in force, scheduled or threatened. A proposed rate is not a payable duty, and a threatened rate without a formal instrument is not a scheduled duty. Where a measure is net of most-favoured-nation duty or of an existing Section 301 duty, that basis is stated, because headline rates are not directly comparable across economies. The information reviewed covers December 14–21, 2026, with earlier measures included where a date in the coming weeks changes their status.
@@ -509,7 +498,7 @@ Indian figures state that 99.5% of India's exports to the European Union by valu
 
 #### Sanctions, diversification and trade defence
 
-The Council formally adopted the twenty-second Russia sanctions package on December 17, with asset-freeze amendments in force that day and sectoral amendments on December 18, and a parallel Belarus package. The headline figure is 163 individuals and entities; breakdowns vary across the information reviewed and are not stated as settled. Sectoral sanctions are extended for 36 months, to December 19, 2029. Measures include 71 additional shadow-fleet vessels in one government account, restrictions on services to Russia's energy sector, a transaction ban covering the Kyrgyz crypto sector as a whole, 63 Russian banking and financial entities added to the relevant annex, and enhanced export restrictions on further entities, with counts varying by scope. Export prohibitions extend to cinchona alkaloids and nickel alloys, with a transition to March 19, 2027 for contracts concluded before December 18. [Government of Sweden](https://government.se/press-releases/2026/12/eu-ensures-continued-pressure-on-russia-through-22nd-sanctions-package/); [Bird & Bird](https://www.twobirds.com/en/insights/2026/eu-sanctions-22nd-package-of-restrictive-measures-against-russia)
+The Council formally adopted the twenty-second Russia sanctions package on December 17, with asset-freeze amendments in force that day and sectoral amendments on December 18, and a parallel Belarus package. The headline figure is 163 individuals and entities; breakdowns vary across the information reviewed and are not stated as settled. Sectoral sanctions are extended for 36 months, to December 19, 2029. Measures include 71 additional shadow-fleet vessels in one government account (74 in other reporting, taking the listed total to 735), restrictions on services to Russia's energy sector, a transaction ban covering the Kyrgyz crypto sector as a whole, 63 Russian banking and financial entities added to the relevant annex, and enhanced export restrictions on further entities, with counts varying by scope. Export prohibitions extend to cinchona alkaloids and nickel alloys, with a transition to March 19, 2027 for contracts concluded before December 18. [Government of Sweden](https://government.se/press-releases/2026/12/eu-ensures-continued-pressure-on-russia-through-22nd-sanctions-package/); [Bird & Bird](https://www.twobirds.com/en/insights/2026/eu-sanctions-22nd-package-of-restrictive-measures-against-russia)
 
 The DiversifyEU package proposed on December 9 remains in the legislative pipeline. It comprises a diversification instrument for high-risk dependencies, faster trade defence, and a ReadyEU rapid enforcement and deterrence instrument for escalatory economic measures, with a solidarity mechanism. A reported trigger is a single source supplying at least 50% of European Union imports of a good, or more than 50% of a service, or on track to do so within three years. Measures could include import duties, quotas, export restrictions and services conditions. Areas already flagged include permanent magnets and inverters, lithium batteries, port cranes, semiconductors, and cloud, software and digital platforms. Analysis cited 941 products with heavy external reliance, 17% of imported products and 17.5% of extra-European-Union import value. Feedback runs for eight weeks; adoption by mid-2027 was reported as the trade commissioner's expectation. [Council document](https://data.consilium.europa.eu/doc/document/ST-17072-2026-INIT/en/pdf); [European Commission](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_26_2721/QANDA_26_2721_EN.pdf)
 
@@ -612,6 +601,7 @@ Descartes released its December Global Shipping Report on December 10, 2026. Nov
 The latest dated TradeInt insight items in the information reviewed are from December 11, 2026, covering Saudi Arabia imports by country in 2025, with China at $39.73 billion or 27.57%, and Pakistan imports from January to July 2026, with China at $14.1 billion or 34.1%. No item dated December 14–21 was found in the information reviewed. [TradeInt](https://tradeint.com/insights/)
 
 **Analysis:** December produced agreement signatures and determinations faster than implementing instruments. The binding calendar for the next five weeks is therefore procedural as much as substantive: January 1 step-ups and carbon border starts, January 5 comments and importer-of-record effect, January 9 exclusions, January 10 truce expiry, and January 25 hearings. Rates that are signed, proposed or threatened should be carried separately in contracts until each is given effect by a dated instrument.
+
 ## 7. Enforcement actions
 
 | Date | Authority | Action | Detail | Source |
@@ -915,8 +905,8 @@ timeline
         2026-12-16 : EU-India FTA signed in Brussels
                    : US-Colombia framework concluded
     section Next steps
-        2027-04 : EU Parliament consent vote indicated
-        2027-07 : EU-India provisional application target
+        2027-04/05 : EU Parliament consent vote indicated
+        2027 summer : EU-India provisional application target
 ```
 
 ```mermaid
@@ -941,8 +931,7 @@ timeline
     section Attacks
         2026-12-14 : LNG carrier Al Kharsaah struck
         2026-12-15 : Basra tanker hit by drones
-        2026-12-16 : Lilac struck off Djibouti
-                   : Fujairah anchorage tankers hit
+2026-12-16/17 : Fujairah anchorage tankers hit
         2026-12-17 : Eight tankers hit in 24 hours
                    : IMO count reaches 171 incidents
     section Weekend
@@ -955,7 +944,7 @@ timeline
 
 ---
 
-## 11. Upcoming deadlines & events (next 90 days)
+## 11. Upcoming deadlines & events
 
 | Date | Event | Detail | Source |
 |---|---|---|---|
@@ -1006,7 +995,6 @@ timeline
 | May 6, 2027 | Broker full compliance deadline | CTPAT-validated broker requirement fully applies | [CBP](https://www.cbp.gov/trade/strengthening-customs-enforcement/heightened-requirements-foreign-importers-record) |
 
 ---
-
 
 ## 12. Sources & methodology
 
