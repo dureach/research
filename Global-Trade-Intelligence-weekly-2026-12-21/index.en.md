@@ -23,7 +23,7 @@ Weekly briefing. Coverage window: December 14-21, 2026. Compiled from approximat
 8. [Data releases](#8-data-releases)
 9. [Freight market](#9-freight-market)
 10. [Policy timelines](#10-policy-timelines)
-11. [Upcoming deadlines & events](#11-upcoming-deadlines--events-next-90-days)
+11. [Upcoming deadlines & events](#11-upcoming-deadlines--events)
 12. [Sources & methodology](#12-sources--methodology)
 
 ---
